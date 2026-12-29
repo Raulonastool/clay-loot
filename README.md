@@ -10,6 +10,8 @@ The artifacts themselves are the project. The aim is to create all 101 original 
 
 - [AGENTS.md](AGENTS.md) — start here if you are Bash or another implementation agent.
 - [Creative vision](docs/VISION.md) — purpose and scope.
+- [Loot: An Inheritance of Ages](docs/LORE.md) — foundational museum-style interpretive essay.
+- [Lore development notes](docs/LORE-NOTES.md) — optional mythology, established sources, progression interpretation, and future trailer direction.
 - [Source references](docs/REFERENCES.md) — original Loot contracts, M3taloot, HyperLoot, Hall of Saints, Loot Survivor, community lore, and the Three.js clay toolkit.
 - [Loot protocol](docs/LOOT-PROTOCOL.md) — canonical item generation, mathematically valid combinations, and contract validation.
 - [Art direction](docs/ART-DIRECTION.md) — tactile clay, original silhouettes, Order and name motifs.

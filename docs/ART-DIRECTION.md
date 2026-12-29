@@ -2,7 +2,7 @@
 
 The required medium/implementation foundation is [fournarin/claymation](https://github.com/fournarin/claymation). Review the supplied interactive scene in [REFERENCES.md](REFERENCES.md) for the toolkit's tactile sculpting and lighting possibilities, then create a distinctly original Loot art language.
 
-Read [Loot: An Inheritance of Ages](LORE.md) as the exhibition's literary and atmospheric foundation. The gallery can feel like an archive of recovered artifacts, and reconstruction from a black tablet can evoke the Second Firing. Keep the text optional, restrained, and faithful to the curator's voice. Use the actual sculptures and their physical details to carry the narrative.
+Read [Loot: An Inheritance of Ages](LORE.md) and [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md) as the exhibition's literary and atmospheric foundation. Mordecai's reading of Light and Dark should inform a nuanced visual language: neither affinity is a shorthand for good or evil. Avoid automatically equating Light with white-and-gold heroism, Dark with sinister red-and-black villainy, or either with a particular gender. Their counterparts and internal contrasts are opportunities for material, form and motif, not fixed canonical pairings. The gallery can feel like an archive of recovered artifacts, and reconstruction from a black tablet can evoke the Second Firing. Keep the text optional, restrained, and faithful to the curator's voice. Use the actual sculptures and their physical details to carry the narrative.
 
 Create a distinctive sculptural grammar before mass production. Imagine a miniature-world artisan's workbench and a carefully curated museum of handmade fantasy artifacts.
 

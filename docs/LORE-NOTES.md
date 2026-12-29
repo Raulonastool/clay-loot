@@ -1,6 +1,6 @@
 # Clay Loot: Lore development notes
 
-**Status:** Optional, evolving Clay Loot interpretation. The approved foundational text is [Loot: An Inheritance of Ages](LORE.md). Treat that essay as an in-world museum interpretation, not infallible narration. Preserve its text separately from implementation notes, future edits, and adaptations.
+**Status:** Optional, evolving Clay Loot interpretation. The approved foundational text is [Loot: An Inheritance of Ages](LORE.md). The companion text is [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md). Treat these essays as in-world museum interpretations attributed to Mordecai, not infallible narration. Preserve their literary bodies separately from implementation notes, future edits, and adaptations.
 
 ## Existing foundations
 
@@ -10,16 +10,33 @@ Use [Loot.foundation](https://loot.foundation/) and its [Lore Development Kit](h
 - [The Lootverse meta-timeline](https://docs.loot.foundation/ldk-1.0/timeline): Before Genesis, Genesis Era, Age of Exploration, the Mist, and Age of Adventure. The new mythology may intersect these eras without assigning an unsupported definitive date or replacing the Mist.
 - [Loot (for Adventurers)](https://www.lootforadventurers.com/) and Dom Hofmann's account of Deriving in *Bags*, which links equipment and the preservation of experiences and aspects of an adventurer's life.
 - [The Sixteen Orders](https://www.lootforadventurers.com/lore/orders), the community anthology's guide to their themes.
+- [The Cognoscenti Hand Guide](https://www.lootforadventurers.com/lore/the-cognoscenti-hand-guide) by LootHero, an in-world Genesis Era document warning that carrying eight objects of one mana affinity may compromise an adventurer's will. Its claims belong to the Cognoscenti, not an omniscient narrator. It is the strongest existing narrative precedent for the danger of concentrated mana.
+- Mordecai appears in [Book of Enlightenment: Part Two](https://www.lootforadventurers.com/lore/book-of-enlightenment-part-two) by RaulonaStool; see also [The Secret Curia](https://www.lootforadventurers.com/lore/the-secret-curia) and [Book of Enlightenment: Part One](https://www.lootforadventurers.com/lore/book-of-enlightenment-part-one). These are existing stories, not events Clay Loot is claiming to extend definitively.
 - [Loot Survivor](https://docs.provable.games/lootsurvivor) and its [item name modifier reference](https://docs.provable.games/lootsurvivor/loot/prefixes), an important precedent for the evolution of item Greatness through experience.
 
 ## Proposed additions
 
 - **The black tablets:** The familiar eight lines of white-on-black Loot metadata can be interpreted as white inscriptions in black fired clay. They preserve adventurers' possessions, their accrued Greatness, and their essential identities rather than prescribing a specific physical appearance. No exclusive or canonical model is imposed on other projects.
 - **An unfinished adventure:** Every tablet is a snapshot at the time of inscription. A humble item can acquire Greatness just as a magnificent item can. Base item quality and accumulated Greatness are different concepts; a legendary Shirt is still a Shirt.
-- **The balance of the Sixteen:** Light and Dark are complementary, not synonyms for moral goodness and evil. A virtue pursued without other virtues can prove destructive. One proposed scholarly reading pairs the eight Light Orders with the eight Dark Orders by their positions in the contract; this is an optional interpretation, not encoded canon.
-- **The calamity:** Some scholars speak of a cosmic failure of memory (working name: the Unwriting). Others describe a war or a struggle for Greatness. What happened, who caused it, whether it was a single event, and whether history repeats across eras or worlds remain intentionally unresolved. Avoid making any Order innately evil or identifying a culprit without further development. The possible recurrence leaves room for other universes and traditions.
+- **The balance of the Sixteen:** Light and Dark are complementary, not synonyms for moral goodness and evil. Both contain constructive and destructive possibilities; neither is intrinsically masculine or feminine. The complementary forces can coexist within people, communities and cultures. A virtue pursued without other virtues can become destructive. Balance is dynamic, context-dependent and does not require equal numbers, equal culpability, reconciliation with cruelty, or any fixed one-to-one Order mapping. Earlier positional pairings of the eight Light and eight Dark suffixes are optional hypotheses only, not encoded canon or Mordecai's necessary conclusion. Established antagonisms and cultural histories remain intact.
+- **Mordecai:** The name under which the curator's essays are presented. It may refer to the adventurer of Enlightenment from the existing mythology, a later writer adopting his persona, or another person bearing his name. Do not resolve the identity, life dates, allegiance, survival, powers or authorship by asserting that Clay Loot's narrator is the established character. His voice is learned, accessible, humane and openly fallible. He may have opinions but he does not narrate with omniscience.
+- **The calamity:** Some scholars speak of a cosmic failure of memory (working name: the Unwriting). Others describe a war or a struggle for Greatness. One interpretation in Mordecai's second essay is that an attempt to suppress other affinities, impose one definition of Greatness or concentrate mana may have upset the balance. The possible motive could even have been a misguided wish to protect the world. This is a hypothesis, not a stated historical fact or a rewriting of the Mist. What happened, who caused it, whether it was a single event, and whether history repeats across eras or worlds remain intentionally unresolved. Avoid making any Order innately evil or identifying a culprit without further development. The possible recurrence leaves room for other universes and traditions.
 - **The Second Firing:** Clay artisans restore physical expression to an artifact's preserved identity. Different restorations can be legitimate. Existing Loot art projects can be understood as alternative interpretations without binding them to this mythology. The restored thing might continue the adventure that was interrupted.
 - **The names not yet earned:** The absence of a particular generated name from OG inscriptions is not evidence of malicious erasure or a forbidden vocabulary. It can be interpreted as potential that was not realized at inscription time.
+
+## Philosophical inspiration (outside the fiction)
+
+These are comparative sources and creative influences, not additional religions, lore systems or historical claims within the Lootverse. The symbolic use of masculine and feminine qualities is not a statement about the inherent psychology, capacities or duties of people of any gender. Do not map the Light Orders to men and the Dark Orders to women (or the reverse), or import a literal chakra system or Tarot deck into Loot without a separate creative decision.
+
+- [Yinyang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/yinyang/): interdependence, movement, harmony and imbalance rather than an absolute moral dualism.
+- [Gender in Confucian Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucian-gender/): yin-yang as a cosmological schema that is not exclusively or invariably about gender.
+- [Ardhanarishvara, Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/39198): the divine image joining Shiva and Parvati, a reference for the unity of complementary principles rather than their separation.
+- [Tantra: enlightenment to revolution, British Museum exhibition guide](https://www.britishmuseum.org/sites/default/files/2020-09/Tantra_enlightenment_to_revolution_large_print_guide_web.pdf): historical spiritual models of the subtle body; not a claim about modern anatomy.
+- [A. E. Waite, The Pictorial Key to the Tarot](https://theemeraldtablet.com/books/waite-pictorial-key-tarot-1910/part-1-section-2/): symbolic archetypes such as the Emperor, Empress, Magician and High Priestess as prompts for exploring authority, care, will and intuition.
+- [Robert Moore and Douglas Gillette, King, Warrior, Magician, Lover](https://books.google.com/books/about/King_Warrior_Magician_Lover.html?id=y9S2zwEACAAJ): a modern Jungian-inspired exploration of constructive and immature expressions of masculine archetypes; creative analogy, not a universal scientific taxonomy.
+- [Aristotle's Ethics, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle-ethics/): virtue as context-appropriate conduct in relation to excess and deficiency; a useful analogy for the difference between confidence and arrogance, care and possession.
+
+Mordecai's essay develops independent in-world language from these inspirations. Neither the influences nor the new interpretation establish universal Loot canon.
 
 ## Keep protocol truth and mythology separate
 
@@ -33,12 +50,11 @@ Clay Loot remains an art and asset system; it need not implement combat, XP, inv
 
 ## Writing and presentation direction
 
-Use the foundational essay as the voice and literary benchmark: lucid, beautiful, intellectually generous museum prose. Explain complex ideas with concrete examples and economical language. Allow the reader to make connections instead of presenting pages of invented rules. Prefer evidence and qualified hypotheses in the curator's voice over omniscient explanations.
+Use the two existing Mordecai essays as the voice and literary benchmark: lucid, beautiful, intellectually generous museum prose. Explain complex ideas with concrete examples and economical language. Allow the reader to make connections instead of presenting pages of invented rules. Prefer evidence and qualified hypotheses in the curator's voice over omniscient explanations.
 
-Potential future museum texts:
+Potential future museum texts (the sixteen Orders essay is now complete):
 - Deriving and the making of the tablets.
 - Greatness and the names of artifacts.
-- The Sixteen Orders and their complementary virtues.
 - The calamity and the apparent recurrence of history.
 - The art of the Second Firing.
 
@@ -46,4 +62,4 @@ Within the gallery, use restrained inscriptions and optional exhibit texts. Let 
 
 ## Future trailer
 
-The essay may be adapted into narration for a Clay Loot project trailer. Retain the essay as the source text; develop a separate script, storyboard and shot plan when requested. One possible visual arc: the black inscribed tablet and its eight lines; everyday and extraordinary possessions; hints of the lost ages and the balance between the Orders; a clay sculptor restoring an artifact; and the quiet revelation of a collection of recovered objects. The emphasis should be on the art, the lives it records, and the future it makes possible, not a trailer for a game. No script, specific runtime, voice, soundtrack, or trailer production is committed at this stage.
+The foundational essay and its companion may be adapted into narration for a Clay Loot project trailer. Retain the essay as the source text; develop a separate script, storyboard and shot plan when requested. One possible visual arc: the black inscribed tablet and its eight lines; everyday and extraordinary possessions; hints of the lost ages and the balance between the Orders; a clay sculptor restoring an artifact; and the quiet revelation of a collection of recovered objects. The emphasis should be on the art, the lives it records, and the future it makes possible, not a trailer for a game. No script, specific runtime, voice, soundtrack, or trailer production is committed at this stage.

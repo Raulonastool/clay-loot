@@ -1,5 +1,7 @@
 # Loot: An Inheritance of Ages
 
+*From the collected writings of Mordecai*
+
 When a civilization fears for its future, it ordinarily seeks to preserve the things it considers most valuable. The makers of the black tablets appear to have thought differently. Among the objects they chose to record are not only crowns and magnificent weapons, but also shirts, shoes, books and simple rings.
 
 Perhaps their understanding of value was different from our own.
@@ -68,4 +70,4 @@ And, perhaps, that was enough.
 
 ---
 
-*Editorial note: This is Clay Loot's proposed foundational interpretive essay, written from the perspective of a later curator. It is an optional contribution to the Lootverse, not a declaration of universal canon. See [Lore development notes](LORE-NOTES.md) for its relationship to the Loot Lore Development Kit, open questions, and future writing and trailer directions.*
+*Editorial note: This is Clay Loot's proposed foundational interpretive essay, written from the perspective of a later curator. It is an optional contribution to the Lootverse, not a declaration of universal canon. Read the companion essay [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md). The curator signs as Mordecai; his identity is deliberately unresolved. See [Lore development notes](LORE-NOTES.md) for its relationship to the Loot Lore Development Kit, open questions, and future writing and trailer directions.*

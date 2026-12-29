@@ -1,6 +1,8 @@
 # Proposed technical architecture
 
-Suggested TypeScript packages/modules, adjust after reviewing Bash and the current toolkit:
+The sculpting and clay-rendering foundation is the required [fournarin/claymation](https://github.com/fournarin/claymation) library on Three.js. Use its actual SDF, blend, clay piece and material APIs where applicable. Pin compatible package versions and isolate the adapter so recipes and portable exports remain independent of scene presentation. Any supplemental Three.js geometry should extend this foundation, not replace it. Review the specific demo linked in [REFERENCES.md](REFERENCES.md).
+
+Suggested TypeScript packages/modules, adjust after reviewing Bash and the required toolkit:
 
 ```text
 data/

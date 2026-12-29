@@ -2,6 +2,8 @@
 
 Read the actual repositories, docs and contracts before choosing an implementation. Pin the upstream commit and package versions used; record URLs, commit SHA, contract address, chain ID and any license obligations in `SOURCES.md`. Treat primary source as stronger than secondary docs or examples.
 
+The primary lore framework for Clay Loot is [Loot.foundation's Lore Development Kit](https://docs.loot.foundation/create-and-build-in-the-lootverse/the-lore-development-kit-for-the-lootverse). See [our approved foundational essay](LORE.md) and [lore development notes](LORE-NOTES.md) for exact lore references and the boundary between existing community principles and our optional interpretation.
+
 ### A. Loot protocol (canonical source of item generation)
 
 | Resource | URL | Use |

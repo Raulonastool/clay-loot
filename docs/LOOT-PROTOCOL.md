@@ -157,3 +157,7 @@ These zero-based indices and greatness values were independently calculated from
 | Ring | 3 | 0 | — | — | — | no |
 
 The weapon should decode to "Gloom Grasp" Katana of the Twins +1. The bag itself includes two items of the Twins and one of Giants. That is a useful regression case against accidentally assigning one Order to all gear.
+
+## Optional lore interpretation and future progression
+
+The OG contract is immutable and fixes each item's greatness at the original hash-derived value. The [foundational lore essay](LORE.md) interprets those items as snapshots of unfinished adventures. [Lore development notes](LORE-NOTES.md) describe a separate, explicitly hypothetical progression-compatible projection that preserves latent modifier residues while letting greatness vary. It must never be conflated with the original contract, or treated as verified Loot Survivor behavior. The static OG validation counts above are unchanged; no game mechanics or expanded verification targets are imposed by this lore.

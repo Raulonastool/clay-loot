@@ -28,6 +28,10 @@ Art and asset layer:
 
 For each step, report concrete progress, gaps and known issues. Prefer a finished, visually excellent next milestone over additional half-built features; do not declare all 101 base items or all variations finished until testable. The final project's acceptance requires all the coverage checks above, not just a demo with a handful of swords.
 
+## Lore and future trailer
+
+[The foundational museum essay](LORE.md) is approved as the project's literary reference. Develop optional exhibit texts and restrained visual storytelling in the gallery without delaying the artifact coverage milestones. Its [lore development notes](LORE-NOTES.md) reserve the essay for a future trailer adaptation; a script, storyboard, voice and production plan should be developed separately when requested. The frozen OG data model remains independently verifiable; prospective item progression is a separate, explicitly labeled extension, not a game requirement.
+
 ## Long-term composability and release
 
 Consider releasing newly authored art under CC0 and code under an appropriate permissive license (e.g. MIT), subject to Raul's approval and a license audit. Do not assume third-party asset reuse permissions, and do not automatically publish, mint, deploy contracts or commit irrevocable licensing decisions. Preserve source credits and notices.

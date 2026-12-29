@@ -16,9 +16,9 @@ Art and asset layer:
 
 ## Suggested delivery order
 
-**Foundation:** review sources and existing Bash/clay tech, implement contract decoder, catalog, descriptor validation, test vectors and coverage enumerator. Establish project identity without tying it to KILN.
+**Foundation:** review sources, confirm and pin the required fournarin/claymation integration in Bash, implement contract decoder, catalog, descriptor validation, test vectors and coverage enumerator. Establish project identity without tying it to KILN.
 
-**Master sculpting study:** original proof-of-art across all eight slots, material varieties and representative modifiers; iterate on clay surface, visual grammar, proportions and lighting. Do not mass produce mediocre assets.
+**Master sculpting study:** using the required claymation library, original proof-of-art across all eight slots, material varieties and representative modifiers; iterate on clay surface, visual grammar, proportions and lighting. Do not mass produce mediocre assets.
 
 **Complete 101 base sculptures:** build category-specific authored models and shared construction primitives. Review every base. Publish a coverage contact sheet.
 

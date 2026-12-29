@@ -1,0 +1,369 @@
+{
+ "note": "Literal strings returned by the deployed contract getters.",
+ "chainId": 1,
+ "contract": "0xFF9C1b15B16263C61d017ee9F65C50e4AE0113D7",
+ "block": 26732485,
+ "codeKeccak": "c6ad53bb8ac69d66fe1861fe265aebdf6a613eef8f853522b8df19dda4f7f165",
+ "getters": [
+  {
+   "tokenId": "1",
+   "slot": "WEAPON",
+   "text": "\"Grim Shout\" Grave Wand of Skill +1"
+  },
+  {
+   "tokenId": "1",
+   "slot": "CHEST",
+   "text": "Hard Leather Armor"
+  },
+  {
+   "tokenId": "1",
+   "slot": "HEAD",
+   "text": "Divine Hood"
+  },
+  {
+   "tokenId": "1",
+   "slot": "WAIST",
+   "text": "Hard Leather Belt"
+  },
+  {
+   "tokenId": "1",
+   "slot": "FOOT",
+   "text": "\"Death Root\" Ornate Greaves of Skill"
+  },
+  {
+   "tokenId": "1",
+   "slot": "HAND",
+   "text": "Studded Leather Gloves"
+  },
+  {
+   "tokenId": "1",
+   "slot": "NECK",
+   "text": "Necklace of Enlightenment"
+  },
+  {
+   "tokenId": "1",
+   "slot": "RING",
+   "text": "Gold Ring"
+  },
+  {
+   "tokenId": "2",
+   "slot": "WEAPON",
+   "text": "Bone Wand"
+  },
+  {
+   "tokenId": "2",
+   "slot": "CHEST",
+   "text": "\"Ghoul Sun\" Silk Robe of Fury"
+  },
+  {
+   "tokenId": "2",
+   "slot": "HEAD",
+   "text": "Ancient Helm"
+  },
+  {
+   "tokenId": "2",
+   "slot": "WAIST",
+   "text": "Plated Belt"
+  },
+  {
+   "tokenId": "2",
+   "slot": "FOOT",
+   "text": "\"Pandemonium Shout\" Demonhide Boots of Brilliance +1"
+  },
+  {
+   "tokenId": "2",
+   "slot": "HAND",
+   "text": "Gloves"
+  },
+  {
+   "tokenId": "2",
+   "slot": "NECK",
+   "text": "Amulet"
+  },
+  {
+   "tokenId": "2",
+   "slot": "RING",
+   "text": "Titanium Ring"
+  },
+  {
+   "tokenId": "7",
+   "slot": "WEAPON",
+   "text": "Katana"
+  },
+  {
+   "tokenId": "7",
+   "slot": "CHEST",
+   "text": "Ornate Chestplate"
+  },
+  {
+   "tokenId": "7",
+   "slot": "HEAD",
+   "text": "Cap"
+  },
+  {
+   "tokenId": "7",
+   "slot": "WAIST",
+   "text": "Linen Sash"
+  },
+  {
+   "tokenId": "7",
+   "slot": "FOOT",
+   "text": "\"Tempest Peak\" Greaves of Enlightenment +1"
+  },
+  {
+   "tokenId": "7",
+   "slot": "HAND",
+   "text": "Gauntlets"
+  },
+  {
+   "tokenId": "7",
+   "slot": "NECK",
+   "text": "Necklace"
+  },
+  {
+   "tokenId": "7",
+   "slot": "RING",
+   "text": "Platinum Ring"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "WEAPON",
+   "text": "\"Gloom Grasp\" Katana of the Twins +1"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "CHEST",
+   "text": "Holy Chestplate"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "HEAD",
+   "text": "Ancient Helm"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "WAIST",
+   "text": "Demonhide Belt of the Twins"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "FOOT",
+   "text": "Leather Boots"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "HAND",
+   "text": "Leather Gloves"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "NECK",
+   "text": "Amulet of Giants"
+  },
+  {
+   "tokenId": "1000",
+   "slot": "RING",
+   "text": "Platinum Ring"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "WEAPON",
+   "text": "Falchion of Reflection"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "CHEST",
+   "text": "Divine Robe"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "HEAD",
+   "text": "Full Helm"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "WAIST",
+   "text": "Ornate Belt"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "FOOT",
+   "text": "\"Foe Peak\" Shoes of Reflection +1"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "HAND",
+   "text": "Divine Gloves"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "NECK",
+   "text": "Necklace"
+  },
+  {
+   "tokenId": "1337",
+   "slot": "RING",
+   "text": "Titanium Ring"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "WEAPON",
+   "text": "Wand"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "CHEST",
+   "text": "Robe"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "HEAD",
+   "text": "Crown"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "WAIST",
+   "text": "Hard Leather Belt"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "FOOT",
+   "text": "Linen Shoes"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "HAND",
+   "text": "Dragonskin Gloves"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "NECK",
+   "text": "Pendant"
+  },
+  {
+   "tokenId": "3999",
+   "slot": "RING",
+   "text": "Silver Ring"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "WEAPON",
+   "text": "Tome"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "CHEST",
+   "text": "Demon Husk"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "HEAD",
+   "text": "War Cap"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "WAIST",
+   "text": "War Belt of Fury"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "FOOT",
+   "text": "Leather Boots of Brilliance"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "HAND",
+   "text": "Heavy Gloves of Skill"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "NECK",
+   "text": "Amulet of Brilliance"
+  },
+  {
+   "tokenId": "7777",
+   "slot": "RING",
+   "text": "Gold Ring"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "WEAPON",
+   "text": "Long Sword"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "CHEST",
+   "text": "Holy Chestplate"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "HEAD",
+   "text": "Silk Hood"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "WAIST",
+   "text": "Heavy Belt"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "FOOT",
+   "text": "Hard Leather Boots"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "HAND",
+   "text": "Dragonskin Gloves"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "NECK",
+   "text": "Pendant of Fury"
+  },
+  {
+   "tokenId": "7778",
+   "slot": "RING",
+   "text": "Titanium Ring"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "WEAPON",
+   "text": "\"Vortex Roar\" Club of Perfection"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "CHEST",
+   "text": "Silk Robe"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "HEAD",
+   "text": "\"Demon Bender\" Great Helm of Anger +1"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "WAIST",
+   "text": "War Belt"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "FOOT",
+   "text": "Shoes"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "HAND",
+   "text": "Divine Gloves"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "NECK",
+   "text": "Pendant of Titans"
+  },
+  {
+   "tokenId": "8000",
+   "slot": "RING",
+   "text": "Bronze Ring"
+  }
+ ]
+}

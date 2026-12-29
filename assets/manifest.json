@@ -1,0 +1,3433 @@
+{
+ "items": {
+  "items/weapon/warhammer": {
+   "name": "Warhammer",
+   "file": "models/items/weapon/warhammer.glb",
+   "identity": "WEAPON.0.12",
+   "slot": "WEAPON",
+   "baseIndex": 0,
+   "picture": "pictures/items/weapon/warhammer.webp",
+   "triangles": 21988,
+   "size": [
+    1.035,
+    2.491,
+    0.373
+   ],
+   "bytes": 488056
+  },
+  "items/weapon/quarterstaff": {
+   "name": "Quarterstaff",
+   "file": "models/items/weapon/quarterstaff.glb",
+   "identity": "WEAPON.1.13",
+   "slot": "WEAPON",
+   "baseIndex": 1,
+   "picture": "pictures/items/weapon/quarterstaff.webp",
+   "triangles": 21994,
+   "size": [
+    0.186,
+    2.873,
+    0.192
+   ],
+   "bytes": 487688
+  },
+  "items/weapon/maul": {
+   "name": "Maul",
+   "file": "models/items/weapon/maul.glb",
+   "identity": "WEAPON.2.11",
+   "slot": "WEAPON",
+   "baseIndex": 2,
+   "picture": "pictures/items/weapon/maul.webp",
+   "triangles": 21992,
+   "size": [
+    1.166,
+    2.396,
+    0.728
+   ],
+   "bytes": 487600
+  },
+  "items/weapon/mace": {
+   "name": "Mace",
+   "file": "models/items/weapon/mace.glb",
+   "identity": "WEAPON.3.12",
+   "slot": "WEAPON",
+   "baseIndex": 3,
+   "picture": "pictures/items/weapon/mace.webp",
+   "triangles": 21990,
+   "size": [
+    0.768,
+    2.125,
+    0.764
+   ],
+   "bytes": 487856
+  },
+  "items/weapon/club": {
+   "name": "Club",
+   "file": "models/items/weapon/club.glb",
+   "identity": "WEAPON.4.13",
+   "slot": "WEAPON",
+   "baseIndex": 4,
+   "picture": "pictures/items/weapon/club.webp",
+   "triangles": 21996,
+   "size": [
+    0.837,
+    2.129,
+    0.831
+   ],
+   "bytes": 488452
+  },
+  "items/weapon/katana": {
+   "name": "Katana",
+   "file": "models/items/weapon/katana.glb",
+   "identity": "WEAPON.5.11",
+   "slot": "WEAPON",
+   "baseIndex": 5,
+   "picture": "pictures/items/weapon/katana.webp",
+   "triangles": 21990,
+   "size": [
+    0.448,
+    2.536,
+    0.408
+   ],
+   "bytes": 489068
+  },
+  "items/weapon/falchion": {
+   "name": "Falchion",
+   "file": "models/items/weapon/falchion.glb",
+   "identity": "WEAPON.6.12",
+   "slot": "WEAPON",
+   "baseIndex": 6,
+   "picture": "pictures/items/weapon/falchion.webp",
+   "triangles": 18800,
+   "size": [
+    0.731,
+    2.351,
+    0.17
+   ],
+   "bytes": 417424
+  },
+  "items/weapon/scimitar": {
+   "name": "Scimitar",
+   "file": "models/items/weapon/scimitar.glb",
+   "identity": "WEAPON.7.13",
+   "slot": "WEAPON",
+   "baseIndex": 7,
+   "picture": "pictures/items/weapon/scimitar.webp",
+   "triangles": 19024,
+   "size": [
+    0.831,
+    2.599,
+    0.252
+   ],
+   "bytes": 423596
+  },
+  "items/weapon/long-sword": {
+   "name": "Long Sword",
+   "file": "models/items/weapon/long-sword.glb",
+   "identity": "WEAPON.8.11",
+   "slot": "WEAPON",
+   "baseIndex": 8,
+   "picture": "pictures/items/weapon/long-sword.webp",
+   "triangles": 18692,
+   "size": [
+    0.967,
+    2.631,
+    0.171
+   ],
+   "bytes": 415648
+  },
+  "items/weapon/short-sword": {
+   "name": "Short Sword",
+   "file": "models/items/weapon/short-sword.glb",
+   "identity": "WEAPON.9.12",
+   "slot": "WEAPON",
+   "baseIndex": 9,
+   "picture": "pictures/items/weapon/short-sword.webp",
+   "triangles": 16740,
+   "size": [
+    0.389,
+    1.886,
+    0.239
+   ],
+   "bytes": 373744
+  },
+  "items/weapon/ghost-wand": {
+   "name": "Ghost Wand",
+   "file": "models/items/weapon/ghost-wand.glb",
+   "identity": "WEAPON.10.13",
+   "slot": "WEAPON",
+   "baseIndex": 10,
+   "picture": "pictures/items/weapon/ghost-wand.webp",
+   "triangles": 20504,
+   "size": [
+    0.723,
+    2.302,
+    0.472
+   ],
+   "bytes": 454272
+  },
+  "items/weapon/grave-wand": {
+   "name": "Grave Wand",
+   "file": "models/items/weapon/grave-wand.glb",
+   "identity": "WEAPON.11.11",
+   "slot": "WEAPON",
+   "baseIndex": 11,
+   "picture": "pictures/items/weapon/grave-wand.webp",
+   "triangles": 21992,
+   "size": [
+    0.539,
+    2.054,
+    0.35
+   ],
+   "bytes": 489784
+  },
+  "items/weapon/bone-wand": {
+   "name": "Bone Wand",
+   "file": "models/items/weapon/bone-wand.glb",
+   "identity": "WEAPON.12.12",
+   "slot": "WEAPON",
+   "baseIndex": 12,
+   "picture": "pictures/items/weapon/bone-wand.webp",
+   "triangles": 21992,
+   "size": [
+    0.407,
+    1.988,
+    0.4
+   ],
+   "bytes": 487924
+  },
+  "items/weapon/wand": {
+   "name": "Wand",
+   "file": "models/items/weapon/wand.glb",
+   "identity": "WEAPON.13.13",
+   "slot": "WEAPON",
+   "baseIndex": 13,
+   "picture": "pictures/items/weapon/wand.webp",
+   "triangles": 18364,
+   "size": [
+    0.396,
+    2.039,
+    0.185
+   ],
+   "bytes": 408048
+  },
+  "items/weapon/grimoire": {
+   "name": "Grimoire",
+   "file": "models/items/weapon/grimoire.glb",
+   "identity": "WEAPON.14.11",
+   "slot": "WEAPON",
+   "baseIndex": 14,
+   "picture": "pictures/items/weapon/grimoire.webp",
+   "triangles": 22020,
+   "size": [
+    1.519,
+    1.724,
+    0.711
+   ],
+   "bytes": 489660
+  },
+  "items/weapon/chronicle": {
+   "name": "Chronicle",
+   "file": "models/items/weapon/chronicle.glb",
+   "identity": "WEAPON.15.12",
+   "slot": "WEAPON",
+   "baseIndex": 15,
+   "picture": "pictures/items/weapon/chronicle.webp",
+   "triangles": 21990,
+   "size": [
+    1.194,
+    2.093,
+    0.811
+   ],
+   "bytes": 488760
+  },
+  "items/weapon/tome": {
+   "name": "Tome",
+   "file": "models/items/weapon/tome.glb",
+   "identity": "WEAPON.16.13",
+   "slot": "WEAPON",
+   "baseIndex": 16,
+   "picture": "pictures/items/weapon/tome.webp",
+   "triangles": 22072,
+   "size": [
+    1.644,
+    1.63,
+    1.062
+   ],
+   "bytes": 490848
+  },
+  "items/weapon/book": {
+   "name": "Book",
+   "file": "models/items/weapon/book.glb",
+   "identity": "WEAPON.17.11",
+   "slot": "WEAPON",
+   "baseIndex": 17,
+   "picture": "pictures/items/weapon/book.webp",
+   "triangles": 21992,
+   "size": [
+    1.064,
+    1.506,
+    0.439
+   ],
+   "bytes": 487888
+  },
+  "items/chest/divine-robe": {
+   "name": "Divine Robe",
+   "file": "models/items/chest/divine-robe.glb",
+   "identity": "CHEST.0.12",
+   "slot": "CHEST",
+   "baseIndex": 0,
+   "picture": "pictures/items/chest/divine-robe.webp",
+   "triangles": 21986,
+   "size": [
+    2.268,
+    2.336,
+    0.942
+   ],
+   "bytes": 489144
+  },
+  "items/chest/silk-robe": {
+   "name": "Silk Robe",
+   "file": "models/items/chest/silk-robe.glb",
+   "identity": "CHEST.1.13",
+   "slot": "CHEST",
+   "baseIndex": 1,
+   "picture": "pictures/items/chest/silk-robe.webp",
+   "triangles": 21992,
+   "size": [
+    2.047,
+    1.626,
+    0.77
+   ],
+   "bytes": 486896
+  },
+  "items/chest/linen-robe": {
+   "name": "Linen Robe",
+   "file": "models/items/chest/linen-robe.glb",
+   "identity": "CHEST.2.11",
+   "slot": "CHEST",
+   "baseIndex": 2,
+   "picture": "pictures/items/chest/linen-robe.webp",
+   "triangles": 22070,
+   "size": [
+    1.658,
+    1.596,
+    0.813
+   ],
+   "bytes": 488472
+  },
+  "items/chest/robe": {
+   "name": "Robe",
+   "file": "models/items/chest/robe.glb",
+   "identity": "CHEST.3.12",
+   "slot": "CHEST",
+   "baseIndex": 3,
+   "picture": "pictures/items/chest/robe.webp",
+   "triangles": 21992,
+   "size": [
+    1.754,
+    1.659,
+    0.923
+   ],
+   "bytes": 487004
+  },
+  "items/chest/shirt": {
+   "name": "Shirt",
+   "file": "models/items/chest/shirt.glb",
+   "identity": "CHEST.4.13",
+   "slot": "CHEST",
+   "baseIndex": 4,
+   "picture": "pictures/items/chest/shirt.webp",
+   "triangles": 22010,
+   "size": [
+    1.62,
+    1.18,
+    0.736
+   ],
+   "bytes": 487712
+  },
+  "items/chest/demon-husk": {
+   "name": "Demon Husk",
+   "file": "models/items/chest/demon-husk.glb",
+   "identity": "CHEST.5.11",
+   "slot": "CHEST",
+   "baseIndex": 5,
+   "picture": "pictures/items/chest/demon-husk.webp",
+   "triangles": 21918,
+   "size": [
+    1.73,
+    1.7,
+    0.851
+   ],
+   "bytes": 473368
+  },
+  "items/chest/dragonskin-armor": {
+   "name": "Dragonskin Armor",
+   "file": "models/items/chest/dragonskin-armor.glb",
+   "identity": "CHEST.6.12",
+   "slot": "CHEST",
+   "baseIndex": 6,
+   "picture": "pictures/items/chest/dragonskin-armor.webp",
+   "triangles": 21920,
+   "size": [
+    1.578,
+    1.529,
+    0.881
+   ],
+   "bytes": 483572
+  },
+  "items/chest/studded-leather-armor": {
+   "name": "Studded Leather Armor",
+   "file": "models/items/chest/studded-leather-armor.glb",
+   "identity": "CHEST.7.13",
+   "slot": "CHEST",
+   "baseIndex": 7,
+   "picture": "pictures/items/chest/studded-leather-armor.webp",
+   "triangles": 22012,
+   "size": [
+    1.224,
+    1.442,
+    0.746
+   ],
+   "bytes": 488924
+  },
+  "items/chest/hard-leather-armor": {
+   "name": "Hard Leather Armor",
+   "file": "models/items/chest/hard-leather-armor.glb",
+   "identity": "CHEST.8.11",
+   "slot": "CHEST",
+   "baseIndex": 8,
+   "picture": "pictures/items/chest/hard-leather-armor.webp",
+   "triangles": 21928,
+   "size": [
+    1.477,
+    1.445,
+    0.751
+   ],
+   "bytes": 466308
+  },
+  "items/chest/leather-armor": {
+   "name": "Leather Armor",
+   "file": "models/items/chest/leather-armor.glb",
+   "identity": "CHEST.9.12",
+   "slot": "CHEST",
+   "baseIndex": 9,
+   "picture": "pictures/items/chest/leather-armor.webp",
+   "triangles": 22042,
+   "size": [
+    1.008,
+    1.359,
+    0.729
+   ],
+   "bytes": 491008
+  },
+  "items/chest/holy-chestplate": {
+   "name": "Holy Chestplate",
+   "file": "models/items/chest/holy-chestplate.glb",
+   "identity": "CHEST.10.13",
+   "slot": "CHEST",
+   "baseIndex": 10,
+   "picture": "pictures/items/chest/holy-chestplate.webp",
+   "triangles": 21990,
+   "size": [
+    1.124,
+    1.459,
+    0.784
+   ],
+   "bytes": 486020
+  },
+  "items/chest/ornate-chestplate": {
+   "name": "Ornate Chestplate",
+   "file": "models/items/chest/ornate-chestplate.glb",
+   "identity": "CHEST.11.11",
+   "slot": "CHEST",
+   "baseIndex": 11,
+   "picture": "pictures/items/chest/ornate-chestplate.webp",
+   "triangles": 21964,
+   "size": [
+    1.124,
+    1.479,
+    0.761
+   ],
+   "bytes": 485364
+  },
+  "items/chest/plate-mail": {
+   "name": "Plate Mail",
+   "file": "models/items/chest/plate-mail.glb",
+   "identity": "CHEST.12.12",
+   "slot": "CHEST",
+   "baseIndex": 12,
+   "picture": "pictures/items/chest/plate-mail.webp",
+   "triangles": 21930,
+   "size": [
+    1.601,
+    1.8,
+    0.79
+   ],
+   "bytes": 468756
+  },
+  "items/chest/chain-mail": {
+   "name": "Chain Mail",
+   "file": "models/items/chest/chain-mail.glb",
+   "identity": "CHEST.13.13",
+   "slot": "CHEST",
+   "baseIndex": 13,
+   "picture": "pictures/items/chest/chain-mail.webp",
+   "triangles": 21904,
+   "size": [
+    1.634,
+    1.526,
+    0.831
+   ],
+   "bytes": 484156
+  },
+  "items/chest/ring-mail": {
+   "name": "Ring Mail",
+   "file": "models/items/chest/ring-mail.glb",
+   "identity": "CHEST.14.11",
+   "slot": "CHEST",
+   "baseIndex": 14,
+   "picture": "pictures/items/chest/ring-mail.webp",
+   "triangles": 22026,
+   "size": [
+    1.086,
+    1.476,
+    0.773
+   ],
+   "bytes": 498388
+  },
+  "items/head/ancient-helm": {
+   "name": "Ancient Helm",
+   "file": "models/items/head/ancient-helm.glb",
+   "identity": "HEAD.0.12",
+   "slot": "HEAD",
+   "baseIndex": 0,
+   "picture": "pictures/items/head/ancient-helm.webp",
+   "triangles": 21992,
+   "size": [
+    0.862,
+    1.572,
+    1.384
+   ],
+   "bytes": 488360
+  },
+  "items/head/ornate-helm": {
+   "name": "Ornate Helm",
+   "file": "models/items/head/ornate-helm.glb",
+   "identity": "HEAD.1.13",
+   "slot": "HEAD",
+   "baseIndex": 1,
+   "picture": "pictures/items/head/ornate-helm.webp",
+   "triangles": 21992,
+   "size": [
+    1.23,
+    1.645,
+    1.658
+   ],
+   "bytes": 489484
+  },
+  "items/head/great-helm": {
+   "name": "Great Helm",
+   "file": "models/items/head/great-helm.glb",
+   "identity": "HEAD.2.11",
+   "slot": "HEAD",
+   "baseIndex": 2,
+   "picture": "pictures/items/head/great-helm.webp",
+   "triangles": 21994,
+   "size": [
+    0.884,
+    1.079,
+    1.104
+   ],
+   "bytes": 488980
+  },
+  "items/head/full-helm": {
+   "name": "Full Helm",
+   "file": "models/items/head/full-helm.glb",
+   "identity": "HEAD.3.12",
+   "slot": "HEAD",
+   "baseIndex": 3,
+   "picture": "pictures/items/head/full-helm.webp",
+   "triangles": 21974,
+   "size": [
+    1.117,
+    1.371,
+    1.342
+   ],
+   "bytes": 487044
+  },
+  "items/head/helm": {
+   "name": "Helm",
+   "file": "models/items/head/helm.glb",
+   "identity": "HEAD.4.13",
+   "slot": "HEAD",
+   "baseIndex": 4,
+   "picture": "pictures/items/head/helm.webp",
+   "triangles": 21992,
+   "size": [
+    1.017,
+    1.267,
+    1.153
+   ],
+   "bytes": 489152
+  },
+  "items/head/demon-crown": {
+   "name": "Demon Crown",
+   "file": "models/items/head/demon-crown.glb",
+   "identity": "HEAD.5.11",
+   "slot": "HEAD",
+   "baseIndex": 5,
+   "picture": "pictures/items/head/demon-crown.webp",
+   "triangles": 22018,
+   "size": [
+    1.376,
+    1.284,
+    1.133
+   ],
+   "bytes": 490408
+  },
+  "items/head/dragons-crown": {
+   "name": "Dragon's Crown",
+   "file": "models/items/head/dragons-crown.glb",
+   "identity": "HEAD.6.12",
+   "slot": "HEAD",
+   "baseIndex": 6,
+   "picture": "pictures/items/head/dragons-crown.webp",
+   "triangles": 21980,
+   "size": [
+    1.138,
+    0.659,
+    1.242
+   ],
+   "bytes": 488424
+  },
+  "items/head/war-cap": {
+   "name": "War Cap",
+   "file": "models/items/head/war-cap.glb",
+   "identity": "HEAD.7.13",
+   "slot": "HEAD",
+   "baseIndex": 7,
+   "picture": "pictures/items/head/war-cap.webp",
+   "triangles": 21990,
+   "size": [
+    1.211,
+    1.467,
+    1.308
+   ],
+   "bytes": 489124
+  },
+  "items/head/leather-cap": {
+   "name": "Leather Cap",
+   "file": "models/items/head/leather-cap.glb",
+   "identity": "HEAD.8.11",
+   "slot": "HEAD",
+   "baseIndex": 8,
+   "picture": "pictures/items/head/leather-cap.webp",
+   "triangles": 21996,
+   "size": [
+    0.966,
+    1.174,
+    1.001
+   ],
+   "bytes": 494552
+  },
+  "items/head/cap": {
+   "name": "Cap",
+   "file": "models/items/head/cap.glb",
+   "identity": "HEAD.9.12",
+   "slot": "HEAD",
+   "baseIndex": 9,
+   "picture": "pictures/items/head/cap.webp",
+   "triangles": 21988,
+   "size": [
+    1.118,
+    1.007,
+    1.009
+   ],
+   "bytes": 484428
+  },
+  "items/head/crown": {
+   "name": "Crown",
+   "file": "models/items/head/crown.glb",
+   "identity": "HEAD.10.13",
+   "slot": "HEAD",
+   "baseIndex": 10,
+   "picture": "pictures/items/head/crown.webp",
+   "triangles": 21990,
+   "size": [
+    1.086,
+    0.739,
+    1.079
+   ],
+   "bytes": 489956
+  },
+  "items/head/divine-hood": {
+   "name": "Divine Hood",
+   "file": "models/items/head/divine-hood.glb",
+   "identity": "HEAD.11.11",
+   "slot": "HEAD",
+   "baseIndex": 11,
+   "picture": "pictures/items/head/divine-hood.webp",
+   "triangles": 21992,
+   "size": [
+    1.193,
+    1.548,
+    1.14
+   ],
+   "bytes": 489348
+  },
+  "items/head/silk-hood": {
+   "name": "Silk Hood",
+   "file": "models/items/head/silk-hood.glb",
+   "identity": "HEAD.12.12",
+   "slot": "HEAD",
+   "baseIndex": 12,
+   "picture": "pictures/items/head/silk-hood.webp",
+   "triangles": 21988,
+   "size": [
+    1.119,
+    1.299,
+    1.504
+   ],
+   "bytes": 487120
+  },
+  "items/head/linen-hood": {
+   "name": "Linen Hood",
+   "file": "models/items/head/linen-hood.glb",
+   "identity": "HEAD.13.13",
+   "slot": "HEAD",
+   "baseIndex": 13,
+   "picture": "pictures/items/head/linen-hood.webp",
+   "triangles": 21990,
+   "size": [
+    1.422,
+    1.185,
+    1.153
+   ],
+   "bytes": 488988
+  },
+  "items/head/hood": {
+   "name": "Hood",
+   "file": "models/items/head/hood.glb",
+   "identity": "HEAD.14.11",
+   "slot": "HEAD",
+   "baseIndex": 14,
+   "picture": "pictures/items/head/hood.webp",
+   "triangles": 21994,
+   "size": [
+    1.213,
+    1.215,
+    1.067
+   ],
+   "bytes": 487868
+  },
+  "items/waist/ornate-belt": {
+   "name": "Ornate Belt",
+   "file": "models/items/waist/ornate-belt.glb",
+   "identity": "WAIST.0.12",
+   "slot": "WAIST",
+   "baseIndex": 0,
+   "picture": "pictures/items/waist/ornate-belt.webp",
+   "triangles": 21946,
+   "size": [
+    1.386,
+    0.491,
+    1.177
+   ],
+   "bytes": 489504
+  },
+  "items/waist/war-belt": {
+   "name": "War Belt",
+   "file": "models/items/waist/war-belt.glb",
+   "identity": "WAIST.1.13",
+   "slot": "WAIST",
+   "baseIndex": 1,
+   "picture": "pictures/items/waist/war-belt.webp",
+   "triangles": 21994,
+   "size": [
+    1.646,
+    0.438,
+    1.351
+   ],
+   "bytes": 488836
+  },
+  "items/waist/plated-belt": {
+   "name": "Plated Belt",
+   "file": "models/items/waist/plated-belt.glb",
+   "identity": "WAIST.2.11",
+   "slot": "WAIST",
+   "baseIndex": 2,
+   "picture": "pictures/items/waist/plated-belt.webp",
+   "triangles": 21994,
+   "size": [
+    1.467,
+    0.403,
+    1.191
+   ],
+   "bytes": 490560
+  },
+  "items/waist/mesh-belt": {
+   "name": "Mesh Belt",
+   "file": "models/items/waist/mesh-belt.glb",
+   "identity": "WAIST.3.12",
+   "slot": "WAIST",
+   "baseIndex": 3,
+   "picture": "pictures/items/waist/mesh-belt.webp",
+   "triangles": 21962,
+   "size": [
+    1.439,
+    0.395,
+    1.201
+   ],
+   "bytes": 482832
+  },
+  "items/waist/heavy-belt": {
+   "name": "Heavy Belt",
+   "file": "models/items/waist/heavy-belt.glb",
+   "identity": "WAIST.4.13",
+   "slot": "WAIST",
+   "baseIndex": 4,
+   "picture": "pictures/items/waist/heavy-belt.webp",
+   "triangles": 21994,
+   "size": [
+    1.55,
+    0.477,
+    1.319
+   ],
+   "bytes": 488576
+  },
+  "items/waist/demonhide-belt": {
+   "name": "Demonhide Belt",
+   "file": "models/items/waist/demonhide-belt.glb",
+   "identity": "WAIST.5.11",
+   "slot": "WAIST",
+   "baseIndex": 5,
+   "picture": "pictures/items/waist/demonhide-belt.webp",
+   "triangles": 21962,
+   "size": [
+    1.503,
+    0.547,
+    1.244
+   ],
+   "bytes": 486544
+  },
+  "items/waist/dragonskin-belt": {
+   "name": "Dragonskin Belt",
+   "file": "models/items/waist/dragonskin-belt.glb",
+   "identity": "WAIST.6.12",
+   "slot": "WAIST",
+   "baseIndex": 6,
+   "picture": "pictures/items/waist/dragonskin-belt.webp",
+   "triangles": 21962,
+   "size": [
+    1.397,
+    0.453,
+    1.186
+   ],
+   "bytes": 483236
+  },
+  "items/waist/studded-leather-belt": {
+   "name": "Studded Leather Belt",
+   "file": "models/items/waist/studded-leather-belt.glb",
+   "identity": "WAIST.7.13",
+   "slot": "WAIST",
+   "baseIndex": 7,
+   "picture": "pictures/items/waist/studded-leather-belt.webp",
+   "triangles": 21992,
+   "size": [
+    1.383,
+    0.389,
+    1.127
+   ],
+   "bytes": 492408
+  },
+  "items/waist/hard-leather-belt": {
+   "name": "Hard Leather Belt",
+   "file": "models/items/waist/hard-leather-belt.glb",
+   "identity": "WAIST.8.11",
+   "slot": "WAIST",
+   "baseIndex": 8,
+   "picture": "pictures/items/waist/hard-leather-belt.webp",
+   "triangles": 21992,
+   "size": [
+    1.453,
+    0.4,
+    1.168
+   ],
+   "bytes": 489716
+  },
+  "items/waist/leather-belt": {
+   "name": "Leather Belt",
+   "file": "models/items/waist/leather-belt.glb",
+   "identity": "WAIST.9.12",
+   "slot": "WAIST",
+   "baseIndex": 9,
+   "picture": "pictures/items/waist/leather-belt.webp",
+   "triangles": 15760,
+   "size": [
+    1.333,
+    0.323,
+    1.073
+   ],
+   "bytes": 350940
+  },
+  "items/waist/brightsilk-sash": {
+   "name": "Brightsilk Sash",
+   "file": "models/items/waist/brightsilk-sash.glb",
+   "identity": "WAIST.10.13",
+   "slot": "WAIST",
+   "baseIndex": 10,
+   "picture": "pictures/items/waist/brightsilk-sash.webp",
+   "triangles": 21980,
+   "size": [
+    1.406,
+    0.59,
+    1.413
+   ],
+   "bytes": 487084
+  },
+  "items/waist/silk-sash": {
+   "name": "Silk Sash",
+   "file": "models/items/waist/silk-sash.glb",
+   "identity": "WAIST.11.11",
+   "slot": "WAIST",
+   "baseIndex": 11,
+   "picture": "pictures/items/waist/silk-sash.webp",
+   "triangles": 21990,
+   "size": [
+    1.397,
+    0.42,
+    1.631
+   ],
+   "bytes": 486848
+  },
+  "items/waist/wool-sash": {
+   "name": "Wool Sash",
+   "file": "models/items/waist/wool-sash.glb",
+   "identity": "WAIST.12.12",
+   "slot": "WAIST",
+   "baseIndex": 12,
+   "picture": "pictures/items/waist/wool-sash.webp",
+   "triangles": 21950,
+   "size": [
+    1.423,
+    0.401,
+    1.762
+   ],
+   "bytes": 479428
+  },
+  "items/waist/linen-sash": {
+   "name": "Linen Sash",
+   "file": "models/items/waist/linen-sash.glb",
+   "identity": "WAIST.13.13",
+   "slot": "WAIST",
+   "baseIndex": 13,
+   "picture": "pictures/items/waist/linen-sash.webp",
+   "triangles": 21988,
+   "size": [
+    1.391,
+    0.33,
+    1.574
+   ],
+   "bytes": 485924
+  },
+  "items/waist/sash": {
+   "name": "Sash",
+   "file": "models/items/waist/sash.glb",
+   "identity": "WAIST.14.11",
+   "slot": "WAIST",
+   "baseIndex": 14,
+   "picture": "pictures/items/waist/sash.webp",
+   "triangles": 21988,
+   "size": [
+    1.505,
+    0.324,
+    1.639
+   ],
+   "bytes": 485680
+  },
+  "items/foot/holy-greaves": {
+   "name": "Holy Greaves",
+   "file": "models/items/foot/holy-greaves.glb",
+   "identity": "FOOT.0.12",
+   "slot": "FOOT",
+   "baseIndex": 0,
+   "picture": "pictures/items/foot/holy-greaves.webp",
+   "triangles": 21984,
+   "size": [
+    0.975,
+    1.077,
+    0.839
+   ],
+   "bytes": 487028
+  },
+  "items/foot/ornate-greaves": {
+   "name": "Ornate Greaves",
+   "file": "models/items/foot/ornate-greaves.glb",
+   "identity": "FOOT.1.13",
+   "slot": "FOOT",
+   "baseIndex": 1,
+   "picture": "pictures/items/foot/ornate-greaves.webp",
+   "triangles": 21994,
+   "size": [
+    0.985,
+    1.108,
+    0.948
+   ],
+   "bytes": 489184
+  },
+  "items/foot/greaves": {
+   "name": "Greaves",
+   "file": "models/items/foot/greaves.glb",
+   "identity": "FOOT.2.11",
+   "slot": "FOOT",
+   "baseIndex": 2,
+   "picture": "pictures/items/foot/greaves.webp",
+   "triangles": 21984,
+   "size": [
+    1.088,
+    1.114,
+    0.864
+   ],
+   "bytes": 485652
+  },
+  "items/foot/chain-boots": {
+   "name": "Chain Boots",
+   "file": "models/items/foot/chain-boots.glb",
+   "identity": "FOOT.3.12",
+   "slot": "FOOT",
+   "baseIndex": 3,
+   "picture": "pictures/items/foot/chain-boots.webp",
+   "triangles": 21902,
+   "size": [
+    1.005,
+    0.903,
+    0.932
+   ],
+   "bytes": 484688
+  },
+  "items/foot/heavy-boots": {
+   "name": "Heavy Boots",
+   "file": "models/items/foot/heavy-boots.glb",
+   "identity": "FOOT.4.13",
+   "slot": "FOOT",
+   "baseIndex": 4,
+   "picture": "pictures/items/foot/heavy-boots.webp",
+   "triangles": 21988,
+   "size": [
+    1.112,
+    0.857,
+    0.962
+   ],
+   "bytes": 490444
+  },
+  "items/foot/demonhide-boots": {
+   "name": "Demonhide Boots",
+   "file": "models/items/foot/demonhide-boots.glb",
+   "identity": "FOOT.5.11",
+   "slot": "FOOT",
+   "baseIndex": 5,
+   "picture": "pictures/items/foot/demonhide-boots.webp",
+   "triangles": 22032,
+   "size": [
+    1.158,
+    1.048,
+    1.169
+   ],
+   "bytes": 490264
+  },
+  "items/foot/dragonskin-boots": {
+   "name": "Dragonskin Boots",
+   "file": "models/items/foot/dragonskin-boots.glb",
+   "identity": "FOOT.6.12",
+   "slot": "FOOT",
+   "baseIndex": 6,
+   "picture": "pictures/items/foot/dragonskin-boots.webp",
+   "triangles": 21994,
+   "size": [
+    1.077,
+    1.046,
+    1.082
+   ],
+   "bytes": 483152
+  },
+  "items/foot/studded-leather-boots": {
+   "name": "Studded Leather Boots",
+   "file": "models/items/foot/studded-leather-boots.glb",
+   "identity": "FOOT.7.13",
+   "slot": "FOOT",
+   "baseIndex": 7,
+   "picture": "pictures/items/foot/studded-leather-boots.webp",
+   "triangles": 21994,
+   "size": [
+    0.993,
+    0.87,
+    0.887
+   ],
+   "bytes": 494560
+  },
+  "items/foot/hard-leather-boots": {
+   "name": "Hard Leather Boots",
+   "file": "models/items/foot/hard-leather-boots.glb",
+   "identity": "FOOT.8.11",
+   "slot": "FOOT",
+   "baseIndex": 8,
+   "picture": "pictures/items/foot/hard-leather-boots.webp",
+   "triangles": 21994,
+   "size": [
+    0.99,
+    0.948,
+    0.885
+   ],
+   "bytes": 488964
+  },
+  "items/foot/leather-boots": {
+   "name": "Leather Boots",
+   "file": "models/items/foot/leather-boots.glb",
+   "identity": "FOOT.9.12",
+   "slot": "FOOT",
+   "baseIndex": 9,
+   "picture": "pictures/items/foot/leather-boots.webp",
+   "triangles": 21994,
+   "size": [
+    0.989,
+    0.838,
+    0.887
+   ],
+   "bytes": 487772
+  },
+  "items/foot/divine-slippers": {
+   "name": "Divine Slippers",
+   "file": "models/items/foot/divine-slippers.glb",
+   "identity": "FOOT.10.13",
+   "slot": "FOOT",
+   "baseIndex": 10,
+   "picture": "pictures/items/foot/divine-slippers.webp",
+   "triangles": 21992,
+   "size": [
+    0.921,
+    0.709,
+    1.027
+   ],
+   "bytes": 489532
+  },
+  "items/foot/silk-slippers": {
+   "name": "Silk Slippers",
+   "file": "models/items/foot/silk-slippers.glb",
+   "identity": "FOOT.11.11",
+   "slot": "FOOT",
+   "baseIndex": 11,
+   "picture": "pictures/items/foot/silk-slippers.webp",
+   "triangles": 21992,
+   "size": [
+    0.917,
+    0.442,
+    1.031
+   ],
+   "bytes": 487336
+  },
+  "items/foot/wool-shoes": {
+   "name": "Wool Shoes",
+   "file": "models/items/foot/wool-shoes.glb",
+   "identity": "FOOT.12.12",
+   "slot": "FOOT",
+   "baseIndex": 12,
+   "picture": "pictures/items/foot/wool-shoes.webp",
+   "triangles": 21986,
+   "size": [
+    1.047,
+    0.517,
+    0.92
+   ],
+   "bytes": 482784
+  },
+  "items/foot/linen-shoes": {
+   "name": "Linen Shoes",
+   "file": "models/items/foot/linen-shoes.glb",
+   "identity": "FOOT.13.13",
+   "slot": "FOOT",
+   "baseIndex": 13,
+   "picture": "pictures/items/foot/linen-shoes.webp",
+   "triangles": 21960,
+   "size": [
+    1.044,
+    0.408,
+    0.894
+   ],
+   "bytes": 484060
+  },
+  "items/foot/shoes": {
+   "name": "Shoes",
+   "file": "models/items/foot/shoes.glb",
+   "identity": "FOOT.14.11",
+   "slot": "FOOT",
+   "baseIndex": 14,
+   "picture": "pictures/items/foot/shoes.webp",
+   "triangles": 21990,
+   "size": [
+    0.971,
+    0.482,
+    0.847
+   ],
+   "bytes": 485376
+  },
+  "items/hand/holy-gauntlets": {
+   "name": "Holy Gauntlets",
+   "file": "models/items/hand/holy-gauntlets.glb",
+   "identity": "HAND.0.12",
+   "slot": "HAND",
+   "baseIndex": 0,
+   "picture": "pictures/items/hand/holy-gauntlets.webp",
+   "triangles": 21992,
+   "size": [
+    1.415,
+    1.196,
+    0.509
+   ],
+   "bytes": 487208
+  },
+  "items/hand/ornate-gauntlets": {
+   "name": "Ornate Gauntlets",
+   "file": "models/items/hand/ornate-gauntlets.glb",
+   "identity": "HAND.1.13",
+   "slot": "HAND",
+   "baseIndex": 1,
+   "picture": "pictures/items/hand/ornate-gauntlets.webp",
+   "triangles": 21992,
+   "size": [
+    1.424,
+    1.189,
+    0.564
+   ],
+   "bytes": 488416
+  },
+  "items/hand/gauntlets": {
+   "name": "Gauntlets",
+   "file": "models/items/hand/gauntlets.glb",
+   "identity": "HAND.2.11",
+   "slot": "HAND",
+   "baseIndex": 2,
+   "picture": "pictures/items/hand/gauntlets.webp",
+   "triangles": 21990,
+   "size": [
+    1.442,
+    1.181,
+    0.575
+   ],
+   "bytes": 482312
+  },
+  "items/hand/chain-gloves": {
+   "name": "Chain Gloves",
+   "file": "models/items/hand/chain-gloves.glb",
+   "identity": "HAND.3.12",
+   "slot": "HAND",
+   "baseIndex": 3,
+   "picture": "pictures/items/hand/chain-gloves.webp",
+   "triangles": 21930,
+   "size": [
+    1.459,
+    1.231,
+    0.5
+   ],
+   "bytes": 485472
+  },
+  "items/hand/heavy-gloves": {
+   "name": "Heavy Gloves",
+   "file": "models/items/hand/heavy-gloves.glb",
+   "identity": "HAND.4.13",
+   "slot": "HAND",
+   "baseIndex": 4,
+   "picture": "pictures/items/hand/heavy-gloves.webp",
+   "triangles": 21994,
+   "size": [
+    1.487,
+    1.134,
+    0.578
+   ],
+   "bytes": 488688
+  },
+  "items/hand/demons-hands": {
+   "name": "Demon's Hands",
+   "file": "models/items/hand/demons-hands.glb",
+   "identity": "HAND.5.11",
+   "slot": "HAND",
+   "baseIndex": 5,
+   "picture": "pictures/items/hand/demons-hands.webp",
+   "triangles": 22038,
+   "size": [
+    1.639,
+    1.317,
+    0.668
+   ],
+   "bytes": 490920
+  },
+  "items/hand/dragonskin-gloves": {
+   "name": "Dragonskin Gloves",
+   "file": "models/items/hand/dragonskin-gloves.glb",
+   "identity": "HAND.6.12",
+   "slot": "HAND",
+   "baseIndex": 6,
+   "picture": "pictures/items/hand/dragonskin-gloves.webp",
+   "triangles": 21900,
+   "size": [
+    1.477,
+    1.248,
+    0.544
+   ],
+   "bytes": 483988
+  },
+  "items/hand/studded-leather-gloves": {
+   "name": "Studded Leather Gloves",
+   "file": "models/items/hand/studded-leather-gloves.glb",
+   "identity": "HAND.7.13",
+   "slot": "HAND",
+   "baseIndex": 7,
+   "picture": "pictures/items/hand/studded-leather-gloves.webp",
+   "triangles": 21992,
+   "size": [
+    1.414,
+    1.184,
+    0.5
+   ],
+   "bytes": 494652
+  },
+  "items/hand/hard-leather-gloves": {
+   "name": "Hard Leather Gloves",
+   "file": "models/items/hand/hard-leather-gloves.glb",
+   "identity": "HAND.8.11",
+   "slot": "HAND",
+   "baseIndex": 8,
+   "picture": "pictures/items/hand/hard-leather-gloves.webp",
+   "triangles": 21996,
+   "size": [
+    1.453,
+    1.217,
+    0.579
+   ],
+   "bytes": 489412
+  },
+  "items/hand/leather-gloves": {
+   "name": "Leather Gloves",
+   "file": "models/items/hand/leather-gloves.glb",
+   "identity": "HAND.9.12",
+   "slot": "HAND",
+   "baseIndex": 9,
+   "picture": "pictures/items/hand/leather-gloves.webp",
+   "triangles": 21988,
+   "size": [
+    1.414,
+    1.187,
+    0.429
+   ],
+   "bytes": 490104
+  },
+  "items/hand/divine-gloves": {
+   "name": "Divine Gloves",
+   "file": "models/items/hand/divine-gloves.glb",
+   "identity": "HAND.10.13",
+   "slot": "HAND",
+   "baseIndex": 10,
+   "picture": "pictures/items/hand/divine-gloves.webp",
+   "triangles": 21990,
+   "size": [
+    1.55,
+    1.23,
+    0.668
+   ],
+   "bytes": 489908
+  },
+  "items/hand/silk-gloves": {
+   "name": "Silk Gloves",
+   "file": "models/items/hand/silk-gloves.glb",
+   "identity": "HAND.11.11",
+   "slot": "HAND",
+   "baseIndex": 11,
+   "picture": "pictures/items/hand/silk-gloves.webp",
+   "triangles": 21960,
+   "size": [
+    1.387,
+    1.194,
+    0.491
+   ],
+   "bytes": 480564
+  },
+  "items/hand/wool-gloves": {
+   "name": "Wool Gloves",
+   "file": "models/items/hand/wool-gloves.glb",
+   "identity": "HAND.12.12",
+   "slot": "HAND",
+   "baseIndex": 12,
+   "picture": "pictures/items/hand/wool-gloves.webp",
+   "triangles": 21912,
+   "size": [
+    1.482,
+    1.183,
+    0.599
+   ],
+   "bytes": 481636
+  },
+  "items/hand/linen-gloves": {
+   "name": "Linen Gloves",
+   "file": "models/items/hand/linen-gloves.glb",
+   "identity": "HAND.13.13",
+   "slot": "HAND",
+   "baseIndex": 13,
+   "picture": "pictures/items/hand/linen-gloves.webp",
+   "triangles": 21994,
+   "size": [
+    1.428,
+    1.191,
+    0.472
+   ],
+   "bytes": 485116
+  },
+  "items/hand/gloves": {
+   "name": "Gloves",
+   "file": "models/items/hand/gloves.glb",
+   "identity": "HAND.14.11",
+   "slot": "HAND",
+   "baseIndex": 14,
+   "picture": "pictures/items/hand/gloves.webp",
+   "triangles": 21992,
+   "size": [
+    1.403,
+    1.039,
+    0.418
+   ],
+   "bytes": 482036
+  },
+  "items/neck/necklace": {
+   "name": "Necklace",
+   "file": "models/items/neck/necklace.glb",
+   "identity": "NECK.0.12",
+   "slot": "NECK",
+   "baseIndex": 0,
+   "picture": "pictures/items/neck/necklace.webp",
+   "triangles": 21988,
+   "size": [
+    1.268,
+    1.665,
+    0.25
+   ],
+   "bytes": 491600
+  },
+  "items/neck/amulet": {
+   "name": "Amulet",
+   "file": "models/items/neck/amulet.glb",
+   "identity": "NECK.1.13",
+   "slot": "NECK",
+   "baseIndex": 1,
+   "picture": "pictures/items/neck/amulet.webp",
+   "triangles": 21986,
+   "size": [
+    0.944,
+    1.84,
+    0.202
+   ],
+   "bytes": 490532
+  },
+  "items/neck/pendant": {
+   "name": "Pendant",
+   "file": "models/items/neck/pendant.glb",
+   "identity": "NECK.2.11",
+   "slot": "NECK",
+   "baseIndex": 2,
+   "picture": "pictures/items/neck/pendant.webp",
+   "triangles": 20780,
+   "size": [
+    0.893,
+    1.744,
+    0.407
+   ],
+   "bytes": 461044
+  },
+  "items/ring/gold-ring": {
+   "name": "Gold Ring",
+   "file": "models/items/ring/gold-ring.glb",
+   "identity": "RING.0.12",
+   "slot": "RING",
+   "baseIndex": 0,
+   "picture": "pictures/items/ring/gold-ring.webp",
+   "triangles": 21990,
+   "size": [
+    1.19,
+    1.514,
+    0.54
+   ],
+   "bytes": 487908
+  },
+  "items/ring/silver-ring": {
+   "name": "Silver Ring",
+   "file": "models/items/ring/silver-ring.glb",
+   "identity": "RING.1.12",
+   "slot": "RING",
+   "baseIndex": 1,
+   "picture": "pictures/items/ring/silver-ring.webp",
+   "triangles": 21990,
+   "size": [
+    1.221,
+    1.671,
+    0.29
+   ],
+   "bytes": 488168
+  },
+  "items/ring/bronze-ring": {
+   "name": "Bronze Ring",
+   "file": "models/items/ring/bronze-ring.glb",
+   "identity": "RING.2.12",
+   "slot": "RING",
+   "baseIndex": 2,
+   "picture": "pictures/items/ring/bronze-ring.webp",
+   "triangles": 21990,
+   "size": [
+    1.212,
+    1.437,
+    0.405
+   ],
+   "bytes": 489020
+  },
+  "items/ring/platinum-ring": {
+   "name": "Platinum Ring",
+   "file": "models/items/ring/platinum-ring.glb",
+   "identity": "RING.3.12",
+   "slot": "RING",
+   "baseIndex": 3,
+   "picture": "pictures/items/ring/platinum-ring.webp",
+   "triangles": 21990,
+   "size": [
+    1.092,
+    1.586,
+    0.539
+   ],
+   "bytes": 487868
+  },
+  "items/ring/titanium-ring": {
+   "name": "Titanium Ring",
+   "file": "models/items/ring/titanium-ring.glb",
+   "identity": "RING.4.12",
+   "slot": "RING",
+   "baseIndex": 4,
+   "picture": "pictures/items/ring/titanium-ring.webp",
+   "triangles": 21994,
+   "size": [
+    1.177,
+    1.359,
+    0.353
+   ],
+   "bytes": 489340
+  }
+ },
+ "marks": {
+  "marks/orders/power": {
+   "name": "Power",
+   "file": "models/marks/orders/power.glb",
+   "index": 0,
+   "picture": "pictures/marks/orders/power.webp",
+   "triangles": 7998,
+   "size": [
+    1.846,
+    1.847,
+    0.829
+   ],
+   "bytes": 178624
+  },
+  "marks/orders/giants": {
+   "name": "Giants",
+   "file": "models/marks/orders/giants.glb",
+   "index": 1,
+   "picture": "pictures/marks/orders/giants.webp",
+   "triangles": 7998,
+   "size": [
+    1.34,
+    1.887,
+    0.536
+   ],
+   "bytes": 177576
+  },
+  "marks/orders/titans": {
+   "name": "Titans",
+   "file": "models/marks/orders/titans.glb",
+   "index": 2,
+   "picture": "pictures/marks/orders/titans.webp",
+   "triangles": 7998,
+   "size": [
+    1.481,
+    1.982,
+    0.84
+   ],
+   "bytes": 178704
+  },
+  "marks/orders/skill": {
+   "name": "Skill",
+   "file": "models/marks/orders/skill.glb",
+   "index": 3,
+   "picture": "pictures/marks/orders/skill.webp",
+   "triangles": 7998,
+   "size": [
+    1.416,
+    1.931,
+    0.476
+   ],
+   "bytes": 179880
+  },
+  "marks/orders/perfection": {
+   "name": "Perfection",
+   "file": "models/marks/orders/perfection.glb",
+   "index": 4,
+   "picture": "pictures/marks/orders/perfection.webp",
+   "triangles": 7998,
+   "size": [
+    1.907,
+    1.906,
+    0.606
+   ],
+   "bytes": 179456
+  },
+  "marks/orders/brilliance": {
+   "name": "Brilliance",
+   "file": "models/marks/orders/brilliance.glb",
+   "index": 5,
+   "picture": "pictures/marks/orders/brilliance.webp",
+   "triangles": 7992,
+   "size": [
+    2.018,
+    2.024,
+    0.711
+   ],
+   "bytes": 179360
+  },
+  "marks/orders/enlightenment": {
+   "name": "Enlightenment",
+   "file": "models/marks/orders/enlightenment.glb",
+   "index": 6,
+   "picture": "pictures/marks/orders/enlightenment.webp",
+   "triangles": 7992,
+   "size": [
+    1.776,
+    1.735,
+    0.598
+   ],
+   "bytes": 181116
+  },
+  "marks/orders/protection": {
+   "name": "Protection",
+   "file": "models/marks/orders/protection.glb",
+   "index": 7,
+   "picture": "pictures/marks/orders/protection.webp",
+   "triangles": 7994,
+   "size": [
+    1.745,
+    1.801,
+    0.577
+   ],
+   "bytes": 178760
+  },
+  "marks/orders/anger": {
+   "name": "Anger",
+   "file": "models/marks/orders/anger.glb",
+   "index": 8,
+   "picture": "pictures/marks/orders/anger.webp",
+   "triangles": 7998,
+   "size": [
+    1.638,
+    1.762,
+    0.889
+   ],
+   "bytes": 180100
+  },
+  "marks/orders/rage": {
+   "name": "Rage",
+   "file": "models/marks/orders/rage.glb",
+   "index": 9,
+   "picture": "pictures/marks/orders/rage.webp",
+   "triangles": 8026,
+   "size": [
+    2.046,
+    1.912,
+    0.654
+   ],
+   "bytes": 183040
+  },
+  "marks/orders/fury": {
+   "name": "Fury",
+   "file": "models/marks/orders/fury.glb",
+   "index": 10,
+   "picture": "pictures/marks/orders/fury.webp",
+   "triangles": 7998,
+   "size": [
+    1.294,
+    1.905,
+    0.678
+   ],
+   "bytes": 178700
+  },
+  "marks/orders/vitriol": {
+   "name": "Vitriol",
+   "file": "models/marks/orders/vitriol.glb",
+   "index": 11,
+   "picture": "pictures/marks/orders/vitriol.webp",
+   "triangles": 7996,
+   "size": [
+    1.337,
+    1.891,
+    1.192
+   ],
+   "bytes": 180084
+  },
+  "marks/orders/fox": {
+   "name": "Fox",
+   "file": "models/marks/orders/fox.glb",
+   "index": 12,
+   "picture": "pictures/marks/orders/fox.webp",
+   "triangles": 7996,
+   "size": [
+    1.476,
+    1.91,
+    0.661
+   ],
+   "bytes": 178896
+  },
+  "marks/orders/detection": {
+   "name": "Detection",
+   "file": "models/marks/orders/detection.glb",
+   "index": 13,
+   "picture": "pictures/marks/orders/detection.webp",
+   "triangles": 7994,
+   "size": [
+    2.001,
+    1.984,
+    0.611
+   ],
+   "bytes": 179300
+  },
+  "marks/orders/reflection": {
+   "name": "Reflection",
+   "file": "models/marks/orders/reflection.glb",
+   "index": 14,
+   "picture": "pictures/marks/orders/reflection.webp",
+   "triangles": 7996,
+   "size": [
+    2.011,
+    1.985,
+    0.33
+   ],
+   "bytes": 179852
+  },
+  "marks/orders/twins": {
+   "name": "Twins",
+   "file": "models/marks/orders/twins.glb",
+   "index": 15,
+   "picture": "pictures/marks/orders/twins.webp",
+   "triangles": 7996,
+   "size": [
+    1.996,
+    2.001,
+    0.633
+   ],
+   "bytes": 180080
+  },
+  "marks/first-names/agony": {
+   "name": "Agony",
+   "file": "models/marks/first-names/agony.glb",
+   "index": 0,
+   "picture": "pictures/marks/first-names/agony.webp",
+   "triangles": 7996,
+   "size": [
+    1.28,
+    2.045,
+    1.604
+   ],
+   "bytes": 179932
+  },
+  "marks/first-names/apocalypse": {
+   "name": "Apocalypse",
+   "file": "models/marks/first-names/apocalypse.glb",
+   "index": 1,
+   "picture": "pictures/marks/first-names/apocalypse.webp",
+   "triangles": 7994,
+   "size": [
+    1.238,
+    1.934,
+    1.301
+   ],
+   "bytes": 179936
+  },
+  "marks/first-names/armageddon": {
+   "name": "Armageddon",
+   "file": "models/marks/first-names/armageddon.glb",
+   "index": 2,
+   "picture": "pictures/marks/first-names/armageddon.webp",
+   "triangles": 7996,
+   "size": [
+    1.595,
+    2.089,
+    0.393
+   ],
+   "bytes": 178868
+  },
+  "marks/first-names/beast": {
+   "name": "Beast",
+   "file": "models/marks/first-names/beast.glb",
+   "index": 3,
+   "picture": "pictures/marks/first-names/beast.webp",
+   "triangles": 8018,
+   "size": [
+    1.447,
+    1.751,
+    1.539
+   ],
+   "bytes": 180448
+  },
+  "marks/first-names/behemoth": {
+   "name": "Behemoth",
+   "file": "models/marks/first-names/behemoth.glb",
+   "index": 4,
+   "picture": "pictures/marks/first-names/behemoth.webp",
+   "triangles": 8066,
+   "size": [
+    1.557,
+    1.785,
+    1.798
+   ],
+   "bytes": 181676
+  },
+  "marks/first-names/blight": {
+   "name": "Blight",
+   "file": "models/marks/first-names/blight.glb",
+   "index": 5,
+   "picture": "pictures/marks/first-names/blight.webp",
+   "triangles": 7996,
+   "size": [
+    1.532,
+    1.993,
+    0.698
+   ],
+   "bytes": 179048
+  },
+  "marks/first-names/blood": {
+   "name": "Blood",
+   "file": "models/marks/first-names/blood.glb",
+   "index": 6,
+   "picture": "pictures/marks/first-names/blood.webp",
+   "triangles": 7996,
+   "size": [
+    1.061,
+    1.833,
+    1.079
+   ],
+   "bytes": 178704
+  },
+  "marks/first-names/bramble": {
+   "name": "Bramble",
+   "file": "models/marks/first-names/bramble.glb",
+   "index": 7,
+   "picture": "pictures/marks/first-names/bramble.webp",
+   "triangles": 7998,
+   "size": [
+    1.268,
+    2.01,
+    0.746
+   ],
+   "bytes": 179896
+  },
+  "marks/first-names/brimstone": {
+   "name": "Brimstone",
+   "file": "models/marks/first-names/brimstone.glb",
+   "index": 8,
+   "picture": "pictures/marks/first-names/brimstone.webp",
+   "triangles": 7996,
+   "size": [
+    1.243,
+    2.006,
+    1.042
+   ],
+   "bytes": 178500
+  },
+  "marks/first-names/brood": {
+   "name": "Brood",
+   "file": "models/marks/first-names/brood.glb",
+   "index": 9,
+   "picture": "pictures/marks/first-names/brood.webp",
+   "triangles": 8110,
+   "size": [
+    1.433,
+    1.447,
+    1.435
+   ],
+   "bytes": 182164
+  },
+  "marks/first-names/carrion": {
+   "name": "Carrion",
+   "file": "models/marks/first-names/carrion.glb",
+   "index": 10,
+   "picture": "pictures/marks/first-names/carrion.webp",
+   "triangles": 8046,
+   "size": [
+    1.32,
+    1.765,
+    1.121
+   ],
+   "bytes": 182380
+  },
+  "marks/first-names/cataclysm": {
+   "name": "Cataclysm",
+   "file": "models/marks/first-names/cataclysm.glb",
+   "index": 11,
+   "picture": "pictures/marks/first-names/cataclysm.webp",
+   "triangles": 7998,
+   "size": [
+    1.218,
+    1.818,
+    1.557
+   ],
+   "bytes": 179728
+  },
+  "marks/first-names/chimeric": {
+   "name": "Chimeric",
+   "file": "models/marks/first-names/chimeric.glb",
+   "index": 12,
+   "picture": "pictures/marks/first-names/chimeric.webp",
+   "triangles": 7992,
+   "size": [
+    1.615,
+    1.705,
+    0.882
+   ],
+   "bytes": 180320
+  },
+  "marks/first-names/corpse": {
+   "name": "Corpse",
+   "file": "models/marks/first-names/corpse.glb",
+   "index": 13,
+   "picture": "pictures/marks/first-names/corpse.webp",
+   "triangles": 8068,
+   "size": [
+    0.999,
+    1.757,
+    0.556
+   ],
+   "bytes": 180504
+  },
+  "marks/first-names/corruption": {
+   "name": "Corruption",
+   "file": "models/marks/first-names/corruption.glb",
+   "index": 14,
+   "picture": "pictures/marks/first-names/corruption.webp",
+   "triangles": 7998,
+   "size": [
+    1.327,
+    1.809,
+    0.843
+   ],
+   "bytes": 178656
+  },
+  "marks/first-names/damnation": {
+   "name": "Damnation",
+   "file": "models/marks/first-names/damnation.glb",
+   "index": 15,
+   "picture": "pictures/marks/first-names/damnation.webp",
+   "triangles": 7998,
+   "size": [
+    1.211,
+    1.904,
+    1.103
+   ],
+   "bytes": 178520
+  },
+  "marks/first-names/death": {
+   "name": "Death",
+   "file": "models/marks/first-names/death.glb",
+   "index": 16,
+   "picture": "pictures/marks/first-names/death.webp",
+   "triangles": 7996,
+   "size": [
+    1.116,
+    1.952,
+    1.04
+   ],
+   "bytes": 179876
+  },
+  "marks/first-names/demon": {
+   "name": "Demon",
+   "file": "models/marks/first-names/demon.glb",
+   "index": 17,
+   "picture": "pictures/marks/first-names/demon.webp",
+   "triangles": 7998,
+   "size": [
+    1.629,
+    1.82,
+    0.893
+   ],
+   "bytes": 178944
+  },
+  "marks/first-names/dire": {
+   "name": "Dire",
+   "file": "models/marks/first-names/dire.glb",
+   "index": 18,
+   "picture": "pictures/marks/first-names/dire.webp",
+   "triangles": 8090,
+   "size": [
+    1.001,
+    1.751,
+    1.43
+   ],
+   "bytes": 182272
+  },
+  "marks/first-names/dragon": {
+   "name": "Dragon",
+   "file": "models/marks/first-names/dragon.glb",
+   "index": 19,
+   "picture": "pictures/marks/first-names/dragon.webp",
+   "triangles": 8010,
+   "size": [
+    1.887,
+    2.227,
+    1.566
+   ],
+   "bytes": 179664
+  },
+  "marks/first-names/dread": {
+   "name": "Dread",
+   "file": "models/marks/first-names/dread.glb",
+   "index": 20,
+   "picture": "pictures/marks/first-names/dread.webp",
+   "triangles": 8032,
+   "size": [
+    0.998,
+    1.817,
+    0.787
+   ],
+   "bytes": 179692
+  },
+  "marks/first-names/doom": {
+   "name": "Doom",
+   "file": "models/marks/first-names/doom.glb",
+   "index": 21,
+   "picture": "pictures/marks/first-names/doom.webp",
+   "triangles": 7996,
+   "size": [
+    1.826,
+    1.652,
+    1.42
+   ],
+   "bytes": 178844
+  },
+  "marks/first-names/dusk": {
+   "name": "Dusk",
+   "file": "models/marks/first-names/dusk.glb",
+   "index": 22,
+   "picture": "pictures/marks/first-names/dusk.webp",
+   "triangles": 7994,
+   "size": [
+    1.962,
+    1.891,
+    1.24
+   ],
+   "bytes": 180956
+  },
+  "marks/first-names/eagle": {
+   "name": "Eagle",
+   "file": "models/marks/first-names/eagle.glb",
+   "index": 23,
+   "picture": "pictures/marks/first-names/eagle.webp",
+   "triangles": 8066,
+   "size": [
+    1.751,
+    1.562,
+    0.812
+   ],
+   "bytes": 182792
+  },
+  "marks/first-names/empyrean": {
+   "name": "Empyrean",
+   "file": "models/marks/first-names/empyrean.glb",
+   "index": 24,
+   "picture": "pictures/marks/first-names/empyrean.webp",
+   "triangles": 7998,
+   "size": [
+    1.393,
+    2.056,
+    1.206
+   ],
+   "bytes": 179952
+  },
+  "marks/first-names/fate": {
+   "name": "Fate",
+   "file": "models/marks/first-names/fate.glb",
+   "index": 25,
+   "picture": "pictures/marks/first-names/fate.webp",
+   "triangles": 7998,
+   "size": [
+    1.302,
+    1.832,
+    0.923
+   ],
+   "bytes": 178616
+  },
+  "marks/first-names/foe": {
+   "name": "Foe",
+   "file": "models/marks/first-names/foe.glb",
+   "index": 26,
+   "picture": "pictures/marks/first-names/foe.webp",
+   "triangles": 7992,
+   "size": [
+    1.279,
+    2.036,
+    0.85
+   ],
+   "bytes": 182288
+  },
+  "marks/first-names/gale": {
+   "name": "Gale",
+   "file": "models/marks/first-names/gale.glb",
+   "index": 27,
+   "picture": "pictures/marks/first-names/gale.webp",
+   "triangles": 7998,
+   "size": [
+    1.65,
+    1.867,
+    0.227
+   ],
+   "bytes": 178840
+  },
+  "marks/first-names/ghoul": {
+   "name": "Ghoul",
+   "file": "models/marks/first-names/ghoul.glb",
+   "index": 28,
+   "picture": "pictures/marks/first-names/ghoul.webp",
+   "triangles": 8136,
+   "size": [
+    1.468,
+    1.867,
+    1.106
+   ],
+   "bytes": 184504
+  },
+  "marks/first-names/gloom": {
+   "name": "Gloom",
+   "file": "models/marks/first-names/gloom.glb",
+   "index": 29,
+   "picture": "pictures/marks/first-names/gloom.webp",
+   "triangles": 7996,
+   "size": [
+    1.39,
+    1.991,
+    0.808
+   ],
+   "bytes": 180136
+  },
+  "marks/first-names/glyph": {
+   "name": "Glyph",
+   "file": "models/marks/first-names/glyph.glb",
+   "index": 30,
+   "picture": "pictures/marks/first-names/glyph.webp",
+   "triangles": 7998,
+   "size": [
+    1.124,
+    1.708,
+    0.313
+   ],
+   "bytes": 178652
+  },
+  "marks/first-names/golem": {
+   "name": "Golem",
+   "file": "models/marks/first-names/golem.glb",
+   "index": 31,
+   "picture": "pictures/marks/first-names/golem.webp",
+   "triangles": 7996,
+   "size": [
+    1.543,
+    1.731,
+    0.613
+   ],
+   "bytes": 178992
+  },
+  "marks/first-names/grim": {
+   "name": "Grim",
+   "file": "models/marks/first-names/grim.glb",
+   "index": 32,
+   "picture": "pictures/marks/first-names/grim.webp",
+   "triangles": 7998,
+   "size": [
+    1.442,
+    1.47,
+    1.438
+   ],
+   "bytes": 179080
+  },
+  "marks/first-names/hate": {
+   "name": "Hate",
+   "file": "models/marks/first-names/hate.glb",
+   "index": 33,
+   "picture": "pictures/marks/first-names/hate.webp",
+   "triangles": 7998,
+   "size": [
+    1.334,
+    1.876,
+    1.328
+   ],
+   "bytes": 180384
+  },
+  "marks/first-names/havoc": {
+   "name": "Havoc",
+   "file": "models/marks/first-names/havoc.glb",
+   "index": 34,
+   "picture": "pictures/marks/first-names/havoc.webp",
+   "triangles": 7996,
+   "size": [
+    1.867,
+    1.762,
+    0.979
+   ],
+   "bytes": 179992
+  },
+  "marks/first-names/honour": {
+   "name": "Honour",
+   "file": "models/marks/first-names/honour.glb",
+   "index": 35,
+   "picture": "pictures/marks/first-names/honour.webp",
+   "triangles": 7996,
+   "size": [
+    1.231,
+    1.882,
+    0.38
+   ],
+   "bytes": 180976
+  },
+  "marks/first-names/horror": {
+   "name": "Horror",
+   "file": "models/marks/first-names/horror.glb",
+   "index": 36,
+   "picture": "pictures/marks/first-names/horror.webp",
+   "triangles": 7998,
+   "size": [
+    1.211,
+    1.981,
+    0.725
+   ],
+   "bytes": 178752
+  },
+  "marks/first-names/hypnotic": {
+   "name": "Hypnotic",
+   "file": "models/marks/first-names/hypnotic.glb",
+   "index": 37,
+   "picture": "pictures/marks/first-names/hypnotic.webp",
+   "triangles": 7984,
+   "size": [
+    1.314,
+    1.897,
+    0.842
+   ],
+   "bytes": 176324
+  },
+  "marks/first-names/kraken": {
+   "name": "Kraken",
+   "file": "models/marks/first-names/kraken.glb",
+   "index": 38,
+   "picture": "pictures/marks/first-names/kraken.webp",
+   "triangles": 8068,
+   "size": [
+    1.995,
+    1.81,
+    1.256
+   ],
+   "bytes": 180416
+  },
+  "marks/first-names/loath": {
+   "name": "Loath",
+   "file": "models/marks/first-names/loath.glb",
+   "index": 39,
+   "picture": "pictures/marks/first-names/loath.webp",
+   "triangles": 8076,
+   "size": [
+    1.713,
+    1.327,
+    1.463
+   ],
+   "bytes": 183420
+  },
+  "marks/first-names/maelstrom": {
+   "name": "Maelstrom",
+   "file": "models/marks/first-names/maelstrom.glb",
+   "index": 40,
+   "picture": "pictures/marks/first-names/maelstrom.webp",
+   "triangles": 7996,
+   "size": [
+    1.554,
+    2.073,
+    1.635
+   ],
+   "bytes": 178888
+  },
+  "marks/first-names/mind": {
+   "name": "Mind",
+   "file": "models/marks/first-names/mind.glb",
+   "index": 41,
+   "picture": "pictures/marks/first-names/mind.webp",
+   "triangles": 7994,
+   "size": [
+    1.781,
+    2.15,
+    1.199
+   ],
+   "bytes": 179976
+  },
+  "marks/first-names/miracle": {
+   "name": "Miracle",
+   "file": "models/marks/first-names/miracle.glb",
+   "index": 42,
+   "picture": "pictures/marks/first-names/miracle.webp",
+   "triangles": 7996,
+   "size": [
+    1.133,
+    2.183,
+    0.542
+   ],
+   "bytes": 179652
+  },
+  "marks/first-names/morbid": {
+   "name": "Morbid",
+   "file": "models/marks/first-names/morbid.glb",
+   "index": 43,
+   "picture": "pictures/marks/first-names/morbid.webp",
+   "triangles": 7996,
+   "size": [
+    1.088,
+    1.424,
+    0.988
+   ],
+   "bytes": 179856
+  },
+  "marks/first-names/oblivion": {
+   "name": "Oblivion",
+   "file": "models/marks/first-names/oblivion.glb",
+   "index": 44,
+   "picture": "pictures/marks/first-names/oblivion.webp",
+   "triangles": 7996,
+   "size": [
+    1.603,
+    1.924,
+    0.927
+   ],
+   "bytes": 180040
+  },
+  "marks/first-names/onslaught": {
+   "name": "Onslaught",
+   "file": "models/marks/first-names/onslaught.glb",
+   "index": 45,
+   "picture": "pictures/marks/first-names/onslaught.webp",
+   "triangles": 7996,
+   "size": [
+    1.319,
+    1.921,
+    0.581
+   ],
+   "bytes": 180500
+  },
+  "marks/first-names/pain": {
+   "name": "Pain",
+   "file": "models/marks/first-names/pain.glb",
+   "index": 46,
+   "picture": "pictures/marks/first-names/pain.webp",
+   "triangles": 7996,
+   "size": [
+    1.699,
+    1.79,
+    0.842
+   ],
+   "bytes": 180252
+  },
+  "marks/first-names/pandemonium": {
+   "name": "Pandemonium",
+   "file": "models/marks/first-names/pandemonium.glb",
+   "index": 47,
+   "picture": "pictures/marks/first-names/pandemonium.webp",
+   "triangles": 7994,
+   "size": [
+    1.615,
+    1.907,
+    0.737
+   ],
+   "bytes": 179544
+  },
+  "marks/first-names/phoenix": {
+   "name": "Phoenix",
+   "file": "models/marks/first-names/phoenix.glb",
+   "index": 48,
+   "picture": "pictures/marks/first-names/phoenix.webp",
+   "triangles": 8078,
+   "size": [
+    1.641,
+    1.991,
+    0.665
+   ],
+   "bytes": 184228
+  },
+  "marks/first-names/plague": {
+   "name": "Plague",
+   "file": "models/marks/first-names/plague.glb",
+   "index": 49,
+   "picture": "pictures/marks/first-names/plague.webp",
+   "triangles": 7998,
+   "size": [
+    1.24,
+    1.781,
+    1.677
+   ],
+   "bytes": 180024
+  },
+  "marks/first-names/rage": {
+   "name": "Rage",
+   "file": "models/marks/first-names/rage.glb",
+   "index": 50,
+   "picture": "pictures/marks/first-names/rage.webp",
+   "triangles": 7996,
+   "size": [
+    1.697,
+    2.233,
+    0.841
+   ],
+   "bytes": 179924
+  },
+  "marks/first-names/rapture": {
+   "name": "Rapture",
+   "file": "models/marks/first-names/rapture.glb",
+   "index": 51,
+   "picture": "pictures/marks/first-names/rapture.webp",
+   "triangles": 7998,
+   "size": [
+    1.656,
+    1.947,
+    0.846
+   ],
+   "bytes": 180044
+  },
+  "marks/first-names/rune": {
+   "name": "Rune",
+   "file": "models/marks/first-names/rune.glb",
+   "index": 52,
+   "picture": "pictures/marks/first-names/rune.webp",
+   "triangles": 7998,
+   "size": [
+    1.131,
+    1.746,
+    0.707
+   ],
+   "bytes": 178640
+  },
+  "marks/first-names/skull": {
+   "name": "Skull",
+   "file": "models/marks/first-names/skull.glb",
+   "index": 53,
+   "picture": "pictures/marks/first-names/skull.webp",
+   "triangles": 7998,
+   "size": [
+    1.642,
+    1.823,
+    1.271
+   ],
+   "bytes": 177528
+  },
+  "marks/first-names/sol": {
+   "name": "Sol",
+   "file": "models/marks/first-names/sol.glb",
+   "index": 54,
+   "picture": "pictures/marks/first-names/sol.webp",
+   "triangles": 7996,
+   "size": [
+    1.794,
+    2.006,
+    0.837
+   ],
+   "bytes": 179240
+  },
+  "marks/first-names/soul": {
+   "name": "Soul",
+   "file": "models/marks/first-names/soul.glb",
+   "index": 55,
+   "picture": "pictures/marks/first-names/soul.webp",
+   "triangles": 8024,
+   "size": [
+    1.156,
+    2.047,
+    0.842
+   ],
+   "bytes": 180492
+  },
+  "marks/first-names/sorrow": {
+   "name": "Sorrow",
+   "file": "models/marks/first-names/sorrow.glb",
+   "index": 56,
+   "picture": "pictures/marks/first-names/sorrow.webp",
+   "triangles": 8002,
+   "size": [
+    1.196,
+    1.478,
+    1.262
+   ],
+   "bytes": 180112
+  },
+  "marks/first-names/spirit": {
+   "name": "Spirit",
+   "file": "models/marks/first-names/spirit.glb",
+   "index": 57,
+   "picture": "pictures/marks/first-names/spirit.webp",
+   "triangles": 7998,
+   "size": [
+    1.215,
+    1.733,
+    0.839
+   ],
+   "bytes": 178900
+  },
+  "marks/first-names/storm": {
+   "name": "Storm",
+   "file": "models/marks/first-names/storm.glb",
+   "index": 58,
+   "picture": "pictures/marks/first-names/storm.webp",
+   "triangles": 7994,
+   "size": [
+    1.532,
+    2.014,
+    0.886
+   ],
+   "bytes": 179872
+  },
+  "marks/first-names/tempest": {
+   "name": "Tempest",
+   "file": "models/marks/first-names/tempest.glb",
+   "index": 59,
+   "picture": "pictures/marks/first-names/tempest.webp",
+   "triangles": 7996,
+   "size": [
+    2.08,
+    2.016,
+    0.797
+   ],
+   "bytes": 179796
+  },
+  "marks/first-names/torment": {
+   "name": "Torment",
+   "file": "models/marks/first-names/torment.glb",
+   "index": 60,
+   "picture": "pictures/marks/first-names/torment.webp",
+   "triangles": 7996,
+   "size": [
+    1.423,
+    1.852,
+    1.003
+   ],
+   "bytes": 179736
+  },
+  "marks/first-names/vengeance": {
+   "name": "Vengeance",
+   "file": "models/marks/first-names/vengeance.glb",
+   "index": 61,
+   "picture": "pictures/marks/first-names/vengeance.webp",
+   "triangles": 7994,
+   "size": [
+    1.201,
+    2.111,
+    0.829
+   ],
+   "bytes": 180124
+  },
+  "marks/first-names/victory": {
+   "name": "Victory",
+   "file": "models/marks/first-names/victory.glb",
+   "index": 62,
+   "picture": "pictures/marks/first-names/victory.webp",
+   "triangles": 7996,
+   "size": [
+    2.045,
+    1.874,
+    0.873
+   ],
+   "bytes": 181496
+  },
+  "marks/first-names/viper": {
+   "name": "Viper",
+   "file": "models/marks/first-names/viper.glb",
+   "index": 63,
+   "picture": "pictures/marks/first-names/viper.webp",
+   "triangles": 8118,
+   "size": [
+    1.336,
+    1.752,
+    1.319
+   ],
+   "bytes": 183908
+  },
+  "marks/first-names/vortex": {
+   "name": "Vortex",
+   "file": "models/marks/first-names/vortex.glb",
+   "index": 64,
+   "picture": "pictures/marks/first-names/vortex.webp",
+   "triangles": 7996,
+   "size": [
+    1.45,
+    1.896,
+    1.516
+   ],
+   "bytes": 181120
+  },
+  "marks/first-names/woe": {
+   "name": "Woe",
+   "file": "models/marks/first-names/woe.glb",
+   "index": 65,
+   "picture": "pictures/marks/first-names/woe.webp",
+   "triangles": 7998,
+   "size": [
+    1.647,
+    1.975,
+    0.795
+   ],
+   "bytes": 178712
+  },
+  "marks/first-names/wrath": {
+   "name": "Wrath",
+   "file": "models/marks/first-names/wrath.glb",
+   "index": 66,
+   "picture": "pictures/marks/first-names/wrath.webp",
+   "triangles": 7992,
+   "size": [
+    2.245,
+    1.75,
+    0.585
+   ],
+   "bytes": 179896
+  },
+  "marks/first-names/lights": {
+   "name": "Light's",
+   "file": "models/marks/first-names/lights.glb",
+   "index": 67,
+   "picture": "pictures/marks/first-names/lights.webp",
+   "triangles": 7996,
+   "size": [
+    1.364,
+    2.023,
+    0.842
+   ],
+   "bytes": 180104
+  },
+  "marks/first-names/shimmering": {
+   "name": "Shimmering",
+   "file": "models/marks/first-names/shimmering.glb",
+   "index": 68,
+   "picture": "pictures/marks/first-names/shimmering.webp",
+   "triangles": 7996,
+   "size": [
+    1.711,
+    1.935,
+    0.721
+   ],
+   "bytes": 180004
+  },
+  "marks/last-names/bane": {
+   "name": "Bane",
+   "file": "models/marks/last-names/bane.glb",
+   "index": 0,
+   "picture": "pictures/marks/last-names/bane.webp",
+   "triangles": 7998,
+   "size": [
+    1.475,
+    1.96,
+    0.488
+   ],
+   "bytes": 177496
+  },
+  "marks/last-names/root": {
+   "name": "Root",
+   "file": "models/marks/last-names/root.glb",
+   "index": 1,
+   "picture": "pictures/marks/last-names/root.webp",
+   "triangles": 7998,
+   "size": [
+    1.396,
+    1.78,
+    0.401
+   ],
+   "bytes": 177572
+  },
+  "marks/last-names/bite": {
+   "name": "Bite",
+   "file": "models/marks/last-names/bite.glb",
+   "index": 2,
+   "picture": "pictures/marks/last-names/bite.webp",
+   "triangles": 7998,
+   "size": [
+    1.782,
+    1.61,
+    0.365
+   ],
+   "bytes": 177756
+  },
+  "marks/last-names/song": {
+   "name": "Song",
+   "file": "models/marks/last-names/song.glb",
+   "index": 3,
+   "picture": "pictures/marks/last-names/song.webp",
+   "triangles": 8000,
+   "size": [
+    1.375,
+    1.596,
+    0.304
+   ],
+   "bytes": 177560
+  },
+  "marks/last-names/roar": {
+   "name": "Roar",
+   "file": "models/marks/last-names/roar.glb",
+   "index": 4,
+   "picture": "pictures/marks/last-names/roar.webp",
+   "triangles": 7994,
+   "size": [
+    1.802,
+    2.009,
+    0.826
+   ],
+   "bytes": 180260
+  },
+  "marks/last-names/grasp": {
+   "name": "Grasp",
+   "file": "models/marks/last-names/grasp.glb",
+   "index": 5,
+   "picture": "pictures/marks/last-names/grasp.webp",
+   "triangles": 7998,
+   "size": [
+    1.183,
+    1.831,
+    0.616
+   ],
+   "bytes": 178656
+  },
+  "marks/last-names/instrument": {
+   "name": "Instrument",
+   "file": "models/marks/last-names/instrument.glb",
+   "index": 6,
+   "picture": "pictures/marks/last-names/instrument.webp",
+   "triangles": 7998,
+   "size": [
+    1.402,
+    1.596,
+    0.316
+   ],
+   "bytes": 178812
+  },
+  "marks/last-names/glow": {
+   "name": "Glow",
+   "file": "models/marks/last-names/glow.glb",
+   "index": 7,
+   "picture": "pictures/marks/last-names/glow.webp",
+   "triangles": 7998,
+   "size": [
+    1.4,
+    1.399,
+    0.73
+   ],
+   "bytes": 180352
+  },
+  "marks/last-names/bender": {
+   "name": "Bender",
+   "file": "models/marks/last-names/bender.glb",
+   "index": 8,
+   "picture": "pictures/marks/last-names/bender.webp",
+   "triangles": 7998,
+   "size": [
+    1.108,
+    1.663,
+    0.457
+   ],
+   "bytes": 177296
+  },
+  "marks/last-names/shadow": {
+   "name": "Shadow",
+   "file": "models/marks/last-names/shadow.glb",
+   "index": 9,
+   "picture": "pictures/marks/last-names/shadow.webp",
+   "triangles": 7998,
+   "size": [
+    0.97,
+    1.565,
+    0.171
+   ],
+   "bytes": 178752
+  },
+  "marks/last-names/whisper": {
+   "name": "Whisper",
+   "file": "models/marks/last-names/whisper.glb",
+   "index": 10,
+   "picture": "pictures/marks/last-names/whisper.webp",
+   "triangles": 7996,
+   "size": [
+    1.154,
+    1.626,
+    0.202
+   ],
+   "bytes": 178520
+  },
+  "marks/last-names/shout": {
+   "name": "Shout",
+   "file": "models/marks/last-names/shout.glb",
+   "index": 11,
+   "picture": "pictures/marks/last-names/shout.webp",
+   "triangles": 7998,
+   "size": [
+    1.271,
+    1.688,
+    1.555
+   ],
+   "bytes": 178580
+  },
+  "marks/last-names/growl": {
+   "name": "Growl",
+   "file": "models/marks/last-names/growl.glb",
+   "index": 12,
+   "picture": "pictures/marks/last-names/growl.webp",
+   "triangles": 7998,
+   "size": [
+    1.218,
+    1.531,
+    0.368
+   ],
+   "bytes": 178708
+  },
+  "marks/last-names/tear": {
+   "name": "Tear",
+   "file": "models/marks/last-names/tear.glb",
+   "index": 13,
+   "picture": "pictures/marks/last-names/tear.webp",
+   "triangles": 7998,
+   "size": [
+    1.192,
+    1.244,
+    0.728
+   ],
+   "bytes": 178788
+  },
+  "marks/last-names/peak": {
+   "name": "Peak",
+   "file": "models/marks/last-names/peak.glb",
+   "index": 14,
+   "picture": "pictures/marks/last-names/peak.webp",
+   "triangles": 7998,
+   "size": [
+    1.87,
+    1.517,
+    1.634
+   ],
+   "bytes": 177260
+  },
+  "marks/last-names/form": {
+   "name": "Form",
+   "file": "models/marks/last-names/form.glb",
+   "index": 15,
+   "picture": "pictures/marks/last-names/form.webp",
+   "triangles": 7998,
+   "size": [
+    0.651,
+    1.68,
+    0.612
+   ],
+   "bytes": 178688
+  },
+  "marks/last-names/sun": {
+   "name": "Sun",
+   "file": "models/marks/last-names/sun.glb",
+   "index": 16,
+   "picture": "pictures/marks/last-names/sun.webp",
+   "triangles": 7998,
+   "size": [
+    1.473,
+    1.454,
+    0.442
+   ],
+   "bytes": 178200
+  },
+  "marks/last-names/moon": {
+   "name": "Moon",
+   "file": "models/marks/last-names/moon.glb",
+   "index": 17,
+   "picture": "pictures/marks/last-names/moon.webp",
+   "triangles": 7998,
+   "size": [
+    1.343,
+    1.705,
+    0.31
+   ],
+   "bytes": 178716
+  }
+ },
+ "folk": {
+  "folk/human": {
+   "name": "Human",
+   "file": "models/folk/human.glb",
+   "code": "1~0-0-1e-1e-0-3-1-0-0-0-0-0-0-0~_______~Human",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1072064
+  },
+  "folk/elf": {
+   "name": "Elf",
+   "file": "models/folk/elf.glb",
+   "code": "1~1-1-1e-1e-0-4-1-0-0-0-0-0-1-0~_______~Elf",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1273536
+  },
+  "folk/dwarf": {
+   "name": "Dwarf",
+   "file": "models/folk/dwarf.glb",
+   "code": "1~2-2-1e-1e-0-7-1-3-0-0-0-0-2-0~_______~Dwarf",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1089972
+  },
+  "folk/giant": {
+   "name": "Giant",
+   "file": "models/folk/giant.glb",
+   "code": "1~3-0-1e-1e-0-1-1-0-0-0-0-0-3-0~_______~Giant",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1072056
+  },
+  "folk/orc": {
+   "name": "Orc",
+   "file": "models/folk/orc.glb",
+   "code": "1~4-1-1e-1e-0-8-1-0-0-0-0-0-4-0~_______~Orc",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1122900
+  },
+  "folk/goblin": {
+   "name": "Goblin",
+   "file": "models/folk/goblin.glb",
+   "code": "1~5-2-1e-1e-0-0-1-0-0-0-0-0-5-0~_______~Goblin",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1100064
+  },
+  "folk/demonkin": {
+   "name": "Demonkin",
+   "file": "models/folk/demonkin.glb",
+   "code": "1~6-0-1e-1e-0-4-1-0-0-0-0-0-6-0~_______~Demonkin",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1351292
+  },
+  "folk/dragonkin": {
+   "name": "Dragonkin",
+   "file": "models/folk/dragonkin.glb",
+   "code": "1~7-1-1e-1e-0-0-1-0-0-0-0-0-7-0~_______~Dragonkin",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1239752
+  },
+  "folk/foxfolk": {
+   "name": "Foxfolk",
+   "file": "models/folk/foxfolk.glb",
+   "code": "1~8-2-1e-1e-0-0-1-0-0-0-0-0-0-0~_______~Foxfolk",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1052172
+  },
+  "folk/owlfolk": {
+   "name": "Owlfolk",
+   "file": "models/folk/owlfolk.glb",
+   "code": "1~9-0-1e-1e-0-0-1-0-0-0-0-0-1-0~_______~Owlfolk",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1173548
+  },
+  "folk/frogfolk": {
+   "name": "Frogfolk",
+   "file": "models/folk/frogfolk.glb",
+   "code": "1~a-1-1e-1e-0-0-1-0-0-0-0-0-2-0~_______~Frogfolk",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1088768
+  },
+  "folk/mothfolk": {
+   "name": "Mothfolk",
+   "file": "models/folk/mothfolk.glb",
+   "code": "1~b-2-1e-1e-0-0-1-0-0-0-0-0-3-0~_______~Mothfolk",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1361160
+  },
+  "folk/sporefolk": {
+   "name": "Sporefolk",
+   "file": "models/folk/sporefolk.glb",
+   "code": "1~c-0-1e-1e-0-0-1-0-0-0-0-0-4-0~_______~Sporefolk",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 1276412
+  },
+  "folk/boneling": {
+   "name": "Boneling",
+   "file": "models/folk/boneling.glb",
+   "code": "1~d-1-1e-1e-0-0-1-0-0-0-0-0-5-0~_______~Boneling",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 849840
+  },
+  "folk/clayborn": {
+   "name": "Clayborn",
+   "file": "models/folk/clayborn.glb",
+   "code": "1~e-2-1e-1e-0-0-1-0-0-0-0-0-6-0~_______~Clayborn",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 922620
+  },
+  "folk/adventurer-with-bag-1307": {
+   "name": "Adventurer with bag 1307",
+   "file": "models/folk/adventurer-with-bag-1307.glb",
+   "code": "1~8-0-1e-1e-1-3-1-0-0-0-0-0-0-0~17.2_4.19.0.16.16_5.8_3.15.2_14.11_9.9_0.0_4.14~Adventurer",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 5617964
+  }
+ },
+ "world": {
+  "world/arch": {
+   "name": "arch",
+   "file": "models/world/arch.glb",
+   "triangles": 22496,
+   "size": [
+    2.115,
+    2.227,
+    0.457
+   ],
+   "bytes": 496284
+  },
+  "world/flower": {
+   "name": "flower",
+   "file": "models/world/flower.glb",
+   "triangles": 1196,
+   "size": [
+    0.312,
+    0.434,
+    0.319
+   ],
+   "bytes": 27848
+  },
+  "world/mushroom": {
+   "name": "mushroom",
+   "file": "models/world/mushroom.glb",
+   "triangles": 2092,
+   "size": [
+    0.4,
+    0.41,
+    0.403
+   ],
+   "bytes": 47556
+  },
+  "world/column": {
+   "name": "column",
+   "file": "models/world/column.glb",
+   "triangles": 14496,
+   "size": [
+    0.612,
+    2.058,
+    0.611
+   ],
+   "bytes": 320348
+  },
+  "world/giant-crown": {
+   "name": "giant crown",
+   "file": "models/world/giant-crown.glb",
+   "triangles": 17552,
+   "size": [
+    4.398,
+    3,
+    4.369
+   ],
+   "bytes": 388732
+  },
+  "world/ember": {
+   "name": "ember",
+   "file": "models/world/ember.glb",
+   "triangles": 3860,
+   "size": [
+    0.415,
+    0.963,
+    0.398
+   ],
+   "bytes": 86476
+  },
+  "world/hollow-fist": {
+   "name": "hollow fist",
+   "file": "models/world/hollow-fist.glb",
+   "creature": true,
+   "triangles": 4828,
+   "size": [
+    1.241,
+    1.645,
+    1.588
+   ],
+   "bytes": 107744
+  },
+  "world/giant-hammer": {
+   "name": "giant hammer",
+   "file": "models/world/giant-hammer.glb",
+   "triangles": 8572,
+   "size": [
+    2.048,
+    5,
+    0.751
+   ],
+   "bytes": 189280
+  },
+  "world/giant-helm": {
+   "name": "giant helm",
+   "file": "models/world/giant-helm.glb",
+   "triangles": 19220,
+   "size": [
+    2.531,
+    4.6,
+    4.064
+   ],
+   "bytes": 414692
+  },
+  "world/the-hollow": {
+   "name": "the hollow",
+   "file": "models/world/the-hollow.glb",
+   "creature": true,
+   "triangles": 26000,
+   "size": [
+    3.37,
+    3.751,
+    3.401
+   ],
+   "bytes": 570604
+  },
+  "world/house": {
+   "name": "house",
+   "file": "models/world/house.glb",
+   "triangles": 26000,
+   "size": [
+    1.395,
+    1.299,
+    1.15
+   ],
+   "bytes": 572768
+  },
+  "world/house-small": {
+   "name": "house small",
+   "file": "models/world/house-small.glb",
+   "triangles": 25998,
+   "size": [
+    1.393,
+    1.299,
+    1.161
+   ],
+   "bytes": 572776
+  },
+  "world/husk": {
+   "name": "husk",
+   "file": "models/world/husk.glb",
+   "creature": true,
+   "triangles": 10040,
+   "size": [
+    1.381,
+    0.898,
+    0.941
+   ],
+   "bytes": 222196
+  },
+  "world/kiln": {
+   "name": "kiln",
+   "file": "models/world/kiln.glb",
+   "triangles": 26000,
+   "size": [
+    4.114,
+    3.887,
+    5.057
+   ],
+   "bytes": 573680
+  },
+  "world/pine": {
+   "name": "pine",
+   "file": "models/world/pine.glb",
+   "triangles": 18528,
+   "size": [
+    1.081,
+    1.979,
+    1.074
+   ],
+   "bytes": 407700
+  },
+  "world/pine-tall": {
+   "name": "pine tall",
+   "file": "models/world/pine-tall.glb",
+   "triangles": 18404,
+   "size": [
+    1.08,
+    1.983,
+    1.076
+   ],
+   "bytes": 404960
+  },
+  "world/giant-ring": {
+   "name": "giant ring",
+   "file": "models/world/giant-ring.glb",
+   "triangles": 11716,
+   "size": [
+    2.361,
+    3,
+    1.049
+   ],
+   "bytes": 259160
+  },
+  "world/rock": {
+   "name": "rock",
+   "file": "models/world/rock.glb",
+   "triangles": 4468,
+   "size": [
+    0.862,
+    0.481,
+    0.67
+   ],
+   "bytes": 99760
+  },
+  "world/rock-flat": {
+   "name": "rock flat",
+   "file": "models/world/rock-flat.glb",
+   "triangles": 4400,
+   "size": [
+    0.807,
+    0.502,
+    0.668
+   ],
+   "bytes": 98272
+  },
+  "world/broken-column": {
+   "name": "broken column",
+   "file": "models/world/broken-column.glb",
+   "triangles": 11560,
+   "size": [
+    0.608,
+    1.86,
+    0.607
+   ],
+   "bytes": 255712
+  },
+  "world/song-slab": {
+   "name": "song slab",
+   "file": "models/world/song-slab.glb",
+   "triangles": 14216,
+   "size": [
+    2.305,
+    0.213,
+    2.306
+   ],
+   "bytes": 314260
+  },
+  "world/spitter": {
+   "name": "spitter",
+   "file": "models/world/spitter.glb",
+   "creature": true,
+   "triangles": 18916,
+   "size": [
+    1.238,
+    1.425,
+    1.241
+   ],
+   "bytes": 417684
+  },
+  "world/stepping-stone": {
+   "name": "stepping stone",
+   "file": "models/world/stepping-stone.glb",
+   "triangles": 14040,
+   "size": [
+    1.998,
+    0.57,
+    2.017
+   ],
+   "bytes": 309824
+  },
+  "world/stone-of-enlightenment": {
+   "name": "stone of Enlightenment",
+   "file": "models/world/stone-of-enlightenment.glb",
+   "triangles": 14428,
+   "size": [
+    1.117,
+    2.121,
+    0.802
+   ],
+   "bytes": 319180
+  },
+  "world/stone-of-the-fox": {
+   "name": "stone of the Fox",
+   "file": "models/world/stone-of-the-fox.glb",
+   "triangles": 18236,
+   "size": [
+    1.12,
+    2.101,
+    0.763
+   ],
+   "bytes": 403040
+  },
+  "world/stone-of-the-twins": {
+   "name": "stone of the Twins",
+   "file": "models/world/stone-of-the-twins.glb",
+   "triangles": 21092,
+   "size": [
+    1.081,
+    2.094,
+    0.753
+   ],
+   "bytes": 465916
+  },
+  "world/stone-of-power": {
+   "name": "stone of Power",
+   "file": "models/world/stone-of-power.glb",
+   "triangles": 23136,
+   "size": [
+    1.123,
+    2.123,
+    0.862
+   ],
+   "bytes": 510600
+  },
+  "world/giant-sword": {
+   "name": "giant sword",
+   "file": "models/world/giant-sword.glb",
+   "triangles": 5752,
+   "size": [
+    2.414,
+    6.252,
+    0.429
+   ],
+   "bytes": 128632
+  },
+  "world/tree-green": {
+   "name": "tree green",
+   "file": "models/world/tree-green.glb",
+   "triangles": 19968,
+   "size": [
+    1.263,
+    1.968,
+    1.321
+   ],
+   "bytes": 440852
+  },
+  "world/tree-autumn": {
+   "name": "tree autumn",
+   "file": "models/world/tree-autumn.glb",
+   "triangles": 19936,
+   "size": [
+    1.367,
+    2.047,
+    1.405
+   ],
+   "bytes": 440152
+  },
+  "world/grass": {
+   "name": "grass",
+   "file": "models/world/grass.glb",
+   "triangles": 716,
+   "size": [
+    0.283,
+    0.439,
+    0.134
+   ],
+   "bytes": 17128
+  }
+ }
+}

@@ -1,0 +1,12 @@
+// Builds the evidence for full coverage. Recipes: every valid descriptor with --all, else a stratified sample.
+// Meshes: a sample that touches every base, Order, prefix, suffix and greatness at least once.
+//   node scripts/coverage.mjs [--all] [--recipes-only]
+import fs from 'node:fs'; globalThis.self = globalThis;
+const { SLOTS, catalog, enumerateValidDescriptors, identity } = await import('../src/protocol/index.js'), { plan, carve } = await import('../src/sculpt/index.js'), all = process.argv.includes('--all');
+const need = new Set(), list = []; for (const s of SLOTS) for (const d of enumerateValidDescriptors(s)) list.push(d);
+const marks = (d) => [`base ${d.slot}.${d.baseIndex}`, `greatness ${d.greatness}`, d.orderIndex != null && `order ${d.orderIndex}`, d.orderIndex != null && `order ${d.orderIndex} ${d.slot}`, d.namePrefixIndex != null && `prefix ${d.namePrefixIndex}`, d.nameSuffixIndex != null && `suffix ${d.nameSuffixIndex}`, d.nameSuffixIndex != null && `suffix ${d.nameSuffixIndex} ${d.slot}`, d.namePrefixIndex != null && `named ${d.slot}.${d.baseIndex}`].filter(Boolean);
+for (const d of list) marks(d).forEach((m) => need.add(m)); const total = need.size, sample = []; for (let i = 0, step = 7919; i < list.length && need.size; i++) { const d = list[(i * step) % list.length], m = marks(d).filter((x) => need.has(x)); if (m.length) { sample.push(d); m.forEach((x) => need.delete(x)); } }
+const out = { descriptors: list.length, traitMarks: total, meshed: { count: 0, detail: 0.3, failures: [] }, recipes: { count: 0, exhaustive: all, failures: [] } };
+if (!process.argv.includes('--recipes-only')) for (const d of sample) { try { const p = carve(d, 0.3); for (const x of p) { if (!x.index.length) throw new Error(`${x.name} is empty`); for (const v of x.position) if (!Number.isFinite(v)) throw new Error(`${x.name} has a broken vertex`); } let low = 9; for (const x of p) for (let i = 1; i < x.position.length; i += 3) low = Math.min(low, x.position[i]); out.meshed.count++; } catch (e) { out.meshed.failures.push([identity(d), e.message]); console.log(identity(d), e.message); } }
+for (let i = 0; i < list.length; i += all ? 1 : 37) { try { plan(list[i]); out.recipes.count++; } catch (e) { out.recipes.failures.push([identity(list[i]), e.message]); if (out.recipes.failures.length < 20) console.log(identity(list[i]), e.stack.split('\n').slice(0, 3).join(' ')); } }
+fs.writeFileSync('data/coverage-report.json', JSON.stringify(out, null, 2)); console.log(JSON.stringify(out).slice(0, 600));

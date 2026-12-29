@@ -1,0 +1,14 @@
+{
+  "descriptors": 73387,
+  "traitMarks": 489,
+  "meshed": {
+    "count": 235,
+    "detail": 0.3,
+    "failures": []
+  },
+  "recipes": {
+    "count": 1984,
+    "exhaustive": false,
+    "failures": []
+  }
+}

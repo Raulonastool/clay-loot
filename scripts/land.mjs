@@ -1,0 +1,31 @@
+// The hills the inhabitants stand on: public/land/hill-<n>.webp. Each repeats sideways without a seam.
+//   node scripts/land.mjs [n] [--draft]
+import sharp from 'sharp'; import * as P from '../film/props.mjs';
+const THREE = await import('three'), { default: createGL } = await import('gl'), kit = await import('claymation/kit'), { LIGHT } = await import('../src/scene/present.js');
+export const W = 16, H = 9.6, FOOT = 5.5; // world units: how wide one hill is, how tall its picture, and how far up the picture people stand
+const { sin, cos, PI, max, min, hypot } = Math, TAU = PI * 2, draft = process.argv.includes('--draft'), RX = draft ? 1200 : 3600, RY = Math.round(RX * H / W);
+const nz = (x, z, s, k = 1) => { const a = x / W * TAU, R = W / TAU * k; return kit.noise3(cos(a) * R + 40, sin(a) * R + s * 9.7, z * k + s * 3.1); };
+const mixc = (a, b, t) => new THREE.Color(a).lerp(new THREE.Color(b), t);
+function hill(seed, color, edge) { const nx = 420, nv = 130, g = new THREE.PlaneGeometry(1, 1, nx, nv), p = g.attributes.position, c = new Float32Array(p.count * 3), A = new THREE.Color(color), B = new THREE.Color(edge), q = new THREE.Color();
+  for (let j = 0; j <= nv; j++) for (let i = 0; i <= nx; i++) { const n = j * (nx + 1) + i, x = (i / nx - 0.5) * W, v = j / nv; let z, y; if (v < 0.5) { z = -2.6 + v * 2 * 3.5; y = 0; } else { const u = (v - 0.5) * 2, a = min(1, u * 2.2) * 1.36; z = 0.9 + 0.75 * sin(a) + max(0, u - 0.45) * 0.5; y = -0.75 * (1 - cos(a)) - max(0, u - 0.45) * 12; }
+    const roll = 0.16 * nz(x, z * 0.35, seed, 0.42) * (z < -0.9 ? 1.9 : 1), lump = 0.055 * nz(x, z + y, seed + 5, 1.5); y += roll + lump + (z < -1 ? -0.06 * (z + 1) ** 2 + 0.3 * max(0, nz(x, 0, seed + 9, 0.3)) : 0); z += 0.1 * nz(x, y, seed + 2, 1.1) * (v > 0.5 ? 1 : 0);
+    p.setXYZ(n, x, y, z); const k = min(1, max(0, 0.38 + 0.55 * nz(x, z + y, seed + 7, 0.7) + 0.25 * nz(x, z + y, seed + 8, 2.4))) * 0.55 + min(0.42, max(0, -y - 0.3) * 0.16); q.copy(A).lerp(B, k); q.toArray(c, n * 3); }
+  g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.computeVertexNormals(); const N = g.attributes.normal; for (let j = 0; j <= nv; j++) { const a = j * (nx + 1), b = a + nx; for (let k = 0; k < 3; k++) { const m = (N.array[a * 3 + k] + N.array[b * 3 + k]) / 2; N.array[a * 3 + k] = N.array[b * 3 + k] = m; } }
+  const m = new THREE.Mesh(g, kit.clay(0xffffff, { vertexColors: true, scale: 1.6, detail: 1.25, prints: 0.5, shine: 0.12, tint: 0.55, wax: 0.7, boil: 0, side: THREE.DoubleSide })); m.receiveShadow = m.castShadow = true; return m; }
+const giant = (id, h, x, z, tilt, sink, ry = 0.3) => (s) => { const m = P.item(id, { height: h, detail: draft ? 0.4 : 0.8 }), g = P.G(m); g.position.set(x, -sink, z); g.rotation.set(0, ry, tilt); s.add(g); };
+const at = (o, x, z, s = 1, ry = 0, tilt = 0) => (sc) => { const g = P.put(o(), x, -0.05, z, s, ry); g.rotation.z = tilt; sc.add(g); };
+const T = (x, z, s, k = 1, c) => at(() => P.tree(k, c), x, z, s, k), N = (x, z, s, k = 1, c) => at(() => P.pine(k, c), x, z, s, k), K = (x, z, s, k = 1) => at(() => P.rock(k), x, z, s, k * 1.7), C = (h, b, x, z, s = 1, tilt = 0) => at(() => P.column(h, b), x, z, s, 0.2, tilt);
+const LAND = [
+  { c: 0x94ad72, e: 0x6b8a60, put: [giant('HEAD.0.12', 2.5, -3.9, -1.7, -0.28, 0.75, 0.45), T(-6.3, -1.8, 1.15, 1), T(1.4, -1.9, 0.95, 2), T(2.5, -2.1, 1.3, 3), K(5.6, -1.3, 0.9, 2), K(-0.7, -1.7, 0.6, 1), C(2, true, 5.9, -1.9, 1.1), K(-2.0, 1.25, 0.32, 3), K(6.6, 1.2, 0.26, 1)] },
+  { c: 0xd9a557, e: 0xb8783f, put: [giant('WEAPON.8.12', 4.4, 4.3, -1.6, 2.92, -2.75, 0.2), C(2, false, -5.9, -1.8, 1.15), C(2, true, -4.5, -1.8, 1.15), C(2, true, -3.1, -2, 1.1, 0.12), K(1.0, -1.8, 1.1, 0), K(6.2, -1.6, 0.8, 1), K(2.0, 1.25, 0.3, 2), K(-6.5, 1.2, 0.24, 3)] },
+  { c: 0xc97f68, e: 0x98564f, put: [giant('HEAD.10.12', 1.7, 0.6, -1.8, 0.24, 0.55, 0.3), N(-6.2, -1.9, 1.1, 1, 0x77805a), N(-5.1, -2.1, 1.35, 2, 0x6d7856), K(-2.6, -1.7, 0.9, 3), at(() => P.arch(0xc9a78f), 5.2, -1.9, 0.95, -0.2), K(3.4, -1.5, 0.5, 1), K(-4.0, 1.25, 0.3, 0)] },
+  { c: 0x9a8fc0, e: 0x6d638f, put: [at(() => P.tower(3, 0xb7aebf), -5, -2.1, 0.95), giant('RING.0.12', 2.4, 4.6, -1.7, 0.16, 0.8, 0.5), N(-3.5, -1.9, 0.95, 3, 0x6b7f86), N(-2.7, -2.1, 1.2, 1, 0x61747e), K(1.2, -1.7, 0.85, 1), K(6.7, -1.5, 0.6, 2), K(0.2, 1.25, 0.28, 3)] },
+  { c: 0x6fa39b, e: 0x47767a, put: [giant('WEAPON.0.12', 3.9, -4.6, -1.7, -0.3, 0.7, 0.35), T(4.6, -1.9, 1.25, 1, 0x8c9a58), T(5.8, -2.1, 1, 3, 0x7d9060), K(-1.4, -1.7, 1, 2), C(2, true, 1.7, -1.9, 1.05, -0.1), K(3.0, -1.6, 0.5, 0), K(-6.6, -1.5, 0.7, 1), K(5.0, 1.25, 0.3, 1)] },
+];
+const only = process.argv.slice(2).find((x) => /^\d+$/.test(x)), gl = createGL(RX, RY, { preserveDrawingBuffer: true, alpha: true }), canvas = { width: RX, height: RY, style: {}, addEventListener() {}, removeEventListener() {}, getContext: () => gl }, r = new THREE.WebGLRenderer({ canvas, context: gl, alpha: true, premultipliedAlpha: false }); r.setSize(RX, RY, false);
+for (const [i, L] of LAND.entries()) { if (only != null && +only !== i) continue; const scene = new THREE.Scene(), set = kit.claySet(scene, { backdrop: 0xffffff, size: 14, light: LIGHT, shadowSize: 9.5, lampSize: 0.1 }); set.backdrop.visible = false; kit.setupRenderer(r, set); r.setClearColor(0, 0); scene.background = null;
+  scene.add(hill(i + 1, L.c, L.e)); const props = new THREE.Group(); scene.add(props); L.put.forEach((f) => f(props)); // far things take a little of the hill's colour, as they would through air
+  props.traverse((m) => { if (m.isMesh) { m.material = m.material.clone(); m.material.onBeforeCompile ??= () => {}; m.material.color?.lerp(mixc(L.c, 0xffffff, 0.3), 0.34); m.castShadow = m.receiveShadow = true; } });
+  const cam = new THREE.OrthographicCamera(-W / 2, W / 2, H - FOOT, -FOOT, 0.1, 80), a = 0.2; cam.position.set(0, sin(a) * 30, cos(a) * 30); cam.lookAt(0, 0, 0); cam.updateMatrixWorld(true); r.render(scene, cam);
+  const px = Buffer.alloc(RX * RY * 4); gl.readPixels(0, 0, RX, RY, gl.RGBA, gl.UNSIGNED_BYTE, px); const pic = sharp(px, { raw: { width: RX, height: RY, channels: 4 } }).flip().resize(draft ? 1200 : 2400); await pic.webp({ quality: 84, alphaQuality: 90 }).toFile(draft ? `/tmp/hill-${i}.webp` : `public/land/hill-${i}.webp`); console.log('hill', i, Math.round(process.uptime()), 's'); }
+process.exit(0);

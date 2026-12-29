@@ -1,0 +1,9 @@
+// Runs the gallery's real Stage headlessly and photographs it: one piece, two side by side, and a phone.
+import sharp from 'sharp'; import createGL from 'gl'; const G = globalThis; G.self = G; G.matchMedia = () => ({ matches: true }); G.requestAnimationFrame = () => 0; G.devicePixelRatio = 1; G.innerWidth = 1200; G.innerHeight = 760;
+const { Stage } = await import('../src/gallery/stage.js'), { carve } = await import('../src/sculpt/index.js'), { parseIdentity } = await import('../src/protocol/index.js'), out = process.argv[2] ?? '/tmp';
+for (const [name, W, H, free, ids, yaw] of [['one', 1200, 760, { x: 24, y: 76, w: 750, h: 630 }, ['WEAPON.2.20.12.17.2'], 0.6], ['two', 1200, 760, { x: 24, y: 76, w: 750, h: 630 }, ['HEAD.2.20.11.32.17', 'HEAD.2.5'], 0.3], ['phone', 390, 844, { x: 12, y: 66, w: 366, h: 378 }, ['NECK.2.20.5.20.17'], 0]]) {
+  const gl = createGL(W, H, { preserveDrawingBuffer: true }), on = {}, c = { width: W, height: H, clientWidth: W, clientHeight: H, style: {}, addEventListener: (k, f) => (on[k] = f), removeEventListener() {}, getContext: () => gl, setPointerCapture() {} };
+  const s = new Stage(c); s.on = true; s.free = free; s.two = ids.length > 1; ids.forEach((id, i) => { if (!parseIdentity(id)) throw new Error(id); s.put(i, id, carve(parseIdentity(id), 0.5), false); });
+  on.pointerdown({ pointerId: 1, clientX: 100, clientY: 100 }); on.pointermove({ pointerId: 1, clientX: 100 + yaw / 0.009, clientY: 110, buttons: 1 }); on.pointerup({ pointerId: 1 }); if (Math.abs(s.yaw - yaw) > 0.02) throw new Error('drag did not turn it'); s.draw();
+  const px = Buffer.alloc(W * H * 4); gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, px); await sharp(px, { raw: { width: W, height: H, channels: 4 } }).flip().removeAlpha().png().toFile(`${out}/studio-${name}.png`); s.clear(0); s.clear(1); console.log(name, s.r.info.memory);
+}

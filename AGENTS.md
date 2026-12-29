@@ -29,3 +29,7 @@ Read [Loot: An Inheritance of Ages](docs/LORE.md), the approved foundational ess
 4. Report the known gaps and next work, showing actual rendered results. Establish a testable path from one descriptor to a sculpted and exportable object before expanding.
 
 The [roadmap](docs/ROADMAP.md) contains the full acceptance criteria. Treat it as a completion checklist, not a list of optional ideas.
+
+## Cross-project reuse
+
+Treat `assets/` as the canonical portable library and [the asset reuse guide](docs/ASSET-REUSE.md) as the entry point for downstream projects. Prefer existing manifest keys and stable relative paths; record the source revision whenever copying an asset. Keep game-specific adaptations in the consuming project. When regenerating exports, update `assets/manifest.json` and `assets/checksums.sha256` together. The exported models do not bake the app's clay shader effects; consult the source for rendering parity. Do not select a new license or overwrite the collected Mordecai lore without owner direction.

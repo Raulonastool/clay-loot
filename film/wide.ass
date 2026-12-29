@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: M,EB Garamond Medium,72,&H00E6F1F8,&H70060A10,&H90000000,0,1,3.272727272727273,1.8,2,60,60,58
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:03.54,0:00:07.18,M,{\fad(140,140)}When the ancient world feared for its future,
+Dialogue: 0,0:00:07.22,0:00:11.97,M,{\fad(140,140)}it did not preserve only its crowns\Nand magnificent weapons.
+Dialogue: 0,0:00:12.01,0:00:15.45,M,{\fad(140,140)}It preserved shirts, shoes,
+Dialogue: 0,0:00:15.54,0:00:18.73,M,{\fad(140,140)}books and simple rings.
+Dialogue: 0,0:00:19.02,0:00:23.53,M,{\fad(140,140)}Perhaps its understanding of value\Nwas different from our own.
+Dialogue: 0,0:00:24.14,0:00:28.82,M,{\fad(140,140)}Among the things that have survived\Nare tablets of black clay,
+Dialogue: 0,0:00:28.86,0:00:31.31,M,{\fad(140,140)}each bearing eight inscriptions.
+Dialogue: 0,0:00:32.09,0:00:37.88,M,{\fad(140,140)}The possessions of an adventurer\Nwhose life has largely been lost to history.
+Dialogue: 0,0:00:37.92,0:00:42.42,M,{\fad(140,140)}We know these inscriptions as\NLoot (for Adventurers).
+Dialogue: 0,0:00:44.12,0:00:47.60,M,{\fad(140,140)}Through an ancient practice\Nknown as Deriving,
+Dialogue: 0,0:00:48.13,0:00:52.86,M,{\fad(140,140)}an object could become a vessel\Nfor the experiences of its bearer.
+Dialogue: 0,0:00:53.93,0:00:58.53,M,{\fad(140,140)}Greatness was not an inherent quality\Nof gold or steel.
+Dialogue: 0,0:00:58.81,0:01:02.66,M,{\fad(140,140)}It was something accumulated\Nthrough existence.
+Dialogue: 0,0:01:09.29,0:01:14.28,M,{\fad(140,140)}A humble shirt might acquire a Greatness\Nthat a king's crown never knew.
+Dialogue: 0,0:01:14.32,0:01:17.33,M,{\fad(140,140)}And as these objects grew in Greatness,
+Dialogue: 0,0:01:17.69,0:01:20.40,M,{\fad(140,140)}aspects of their identity were revealed.
+Dialogue: 0,0:01:20.44,0:01:22.10,M,{\fad(140,140)}An affinity.
+Dialogue: 0,0:01:22.51,0:01:24.14,M,{\fad(140,140)}A name.
+Dialogue: 0,0:01:24.66,0:01:26.38,M,{\fad(140,140)}A legacy.
+Dialogue: 0,0:01:28.37,0:01:32.23,M,{\fad(140,140)}Sixteen affinities were known\Nto the ancient world.
+Dialogue: 0,0:01:32.99,0:01:36.86,M,{\fad(140,140)}Eight belonged to Light,\Nand eight to Dark.
+Dialogue: 0,0:01:37.97,0:01:42.33,M,{\fad(140,140)}Neither was inherently good,\Nnor inherently evil.
+Dialogue: 0,0:01:46.41,0:01:49.80,M,{\fad(140,140)}The confidence of Power\Ncould become arrogance.
+Dialogue: 0,0:01:50.87,0:01:55.12,M,{\fad(140,140)}The compassion of Protection\Ncould become possession.
+Dialogue: 0,0:01:56.21,0:02:00.57,M,{\fad(140,140)}And Anger, so often regarded\Nwith suspicion,
+Dialogue: 0,0:02:00.77,0:02:06.12,M,{\fad(140,140)}might be the first indication\Nthat an injustice had become intolerable.
+Dialogue: 0,0:02:07.33,0:02:09.91,M,{\fad(140,140)}Like the succession of day and night,
+Dialogue: 0,0:02:09.95,0:02:13.60,M,{\fad(140,140)}the world depended upon\Nthe existence of both.
+Dialogue: 0,0:02:14.59,0:02:18.73,M,{\fad(140,140)}What brought about the great Calamity\Nremains uncertain.
+Dialogue: 0,0:02:20.05,0:02:23.15,M,{\fad(140,140)}Perhaps someone sought\Nto extinguish suffering.
+Dialogue: 0,0:02:23.77,0:02:27.10,M,{\fad(140,140)}Perhaps someone sought\Nto extinguish weakness.
+Dialogue: 0,0:02:27.47,0:02:30.85,M,{\fad(140,140)}Both ambitions have inspired\Nterrible things.
+Dialogue: 0,0:02:30.89,0:02:34.76,M,{\fad(140,140)}Whether it happened once,\Nor has happened many times,
+Dialogue: 0,0:02:34.80,0:02:36.66,M,{\fad(140,140)}we cannot say.
+Dialogue: 0,0:02:37.31,0:02:42.73,M,{\fad(140,140)}But the adventurers who inscribed these tablets\Nunderstood something of the future.
+Dialogue: 0,0:02:42.77,0:02:45.93,M,{\fad(140,140)}They could not know\Nwho would discover their possessions,
+Dialogue: 0,0:02:45.97,0:02:50.66,M,{\fad(140,140)}or what struggles those possessions\Nmight one day help them overcome.
+Dialogue: 0,0:02:51.03,0:02:54.76,M,{\fad(140,140)}All they could do was\Npreserve the possibility.
+Dialogue: 0,0:02:55.62,0:02:58.80,M,{\fad(140,140)}And so we have returned to the clay.
+Dialogue: 0,0:02:59.78,0:03:03.15,M,{\fad(140,140)}Through a process we call\Nthe Second Firing,
+Dialogue: 0,0:03:03.34,0:03:07.70,M,{\fad(140,140)}we seek to give form to the identities\Nthat have endured.
+Dialogue: 0,0:03:08.38,0:03:12.59,M,{\fad(140,140)}These are not merely the relics\Nof a forgotten world.
+Dialogue: 0,0:03:13.21,0:03:17.62,M,{\fad(140,140)}They are the inheritance\Nof unfinished adventures.
+Dialogue: 0,0:03:19.31,0:03:21.57,M,{\fad(140,140)}You may call me Mordecai.
+Dialogue: 0,0:03:23.00,0:03:27.25,M,{\fad(140,140)}And I believe there is still much\Nfor us to discover.

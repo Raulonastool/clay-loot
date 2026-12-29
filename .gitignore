@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+.playwright-cli/
+film/.cache/
+film/shots/
+film/audio/mix.wav
+var/
+backups/
+packs/

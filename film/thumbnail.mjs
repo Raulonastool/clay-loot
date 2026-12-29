@@ -1,0 +1,9 @@
+// node film/thumbnail.mjs   one frame of the last walk, framed and lit for a small picture, with the title
+import sharp from 'sharp'; import opentype from 'opentype.js'; import fs from 'node:fs'; import { THREE, Film, HERE } from './engine.mjs'; import { SHOTS } from './cut.mjs';
+const W = 1920, H = 1080, film = new Film(W, H), scene = new THREE.Scene(), S = await SHOTS.find((s) => s.name === 'mordecai').make(scene), f = 90; S.update(f / 12, f);
+const rim = new THREE.SpotLight(0xa9c0ea, 60, 0, 0.5, 0.8, 2); rim.position.set(2.0, 4.2, -4.6); rim.target.position.set(0.3, 1.6, -0.9); scene.add(rim, rim.target);
+const px = film.shoot(scene, { ...S.look(f / 12), at: [-0.95, 1.66, -1], w: 4.9, h: 2.8, focus: [0.28, 1.5, -0.75], ap: 20, exposure: 2.3, bloom: 0.45, sat: 1.12, vig: 0.2, fade: 1, res: 1 }, f);
+const b = fs.readFileSync(HERE + '/fonts/EBGaramond-Medium.ttf'), font = opentype.parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)), line = (t, x, y, s) => `<path d="${font.getPath(t, x, y, s, { letterSpacing: 0.01 }).toPathData(2)}"/>`;
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><linearGradient id="g"><stop offset="0" stop-color="#070403" stop-opacity=".86"/><stop offset=".34" stop-color="#070403" stop-opacity=".66"/><stop offset=".56" stop-color="#070403" stop-opacity="0"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#g)"/><g fill="#f8eedc">${line('CLAY', 96, 450, 285)}${line('LOOT', 96, 690, 285)}${line('An Inheritance of Ages', 102, 800, 76)}</g></svg>`;
+const out = HERE + '/../public/film/'; const full = await sharp(px, { raw: { width: W, height: H, channels: 4 } }).flip().removeAlpha().png().toBuffer(), img = await sharp(full).composite([{ input: Buffer.from(svg) }]).png().toBuffer();
+await sharp(img).png().toFile(out + 'thumbnail.png'); await sharp(img).resize(1280, 720).jpeg({ quality: 92 }).toFile(out + 'thumbnail.jpg'); process.exit(0);

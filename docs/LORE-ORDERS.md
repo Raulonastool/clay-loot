@@ -228,4 +228,4 @@ It was meant to be made whole.
 
 ---
 
-*Editorial note: This is an optional Clay Loot interpretation, attributed to Mordecai. The name is also found in the wider Loot mythology. Whether the author is that adventurer, someone writing in his memory, or another person altogether remains unknown. The text represents a scholar's reading of the surviving material, not a definitive account of the universe. See [Loot: An Inheritance of Ages](LORE.md) and [Lore development notes](LORE-NOTES.md) for the wider mythology, source references and boundaries of this interpretation.*
+*Editorial note: This is an optional Clay Loot interpretation, attributed to Mordecai. The name is also found in the wider Loot mythology. Whether the author is that adventurer, someone writing in his memory, or another person altogether remains unknown. The text represents a scholar's reading of the surviving material, not a definitive account of the universe. See [Loot: An Inheritance of Ages](LORE.md), [On Bags and the Things We Carry](LORE-BAGS.md), and [Lore development notes](LORE-NOTES.md) for the wider mythology, source references and boundaries of this interpretation.*

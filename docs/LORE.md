@@ -70,4 +70,4 @@ And, perhaps, that was enough.
 
 ---
 
-*Editorial note: This is Clay Loot's proposed foundational interpretive essay, written from the perspective of a later curator. It is an optional contribution to the Lootverse, not a declaration of universal canon. Read the companion essay [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md). The curator signs as Mordecai; his identity is deliberately unresolved. See [Lore development notes](LORE-NOTES.md) for its relationship to the Loot Lore Development Kit, open questions, and future writing and trailer directions.*
+*Editorial note: This is Clay Loot's proposed foundational interpretive essay, written from the perspective of a later curator. It is an optional contribution to the Lootverse, not a declaration of universal canon. Read the companion essays [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md) and [On Bags and the Things We Carry](LORE-BAGS.md). The curator signs as Mordecai; his identity is deliberately unresolved. See [Lore development notes](LORE-NOTES.md) for its relationship to the Loot Lore Development Kit, open questions, and future writing and trailer directions.*

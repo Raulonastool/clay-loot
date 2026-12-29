@@ -6,7 +6,7 @@ Make extraordinary, original, tactile 3D clay sculptures of the complete Loot it
 
 ## Required reading
 
-Read the entire [vision](docs/VISION.md), [references](docs/REFERENCES.md), [protocol](docs/LOOT-PROTOCOL.md), [art direction](docs/ART-DIRECTION.md), [architecture](docs/ARCHITECTURE.md), and [roadmap](docs/ROADMAP.md) before writing production code. Read the actual contracts, lore, and upstream claymation toolkit documentation linked in the references. Confirm that fournarin/claymation is the existing intended toolkit; use its current pinned documented APIs, not assumed APIs. The source of truth for Loot is the deployed original contract, not a derivative game or arbitrary fan interpretation.
+Read the entire [vision](docs/VISION.md), [references](docs/REFERENCES.md), [protocol](docs/LOOT-PROTOCOL.md), [art direction](docs/ART-DIRECTION.md), [architecture](docs/ARCHITECTURE.md), and [roadmap](docs/ROADMAP.md) before writing production code. Read the actual contracts, lore, and upstream claymation toolkit documentation linked in the references. **Use [fournarin/claymation](https://github.com/fournarin/claymation) as the required sculpting library.** It is not an optional example or interchangeable suggestion. Inspect the specific project-reference demo in `docs/REFERENCES.md`, the agent skill, and the upstream docs; use the library's actual pinned APIs, not assumed APIs. Do not replace it with a custom or alternative sculpting stack without explicit project-owner approval. The source of truth for Loot is the deployed original contract, not a derivative game or arbitrary fan interpretation.
 
 ## Working agreement
 
@@ -22,7 +22,7 @@ Read the entire [vision](docs/VISION.md), [references](docs/REFERENCES.md), [pro
 ## First milestone
 
 1. Run the data verifier; validate the ordered catalog and independent OG getter fixtures.
-2. Inspect the claymation toolkit and establish the Three.js integration, a deterministic recipe schema, and reusable sculpting primitives.
+2. Integrate the required fournarin/claymation toolkit and establish the Three.js integration, a deterministic recipe schema, and reusable sculpting primitives.
 3. Render an original art study for every slot, including multiple material/family types and representative variations. Create a concise style bible with deliberate Order and name-modifier rules.
 4. Report the known gaps and next work, showing actual rendered results. Establish a testable path from one descriptor to a sculpted and exportable object before expanding.
 

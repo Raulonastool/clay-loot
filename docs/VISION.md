@@ -7,3 +7,7 @@ The items are the product. The gallery is their exhibition. The generator is the
 A viewer should recognize a specific Loot item without its label and, after learning the artistic system, recognize the artisan tradition behind an Order. This should feel like a collection of tangible, hand-sculpted miniature relics photographed in a real artist's studio. The ordinary pieces should be beautiful as well as the rare pieces.
 
 Deliver the complete, reproducible procedural system, not a promise to finish it. Start with a polished representative art study and scale it only once the visual grammar works. All models must run as actual 3D objects, not generated pictures masquerading as models. The gallery must be compelling on its own. The library must work outside the gallery.
+
+## Story and exhibition
+
+The foundational interpretive essay is [Loot: An Inheritance of Ages](LORE.md). It explains the black tablets, unfinished adventures, the complementarity of Light and Dark, and the Second Firing as an optional interpretation rooted in the Loot Lore Development Kit. The companion [lore development notes](LORE-NOTES.md) distinguish inherited lore from proposed ideas and preserve space for future contributions. Artifacts remain first; the mythology deepens the exhibition rather than imposing a game or replacing the underlying Loot canon.

@@ -2,6 +2,8 @@
 
 The required medium/implementation foundation is [fournarin/claymation](https://github.com/fournarin/claymation). Review the supplied interactive scene in [REFERENCES.md](REFERENCES.md) for the toolkit's tactile sculpting and lighting possibilities, then create a distinctly original Loot art language.
 
+Read [Loot: An Inheritance of Ages](LORE.md) as the exhibition's literary and atmospheric foundation. The gallery can feel like an archive of recovered artifacts, and reconstruction from a black tablet can evoke the Second Firing. Keep the text optional, restrained, and faithful to the curator's voice. Use the actual sculptures and their physical details to carry the narrative.
+
 Create a distinctive sculptural grammar before mass production. Imagine a miniature-world artisan's workbench and a carefully curated museum of handmade fantasy artifacts.
 
 - Make real volumetric silhouettes. A Warhammer should have a different profile, head construction and visual weight from a Maul. Cloth hoods should be recognizably fabric forms; mail should be interlinked sculpted loops or believable modeled pattern, not painted dots on a featureless cylinder. Rings should have a true central opening. Books should have page blocks, spine and covers. Gloves and boots should look like artifacts at rest, not generic cubes.

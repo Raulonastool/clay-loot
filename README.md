@@ -2,6 +2,8 @@
 
 A standalone, original generative 3D interpretation of the Loot universe, sculpted in clay using Three.js.
 
+**Required sculpting library:** [fournarin/claymation](https://github.com/fournarin/claymation), built on Three.js. [Study the supplied demo](docs/REFERENCES.md#c-claythreejs-toolkit-and-implementation-documentation) as a visual and technical reference.
+
 The artifacts themselves are the project. The aim is to create all 101 original Loot base items and a deterministic sculpting system that can realize every structurally valid variation of their greatness, Order and generated name. The interactive gallery and portable 3D asset library will stand on their own, outside of any game. KILN may use these artifacts later; it is not a dependency or the project brief.
 
 ## Start here

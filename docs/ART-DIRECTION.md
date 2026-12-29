@@ -1,5 +1,7 @@
 # Art direction and visual grammar
 
+The required medium/implementation foundation is [fournarin/claymation](https://github.com/fournarin/claymation). Review the supplied interactive scene in [REFERENCES.md](REFERENCES.md) for the toolkit's tactile sculpting and lighting possibilities, then create a distinctly original Loot art language.
+
 Create a distinctive sculptural grammar before mass production. Imagine a miniature-world artisan's workbench and a carefully curated museum of handmade fantasy artifacts.
 
 - Make real volumetric silhouettes. A Warhammer should have a different profile, head construction and visual weight from a Maul. Cloth hoods should be recognizably fabric forms; mail should be interlinked sculpted loops or believable modeled pattern, not painted dots on a featureless cylinder. Rings should have a true central opening. Books should have page blocks, spine and covers. Gloves and boots should look like artifacts at rest, not generic cubes.

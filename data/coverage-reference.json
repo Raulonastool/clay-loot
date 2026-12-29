@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "og-loot-coverage/1",
+  "notes": "Structural modular residue classes and nominal IDs, not mint status or proof of an actual preimage for every descriptor.",
+  "nominalOgIdRange": [
+    1,
+    8000
+  ],
+  "nominalOgItemPositions": 64000,
+  "slots": {
+    "WEAPON": {
+      "baseCount": 18,
+      "residuePeriod": 23184,
+      "structurallyValidDescriptors": 2490,
+      "structurallyValidPrintedStrings": 2370,
+      "ogNominalDistinctDescriptors": 905,
+      "ogNominalDistinctPrintedStrings": 785
+    },
+    "CHEST": {
+      "baseCount": 15,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11295,
+      "ogNominalDistinctDescriptors": 1119,
+      "ogNominalDistinctPrintedStrings": 981
+    },
+    "HEAD": {
+      "baseCount": 15,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11295,
+      "ogNominalDistinctDescriptors": 1164,
+      "ogNominalDistinctPrintedStrings": 1027
+    },
+    "WAIST": {
+      "baseCount": 15,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11295,
+      "ogNominalDistinctDescriptors": 1117,
+      "ogNominalDistinctPrintedStrings": 978
+    },
+    "FOOT": {
+      "baseCount": 15,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11295,
+      "ogNominalDistinctDescriptors": 1118,
+      "ogNominalDistinctPrintedStrings": 978
+    },
+    "HAND": {
+      "baseCount": 15,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11295,
+      "ogNominalDistinctDescriptors": 1139,
+      "ogNominalDistinctPrintedStrings": 1001
+    },
+    "NECK": {
+      "baseCount": 3,
+      "residuePeriod": 23184,
+      "structurallyValidDescriptors": 2287,
+      "structurallyValidPrintedStrings": 2259,
+      "ogNominalDistinctDescriptors": 707,
+      "ogNominalDistinctPrintedStrings": 679
+    },
+    "RING": {
+      "baseCount": 5,
+      "residuePeriod": 115920,
+      "structurallyValidDescriptors": 11435,
+      "structurallyValidPrintedStrings": 11125,
+      "ogNominalDistinctDescriptors": 1139,
+      "ogNominalDistinctPrintedStrings": 830
+    }
+  },
+  "totals": {
+    "baseCount": 101,
+    "structurallyValidDescriptors": 73387,
+    "structurallyValidPrintedStrings": 72229,
+    "ogNominalDistinctDescriptors": 8408,
+    "ogNominalDistinctPrintedStrings": 7259
+  }
+}

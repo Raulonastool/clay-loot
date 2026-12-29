@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "og-loot-fixtures/1",
+  "provenance": "Computed locally with Ethereum Keccak-256; bag #1000 display names independently cross-checked against Loot.js README. No live RPC reads.",
+  "crossCheck": "https://github.com/Phunk87/loot.js",
+  "bags": [
+    {
+      "tokenId": "1",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0xc297021d02e9eba5229940e4b1b2f3b5f5bec21e2dafcc51d8ba9671c99fcad3",
+          "baseIndex": 11,
+          "baseName": "Grave Wand",
+          "greatness": 20,
+          "orderIndex": 3,
+          "namePrefixIndex": 32,
+          "nameSuffixIndex": 11,
+          "plusOne": true,
+          "displayName": "\"Grim Shout\" Grave Wand of Skill +1"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0xbae67f1b6f87278b8b2fadb7de8c4ccc5bf2d5a63632cfa0e4b674353583a077",
+          "baseIndex": 8,
+          "baseName": "Hard Leather Armor",
+          "greatness": 8,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Hard Leather Armor"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x42760de54b35da02335c7e90f67f8915d7eac2a1f4de090f1d2d3951a00b6c99",
+          "baseIndex": 11,
+          "baseName": "Divine Hood",
+          "greatness": 5,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Divine Hood"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0x02a671ac7a8ef7fdd9e0b57fbdd7611eb871a34df05368712225f15cc7d9ddb2",
+          "baseIndex": 8,
+          "baseName": "Hard Leather Belt",
+          "greatness": 11,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Hard Leather Belt"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0xc7cf75d95cf7dbb2fa23a35523b19b1451a9df4470a4b79e7104c37816cb1793",
+          "baseIndex": 1,
+          "baseName": "Ornate Greaves",
+          "greatness": 19,
+          "orderIndex": 3,
+          "namePrefixIndex": 16,
+          "nameSuffixIndex": 1,
+          "plusOne": false,
+          "displayName": "\"Death Root\" Ornate Greaves of Skill"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x29bb0916b216d26d37b7d735e4c5c23d583e580a36c213388cb8f3427298ed38",
+          "baseIndex": 7,
+          "baseName": "Studded Leather Gloves",
+          "greatness": 7,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Studded Leather Gloves"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0x4bf0da5e49fa519a30a5aa57e6e9c608503bdf70c10676e6eadc12bb61fa03e6",
+          "baseIndex": 0,
+          "baseName": "Necklace",
+          "greatness": 15,
+          "orderIndex": 6,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Necklace of Enlightenment"
+        },
+        {
+          "slot": "RING",
+          "hash": "0x8a0de779c0a229bdecee929e5e0787d084f8129aed8b418eecd7ddb90a0bff44",
+          "baseIndex": 0,
+          "baseName": "Gold Ring",
+          "greatness": 7,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Gold Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "2",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0x7afe55299c73b057d8d04451bf90441cf8aefe15a3f1686d934cec1235460918",
+          "baseIndex": 12,
+          "baseName": "Bone Wand",
+          "greatness": 12,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Bone Wand"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0x1b5e9730c30daff8b386f01e97dee066ca10baa780ee1be8fa5825c0046d3c7a",
+          "baseIndex": 1,
+          "baseName": "Silk Robe",
+          "greatness": 19,
+          "orderIndex": 10,
+          "namePrefixIndex": 28,
+          "nameSuffixIndex": 16,
+          "plusOne": false,
+          "displayName": "\"Ghoul Sun\" Silk Robe of Fury"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x6f7b90e379df8b91a41546a3ff107e4ee572d2eeb77aa458dfbbaa6b22787517",
+          "baseIndex": 0,
+          "baseName": "Ancient Helm",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Ancient Helm"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0x2e799652ce64e5d0b15a9607dd5f7048767ab20e974c2fe2048469c1055bcce6",
+          "baseIndex": 2,
+          "baseName": "Plated Belt",
+          "greatness": 8,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Plated Belt"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0x46104ee7c2c24febe86484fe76c52c660670ffa76ec14f019dab508244164815",
+          "baseIndex": 5,
+          "baseName": "Demonhide Boots",
+          "greatness": 20,
+          "orderIndex": 5,
+          "namePrefixIndex": 47,
+          "nameSuffixIndex": 11,
+          "plusOne": true,
+          "displayName": "\"Pandemonium Shout\" Demonhide Boots of Brilliance +1"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x3cbe6bbdefda9596a18b6e524d20676657c52e3e52fc96cb0ebfe6352c54224d",
+          "baseIndex": 14,
+          "baseName": "Gloves",
+          "greatness": 11,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Gloves"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0x0b6a0bade7265c65b0c2dc1f53b031a93d2f088d5d2c7d5ce1fd58f59bf8be22",
+          "baseIndex": 1,
+          "baseName": "Amulet",
+          "greatness": 13,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Amulet"
+        },
+        {
+          "slot": "RING",
+          "hash": "0x600e7a4b397e2ce268b31eb8d48b93609e205a14aff777125ddc75e7b3c03400",
+          "baseIndex": 4,
+          "baseName": "Titanium Ring",
+          "greatness": 2,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Titanium Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "7",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0xa7072832e612d3ac28486cc58fd48f39bc93dca986efd0b3a82ab28bff917e3b",
+          "baseIndex": 5,
+          "baseName": "Katana",
+          "greatness": 2,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Katana"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0x723eb59df8ca5fa9802048c0ab3855c5734d18ab57a3d4ebd33a35ba716b2ec0",
+          "baseIndex": 11,
+          "baseName": "Ornate Chestplate",
+          "greatness": 2,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Ornate Chestplate"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x12a22dedb70780b6c5061b05b2ceb7971857fcac11d2c9a8051c6db857787116",
+          "baseIndex": 9,
+          "baseName": "Cap",
+          "greatness": 12,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Cap"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0xb5969d0957f541c3b68c4a029f811fd88689084f124d9cd031657536e25c0d02",
+          "baseIndex": 13,
+          "baseName": "Linen Sash",
+          "greatness": 7,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Linen Sash"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0xb3759936a35a3e481f2eabb799c2463ab828c01fc136b38fe4762f6d27391d76",
+          "baseIndex": 2,
+          "baseName": "Greaves",
+          "greatness": 20,
+          "orderIndex": 6,
+          "namePrefixIndex": 59,
+          "nameSuffixIndex": 14,
+          "plusOne": true,
+          "displayName": "\"Tempest Peak\" Greaves of Enlightenment +1"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x063c24970ac063bab096182f2df21b61b125ef6acdb8dd04fd60619142d31c78",
+          "baseIndex": 2,
+          "baseName": "Gauntlets",
+          "greatness": 14,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Gauntlets"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0x4482ae240e0954c636d83531d1de02423e9701ad0b8961ff74cf53f96b699bf8",
+          "baseIndex": 0,
+          "baseName": "Necklace",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Necklace"
+        },
+        {
+          "slot": "RING",
+          "hash": "0xf05df3d9d79d10ccaa122a158286fdce503c7102cb7f68e4a7e62eeca6d417b1",
+          "baseIndex": 3,
+          "baseName": "Platinum Ring",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Platinum Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "1000",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0xfa767abd9869dc7e0900c617acbffa537b95951a8519a9214dac34942440a58f",
+          "baseIndex": 5,
+          "baseName": "Katana",
+          "greatness": 20,
+          "orderIndex": 15,
+          "namePrefixIndex": 29,
+          "nameSuffixIndex": 5,
+          "plusOne": true,
+          "displayName": "\"Gloom Grasp\" Katana of the Twins +1"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0xdb1e6e6296e3444b25900c0a6e88bffe80a99cbb1f7c37e66a2f22b76d1d7cde",
+          "baseIndex": 10,
+          "baseName": "Holy Chestplate",
+          "greatness": 13,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Holy Chestplate"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x376f743412316f00aaf817428fe1f86bd15c402bc9fbbf4ab3892c50fab2beb9",
+          "baseIndex": 0,
+          "baseName": "Ancient Helm",
+          "greatness": 9,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Ancient Helm"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0x00dd5e6bbc5c0b1ea04f884b8f48d0953046d9299c60680f36f40e845a6807df",
+          "baseIndex": 5,
+          "baseName": "Demonhide Belt",
+          "greatness": 17,
+          "orderIndex": 15,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Demonhide Belt of the Twins"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0x0ba95036b5ebcdeb7279faf631a7f394b6a8c0f5930283c28b196c1da7d8681b",
+          "baseIndex": 9,
+          "baseName": "Leather Boots",
+          "greatness": 12,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Leather Boots"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0xa4aa6db1401a88cf606b25d3926af7377361fec881e884053e66cd2020c120b3",
+          "baseIndex": 9,
+          "baseName": "Leather Gloves",
+          "greatness": 6,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Leather Gloves"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0xf7844f65552858d7dc42f49279d60e6dcb4835f4e9282f0c75d930d0a15abc81",
+          "baseIndex": 1,
+          "baseName": "Amulet",
+          "greatness": 16,
+          "orderIndex": 1,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Amulet of Giants"
+        },
+        {
+          "slot": "RING",
+          "hash": "0xf149abda13efe9ba58dd6b30f8ae8097be4176c0b9b272d446feaabf8582fab5",
+          "baseIndex": 3,
+          "baseName": "Platinum Ring",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Platinum Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "7777",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0xd07cb2c020be8a93fad6c1dec6bf4ea8e00b9c2d904b305067028c7be623a460",
+          "baseIndex": 16,
+          "baseName": "Tome",
+          "greatness": 10,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Tome"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0x8438aa30a000b6ed455a449dec83da23e4ae42b9f80b7435a250cb35d9cc4854",
+          "baseIndex": 5,
+          "baseName": "Demon Husk",
+          "greatness": 5,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Demon Husk"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x50a0ff5f61f375132b2609267db563c9dcedf49f15c92a33a6970c1a10eacc7b",
+          "baseIndex": 7,
+          "baseName": "War Cap",
+          "greatness": 13,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "War Cap"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0xed43bd82ea588f68937d6f7e911235a0f741a05c54a0c5546cbdd0c31c210f9a",
+          "baseIndex": 1,
+          "baseName": "War Belt",
+          "greatness": 16,
+          "orderIndex": 10,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "War Belt of Fury"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0xf15f5eefde38caaeb745c2741f6da0962e318a5450ff76169bb826d5fb094fd5",
+          "baseIndex": 9,
+          "baseName": "Leather Boots",
+          "greatness": 18,
+          "orderIndex": 5,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Leather Boots of Brilliance"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x7942db261b16c14cfd97bac954fe8da98cce56ba95368546f17730f21fdb3493",
+          "baseIndex": 4,
+          "baseName": "Heavy Gloves",
+          "greatness": 16,
+          "orderIndex": 3,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Heavy Gloves of Skill"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0x475a81a2e1af9bb8122378101b19cf8496acf2636c8ad178ef7a8bd7d1839785",
+          "baseIndex": 1,
+          "baseName": "Amulet",
+          "greatness": 16,
+          "orderIndex": 5,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Amulet of Brilliance"
+        },
+        {
+          "slot": "RING",
+          "hash": "0xcde3dbe885af5ba1200784ad0adca808aca8f8bf5b6d29e323218bc967fab495",
+          "baseIndex": 0,
+          "baseName": "Gold Ring",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Gold Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "7778",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0x9c529b5d8f60e6abd5f604144786f048a6bf0a895aeae1afad563ec1dfb49918",
+          "baseIndex": 8,
+          "baseName": "Long Sword",
+          "greatness": 11,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Long Sword"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0xbfb97ce3546fb8c39ec2e85637766f54c383d59bba73b157ec593f4badccc528",
+          "baseIndex": 10,
+          "baseName": "Holy Chestplate",
+          "greatness": 7,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Holy Chestplate"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0x9622dd04f8e6f47fd4960f3448c43d6f25dc1df47279e2e7a03f6250f5a3d5e7",
+          "baseIndex": 12,
+          "baseName": "Silk Hood",
+          "greatness": 0,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Silk Hood"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0x7b1a55d9d268069344abb0abcb2d61e408757ad0619225823f759d72e9127c97",
+          "baseIndex": 4,
+          "baseName": "Heavy Belt",
+          "greatness": 1,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Heavy Belt"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0xf6c7c80dbe46b676437b4aff040109e327f58e4070c437b04b963a1659c8b803",
+          "baseIndex": 8,
+          "baseName": "Hard Leather Boots",
+          "greatness": 14,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Hard Leather Boots"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x360a151200fc9c1683465cc9097ceba7d900caf8d86abca012f1ef7dedd93a9d",
+          "baseIndex": 6,
+          "baseName": "Dragonskin Gloves",
+          "greatness": 6,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Dragonskin Gloves"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0xae59b0ae193848d4b724ae007043a3918877625c7393ffca64f2cf91c298325a",
+          "baseIndex": 2,
+          "baseName": "Pendant",
+          "greatness": 17,
+          "orderIndex": 10,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Pendant of Fury"
+        },
+        {
+          "slot": "RING",
+          "hash": "0xeef7115f7604dc27c445c43c709ade730dd3a1a85691bf6c4555a2f347423555",
+          "baseIndex": 4,
+          "baseName": "Titanium Ring",
+          "greatness": 2,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Titanium Ring"
+        }
+      ]
+    },
+    {
+      "tokenId": "8000",
+      "items": [
+        {
+          "slot": "WEAPON",
+          "hash": "0xd703cd5485662f1324feab527fa769e2f218178747385d01a6dd0519adba3954",
+          "baseIndex": 4,
+          "baseName": "Club",
+          "greatness": 19,
+          "orderIndex": 4,
+          "namePrefixIndex": 64,
+          "nameSuffixIndex": 4,
+          "plusOne": false,
+          "displayName": "\"Vortex Roar\" Club of Perfection"
+        },
+        {
+          "slot": "CHEST",
+          "hash": "0x50dfc6afa97b5045934a5f65cb2f031e23f51f40f1bea35fe610d133e45da2c4",
+          "baseIndex": 1,
+          "baseName": "Silk Robe",
+          "greatness": 10,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Silk Robe"
+        },
+        {
+          "slot": "HEAD",
+          "hash": "0xf81fe447a9b056eca2a2dde3f74e3a7619acb1cd28a19f8b4d3fb42a6724a668",
+          "baseIndex": 2,
+          "baseName": "Great Helm",
+          "greatness": 20,
+          "orderIndex": 8,
+          "namePrefixIndex": 17,
+          "nameSuffixIndex": 8,
+          "plusOne": true,
+          "displayName": "\"Demon Bender\" Great Helm of Anger +1"
+        },
+        {
+          "slot": "WAIST",
+          "hash": "0xc810c406dd61121b1573b5ad475656412a05be9d2b8794b4484b38bec1cde1c4",
+          "baseIndex": 1,
+          "baseName": "War Belt",
+          "greatness": 4,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "War Belt"
+        },
+        {
+          "slot": "FOOT",
+          "hash": "0xb529850ebda79add005259d90258584d1d6a10212dad082ff79399e6ace15343",
+          "baseIndex": 14,
+          "baseName": "Shoes",
+          "greatness": 5,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Shoes"
+        },
+        {
+          "slot": "HAND",
+          "hash": "0x27cba5d2b9afefe3ff4455882b4adc3647173e6ff3cbb10b6dbe517f86ca0d5a",
+          "baseIndex": 10,
+          "baseName": "Divine Gloves",
+          "greatness": 4,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Divine Gloves"
+        },
+        {
+          "slot": "NECK",
+          "hash": "0xe3f6cad8a32351fccb781eb2ad653cfe392e6a69479bc40a8bddf2d562c7deb2",
+          "baseIndex": 2,
+          "baseName": "Pendant",
+          "greatness": 17,
+          "orderIndex": 2,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Pendant of Titans"
+        },
+        {
+          "slot": "RING",
+          "hash": "0xf692eddfb2cf91fa61f46bb4d145e847710863e03692b0613c44e1d6a4b1aa47",
+          "baseIndex": 2,
+          "baseName": "Bronze Ring",
+          "greatness": 2,
+          "orderIndex": null,
+          "namePrefixIndex": null,
+          "nameSuffixIndex": null,
+          "plusOne": false,
+          "displayName": "Bronze Ring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Creative mandate
+
+I want to do for Loot in clay what Hall of Saints did in stained glass, and build on the philosophy of M3taloot, HyperLoot and Loot Survivor. Create an original, beautifully sculpted three-dimensional interpretation of the complete Loot item vocabulary and every contract-valid meaningful variation. Use the Three.js claymation toolkit we have been exploring.
+
+The items are the product. The gallery is their exhibition. The generator is their infrastructure. KILN is merely one potential future consumer, as are other games, galleries and creative projects. Do not build combat, an avatar RPG, a token, a mint, a marketplace or a game economy. Do not import existing Loot artwork and apply a clay filter. Develop our own design language from scratch.
+
+A viewer should recognize a specific Loot item without its label and, after learning the artistic system, recognize the artisan tradition behind an Order. This should feel like a collection of tangible, hand-sculpted miniature relics photographed in a real artist's studio. The ordinary pieces should be beautiful as well as the rare pieces.
+
+Deliver the complete, reproducible procedural system, not a promise to finish it. Start with a polished representative art study and scale it only once the visual grammar works. All models must run as actual 3D objects, not generated pictures masquerading as models. The gallery must be compelling on its own. The library must work outside the gallery.

@@ -12,7 +12,7 @@ Clay Loot is a collection of reusable artifacts and a deterministic sculpting sy
 | Exact Loot item, Order, greatness or named variation | [Generator API](API.md), `src/protocol/`, `src/recipe/`, `src/sculpt/` |
 | A character built from a bag | [Character API](API.md#characters) |
 | World simulation, scenery and gameplay reference | `src/world/`, `assets/models/world/` |
-| Lore, visual language and source references | [Vision](VISION.md), [Art direction](ART-DIRECTION.md), [Lore](LORE.md), [Orders](LORE-ORDERS.md), [Bags](LORE-BAGS.md) |
+| Lore, visual language and source references | [Vision](VISION.md), [Art direction](ART-DIRECTION.md), [Lore](LORE.md), [Orders](LORE-ORDERS.md), [Bags](LORE-BAGS.md), [Lootverse continuity](LOOTVERSE-CONTINUITY.md) |
 
 ## Portable asset catalog
 

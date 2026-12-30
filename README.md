@@ -27,6 +27,7 @@ The [`assets`](assets/README.md) folder is the canonical portable library: 251 G
 - [Loot: An Inheritance of Ages](docs/LORE.md) — foundational museum-style interpretive essay.
 - [The Sixteen Orders: On the Nature of Balance](docs/LORE-ORDERS.md) — Mordecai's companion essay on the sixteen affinities, Light and Dark, and the Calamity.
 - [Why they are called bags](docs/LORE-BAGS.md) — Mordecai’s collected writings on the mystery of the bags.
+- [Clay Loot and the wider Lootverse](docs/LOOTVERSE-CONTINUITY.md) — canon layers, inherited histories, Realms, Banners, neighboring interpretations, and our branch's place in the world.
 - [Lore development notes](docs/LORE-NOTES.md) — optional mythology, established sources, progression interpretation, and future trailer direction.
 - [Source references](docs/REFERENCES.md) — original Loot contracts, M3taloot, HyperLoot, Hall of Saints, Loot Survivor, community lore, and the Three.js clay toolkit.
 - [Loot protocol](docs/LOOT-PROTOCOL.md) — canonical item generation, mathematically valid combinations, and contract validation.

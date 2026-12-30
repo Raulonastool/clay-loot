@@ -2,6 +2,8 @@
 
 **Status:** Optional, evolving Clay Loot interpretation. The approved foundational text is [Loot: An Inheritance of Ages](LORE.md). The companion texts are [The Sixteen Orders: On the Nature of Balance](LORE-ORDERS.md) and [On Bags and the Things We Carry](LORE-BAGS.md). Treat these essays as in-world museum interpretations attributed to Mordecai, not infallible narration. Preserve their literary bodies separately from implementation notes, future edits, and adaptations.
 
+For Clay Loot's place in the broader Lootverse and the owner's layered canon philosophy, read [Clay Loot and the wider Lootverse](LOOTVERSE-CONTINUITY.md). It is a selective companion to the shared Lootverse World Bible, with the two historical chronologies, Realms' Aspects, Banners' heraldic society, character projects and branch boundaries. These notes elaborate Clay Loot's own interpretations and mysteries.
+
 ## Existing foundations
 
 Use [Loot.foundation](https://loot.foundation/) and its [Lore Development Kit](https://docs.loot.foundation/create-and-build-in-the-lootverse/the-lore-development-kit-for-the-lootverse) as the primary shared worldbuilding framework. Respect the open, composable character of the existing Lootverse; this project does not seek to rewrite the underlying history of all other Loot projects. Consult:

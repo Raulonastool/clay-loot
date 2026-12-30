@@ -4,6 +4,8 @@ Read the actual repositories, docs and contracts before choosing an implementati
 
 The primary lore framework for Clay Loot is [Loot.foundation's Lore Development Kit](https://docs.loot.foundation/create-and-build-in-the-lootverse/the-lore-development-kit-for-the-lootverse). See [our approved foundational essay](LORE.md) and [lore development notes](LORE-NOTES.md) for exact lore references and the boundary between existing community principles and our optional interpretation.
 
+[Clay Loot and the wider Lootverse](LOOTVERSE-CONTINUITY.md) is the curated continuity guide to the broader world bible and the owner's canon philosophy. It gives historical and creative context, not additional protocol rules.
+
 ### A. Loot protocol (canonical source of item generation)
 
 | Resource | URL | Use |
@@ -57,6 +59,17 @@ Note: Explorer pages were not directly retrievable during this research. These a
 | Loot lore hub | https://loot.foundation/ | Community lore reference. |
 
 The purpose of these references is to understand the taxonomy, existing interpretations and composability. Do not use borrowed artwork, copy silhouettes, recreate somebody else's collection, or read their palette as a mandatory design system. HyperLoot explicitly publishes its asset repository as CC0; M3taloot promotes remixable work, but independently verify per-file license status before any reuse. Our new sculpture geometry, material textures and embellishments should be original regardless. Document any legitimate third-party code and its license separately.
+
+### B.1. Wider Lootverse continuity (reference only)
+
+| Resource | URL | Use |
+|---|---|---|
+| Realms: A History of Lost Worlds | https://realms.world/scroll/history-of-lost-worlds | The four Ages, recurring calamity, Spires, Hyperstructures, the spark and the survival of Realms. |
+| Realms Frontier Aspects | https://docs.realms.party/frontier/aspects/ | Realms-specific groupings of the sixteen Orders. |
+| Banners (for Adventurers) | https://www.bannersnft.com/ | Heraldic identity, Houses, twin Banners and ordinary society. |
+| Banners whitepaper | https://docs.google.com/document/d/17usMEoU4lbzDteXWC2iHM0JHEwEwg6qSHQY15EUKZDM/edit | Original House and symbol system; Exodus, Great War and Mist tradition. |
+| HyperLoot legacy project | https://legacy.hyperlootproject.com/ | Character/world interpretation as a reusable visual layer. |
+| Loot Explorers ecosystem listing | https://www.lootproject.com/resources | A distinct character branch; full primary-source lore still to be researched. |
 
 ### C. Clay/Three.js toolkit and implementation documentation
 

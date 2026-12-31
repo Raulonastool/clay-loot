@@ -34,6 +34,7 @@
     "./world/kit": "./src/world/kit.js",
     "./world/cold-kiln": "./src/world/cold-kiln.js",
     "./export": "./src/export/index.js",
+    "./banners": "./src/banners/index.js",
     "./scene": "./src/scene/present.js",
     "./data/*": "./data/*"
   },

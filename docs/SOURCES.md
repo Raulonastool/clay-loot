@@ -12,4 +12,6 @@
 
 M3taloot, HyperLoot, Hall of Saints and Loot Survivor were studied as precedents. None of their models, images or code is included.
 
+Banners sources are in [BANNERS.md](BANNERS.md).
+
 No license has been chosen for the new art and code in this repository.

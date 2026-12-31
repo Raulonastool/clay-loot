@@ -18,7 +18,7 @@ To build with the generator, see [API.md](docs/API.md). Versions and credits are
 
 ## Ready-made assets
 
-The [`assets`](assets/README.md) folder is the canonical portable library: 251 GLB models, 367 WebP pictures and ten MP3 audio files, indexed by [manifest.json](assets/manifest.json). See the [cross-project reuse guide](docs/ASSET-REUSE.md) for pinned imports, usage examples, verification and provenance. Exact item variations can also be generated through the API.
+The [`assets`](assets/README.md) folder is the canonical portable library: 386 GLB models, 454 WebP pictures and ten MP3 audio files, indexed by [manifest.json](assets/manifest.json). See the [cross-project reuse guide](docs/ASSET-REUSE.md) for pinned imports, usage examples, verification and provenance. Exact item variations can also be generated through the API.
 
 ## Start here
 
@@ -28,6 +28,7 @@ The [`assets`](assets/README.md) folder is the canonical portable library: 251 G
 - [The Sixteen Orders: On the Nature of Balance](docs/LORE-ORDERS.md) — Mordecai's companion essay on the sixteen affinities, Light and Dark, and the Calamity.
 - [Why they are called bags](docs/LORE-BAGS.md) — Mordecai’s collected writings on the mystery of the bags.
 - [Clay Loot and the wider Lootverse](docs/LOOTVERSE-CONTINUITY.md) — canon layers, inherited histories, Realms, Banners, neighboring interpretations, and our branch's place in the world.
+- [Clay Banners](docs/BANNERS.md) — everyone who is not an adventurer: 75 symbols, cloth, trades and 25,000 records to build a society from.
 - [Lore development notes](docs/LORE-NOTES.md) — optional mythology, established sources, progression interpretation, and future trailer direction.
 - [Source references](docs/REFERENCES.md) — original Loot contracts, M3taloot, HyperLoot, Hall of Saints, Loot Survivor, community lore, and the Three.js clay toolkit.
 - [Loot protocol](docs/LOOT-PROTOCOL.md) — canonical item generation, mathematically valid combinations, and contract validation.

@@ -8,7 +8,8 @@ Ready-made files from Clay Loot, for other projects and experiments. Copy this w
 | `models/marks/` | The 16 Order crests, 69 first-name figures and 18 last-name growths |
 | `models/folk/` | The 15 kinds of folk, rigged and animated, and one adventurer dressed in Loot bag 1307 |
 | `models/world/` | Trees, rocks, ruins, houses, the kiln, the giant relics and the creatures of The Cold Kiln |
-| `pictures/` | See-through WebP pictures of the items, marks, Orders and folk, and five hills that repeat sideways |
+| `models/banners/` | The 75 Banners symbols, cloth and hems, 12 whole Banners matched to trades, and the hill they stand on. See [BANNERS.md](../docs/BANNERS.md) |
+| `pictures/` | See-through WebP pictures of the items, marks, Orders, folk and Banners, and five hills that repeat sideways |
 | `sounds/` | The film's score, Mordecai's narration and sound effects, as MP3 |
 | `manifest.json` | Every model, with its name, Loot identity, size, triangle count and matching picture |
 
@@ -28,6 +29,7 @@ These are the 101 base items, each at one greatness. The code makes every valid 
 npm install
 node scripts/assets.mjs            # makes whatever is missing from this folder
 node scripts/assets.mjs items --force   # makes the items again
+node scripts/banners.mjs         # makes missing banner files and updates the checksums
 ```
 
 In the gallery, open any item and choose **3D model** to download that exact variation. To make them in code, see [docs/API.md](../docs/API.md).
@@ -35,5 +37,6 @@ In the gallery, open any item and choose **3D model** to download that exact var
 ## Credits and licence
 
 - Sculpted with [fournarin/claymation](https://github.com/fournarin/claymation) (MIT). Inspired by Loot (for Adventurers), by Dom Hofmann.
+- Banners and Text Banners are by Caygeon, and Painted Banners by Lohmen. The clay versions are new sculpts.
 - The score and effects were generated through fal, and the narration with a Google Gemini voice. Check those services' terms before using the sounds commercially.
 - No licence has been chosen yet for the art and code in this repository. Until one is, other people do not have permission to reuse it.

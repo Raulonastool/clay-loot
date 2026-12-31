@@ -9,6 +9,7 @@ Ready-made files from Clay Loot, for other projects and experiments. Copy this w
 | `models/folk/` | The 15 kinds of folk, rigged and animated, and one adventurer dressed in Loot bag 1307 |
 | `models/world/` | Trees, rocks, ruins, houses, the kiln, the giant relics and the creatures of The Cold Kiln |
 | `models/banners/` | The 75 Banners symbols, cloth and hems, 12 whole Banners matched to trades, and the hill they stand on. See [BANNERS.md](../docs/BANNERS.md) |
+| `models/painter/` | Lohmen Dreisler, his painting tools, horse and camp. See [PAINTER.md](../docs/PAINTER.md) |
 | `pictures/` | See-through WebP pictures of the items, marks, Orders, folk and Banners, and five hills that repeat sideways |
 | `sounds/` | The film's score, Mordecai's narration and sound effects, as MP3 |
 | `manifest.json` | Every model, with its name, Loot identity, size, triangle count and matching picture |

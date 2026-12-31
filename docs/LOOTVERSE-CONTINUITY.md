@@ -114,7 +114,7 @@ Practical rules for later worldbuilding:
 - For a real Banner identity, retain its ordered symbols and source record. For House matching, compare the sorted three-symbol lists without deduplicating; for twins compare in original order. Decorative invented heraldry is fine when identified as new, rather than attributed to an actual Banner.
 - Fifteen mythicals and the Celestial tradition are associated with the Orders in the older Banners account. A complete correspondence has not yet been verified. Do not invent an official emblem crosswalk or substitute existing Clay Loot Order crests for it.
 
-The Divine City in the [Banners tradition](https://www.bannersnft.com/) and *[The Painter](https://www.royalroad.com/fiction/53305/the-painter-a-fantasy-psych-thriller-and-epic)* (set in the generation before the catastrophe) are reminders that there were livelihoods, kinships and intimate lives before the loss. In an exhibition or new story, an ordinary person's shirt or a household's inherited ring should carry as much narrative weight as a magnificent weapon. The clay symbols, cloth and records for building that society are in [BANNERS.md](BANNERS.md).
+The Divine City in the [Banners tradition](https://www.bannersnft.com/) and *[The Painter](https://www.royalroad.com/fiction/53305/the-painter-a-fantasy-psych-thriller-and-epic)* by Caygeon (set in the generation before the catastrophe) are reminders that there were livelihoods, kinships and intimate lives before the loss. In an exhibition or new story, an ordinary person's shirt or a household's inherited ring should carry as much narrative weight as a magnificent weapon. The clay symbols, cloth and records for building that society are in [BANNERS.md](BANNERS.md).
 
 ## 6. Neighboring interpretations
 

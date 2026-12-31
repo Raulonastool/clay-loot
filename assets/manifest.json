@@ -5433,5 +5433,233 @@
    ],
    "bytes": 133284
   }
+ },
+ "painter": {
+  "painter/lohmen": {
+   "name": "Lohmen Dreisler",
+   "file": "models/painter/lohmen.glb",
+   "kind": "character",
+   "from": "The Painter, by Caygeon",
+   "animations": [
+    "Stand",
+    "Walk",
+    "Guard",
+    "Raise",
+    "Wave",
+    "Bow"
+   ],
+   "bytes": 3900500
+  },
+  "painter/brush": {
+   "name": "Brush",
+   "file": "models/painter/brush.glb",
+   "kind": "thing",
+   "triangles": 11680,
+   "size": [
+    0.192,
+    1.912,
+    0.19
+   ],
+   "bytes": 260156
+  },
+  "painter/fine-brush": {
+   "name": "Fine brush",
+   "file": "models/painter/fine-brush.glb",
+   "kind": "thing",
+   "triangles": 5084,
+   "size": [
+    0.078,
+    1.297,
+    0.078
+   ],
+   "bytes": 115044
+  },
+  "painter/paint-pot-smoke": {
+   "name": "Paint pot, smoke",
+   "file": "models/painter/paint-pot-smoke.glb",
+   "kind": "thing",
+   "triangles": 8612,
+   "size": [
+    0.346,
+    0.293,
+    0.361
+   ],
+   "bytes": 193444
+  },
+  "painter/paint-pot-sky": {
+   "name": "Paint pot, sky",
+   "file": "models/painter/paint-pot-sky.glb",
+   "kind": "thing",
+   "triangles": 8612,
+   "size": [
+    0.346,
+    0.293,
+    0.361
+   ],
+   "bytes": 193440
+  },
+  "painter/paint-pot-moss": {
+   "name": "Paint pot, moss",
+   "file": "models/painter/paint-pot-moss.glb",
+   "kind": "thing",
+   "triangles": 8612,
+   "size": [
+    0.346,
+    0.293,
+    0.361
+   ],
+   "bytes": 193444
+  },
+  "painter/paint-pot-lapis": {
+   "name": "Paint pot, lapis",
+   "file": "models/painter/paint-pot-lapis.glb",
+   "kind": "thing",
+   "triangles": 8612,
+   "size": [
+    0.346,
+    0.293,
+    0.361
+   ],
+   "bytes": 193444
+  },
+  "painter/palette": {
+   "name": "Palette",
+   "file": "models/painter/palette.glb",
+   "kind": "thing",
+   "triangles": 11996,
+   "size": [
+    0.917,
+    0.112,
+    0.617
+   ],
+   "bytes": 268988
+  },
+  "painter/tome-of-census-open": {
+   "name": "Tome of census, open",
+   "file": "models/painter/tome-of-census-open.glb",
+   "kind": "thing",
+   "triangles": 11992,
+   "size": [
+    1.767,
+    0.204,
+    1.405
+   ],
+   "bytes": 269564
+  },
+  "painter/tome-of-census-closed": {
+   "name": "Tome of census, closed",
+   "file": "models/painter/tome-of-census-closed.glb",
+   "kind": "thing",
+   "triangles": 11992,
+   "size": [
+    1.121,
+    0.373,
+    1.13
+   ],
+   "bytes": 269016
+  },
+  "painter/pack": {
+   "name": "Pack",
+   "file": "models/painter/pack.glb",
+   "kind": "thing",
+   "triangles": 11994,
+   "size": [
+    1.098,
+    1.136,
+    0.684
+   ],
+   "bytes": 269904
+  },
+  "painter/saddlebags": {
+   "name": "Saddlebags",
+   "file": "models/painter/saddlebags.glb",
+   "kind": "thing",
+   "triangles": 11996,
+   "size": [
+    1.45,
+    0.651,
+    0.663
+   ],
+   "bytes": 268392
+  },
+  "painter/horse": {
+   "name": "Horse",
+   "file": "models/painter/horse.glb",
+   "kind": "thing",
+   "triangles": 24206,
+   "size": [
+    1.238,
+    3.363,
+    3.663
+   ],
+   "bytes": 548244
+  },
+  "painter/hitching-rail": {
+   "name": "Hitching rail",
+   "file": "models/painter/hitching-rail.glb",
+   "kind": "thing",
+   "triangles": 11998,
+   "size": [
+    2.479,
+    1.939,
+    0.332
+   ],
+   "bytes": 266912
+  },
+  "painter/standard": {
+   "name": "Standard",
+   "file": "models/painter/standard.glb",
+   "kind": "thing",
+   "triangles": 11994,
+   "size": [
+    0.825,
+    7.346,
+    0.844
+   ],
+   "bytes": 268068
+  },
+  "painter/yurt": {
+   "name": "Yurt",
+   "file": "models/painter/yurt.glb",
+   "kind": "thing",
+   "triangles": 11992,
+   "size": [
+    4.67,
+    3.09,
+    4.695
+   ],
+   "bytes": 269676
+  },
+  "painter/banner-00031": {
+   "name": "MoShar's Banner, No. 31",
+   "file": "models/painter/banner-00031.glb",
+   "kind": "banner",
+   "banner": "00031",
+   "elements": [
+    "Fire",
+    "Horse",
+    "Fire"
+   ],
+   "triangles": 32156,
+   "size": [
+    5.137,
+    9.151,
+    0.803
+   ],
+   "bytes": 736676
+  },
+  "painter/lohmen-painting": {
+   "name": "Lohmen painting",
+   "file": "models/painter/lohmen-painting.glb",
+   "kind": "scene",
+   "from": "The Painter, by Caygeon, chapter 13",
+   "triangles": 90266,
+   "size": [
+    1.619,
+    2.677,
+    2
+   ],
+   "bytes": 2047036
+  }
  }
 }

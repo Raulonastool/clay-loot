@@ -17,7 +17,7 @@ Clay Loot is a collection of reusable artifacts and a deterministic sculpting sy
 
 ## Portable asset catalog
 
-[assets/README.md](../assets/README.md) describes the exports; [manifest.json](../assets/manifest.json) is the machine-readable index. Its five groups are `items`, `marks`, `folk`, `world` and `banners`. Keys and file paths are relative to the assets directory. Each entry names the model, gives its file path, size, triangle count and byte size, and includes a matching picture and Loot identity where applicable.
+[assets/README.md](../assets/README.md) describes the exports; [manifest.json](../assets/manifest.json) is the machine-readable index. Its six groups are `items`, `marks`, `folk`, `world`, `banners` and `painter`. Keys and file paths are relative to the assets directory. Each entry names the model, gives its file path, size, triangle count and byte size, and includes a matching picture and Loot identity where applicable.
 
 | Exported GLB category | Count |
 |---|---:|
@@ -28,7 +28,8 @@ Clay Loot is a collection of reusable artifacts and a deterministic sculpting sy
 | Folk and example adventurer | 16 |
 | World pieces | 31 |
 | Banners: symbols, cloth, trades and hill | 135 |
-| **Total** | **386** |
+| Painter: Lohmen, his tools and camp | 18 |
+| **Total** | **404** |
 
 Also included: 454 WebP pictures and ten MP3 audio files. These are actual portable exports, not pointers to the Bash application. Each base item is exported at one greatness; the 73,387 structurally valid descriptors are the generator's scope, not 73,387 separately exported models. Use the generator for a specific variation and pin both its identity and the generator revision.
 

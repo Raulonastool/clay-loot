@@ -39,4 +39,4 @@ In the gallery, open any item and choose **3D model** to download that exact var
 - Sculpted with [fournarin/claymation](https://github.com/fournarin/claymation) (MIT). Inspired by Loot (for Adventurers), by Dom Hofmann.
 - Banners and Text Banners are by Caygeon, and Painted Banners by Lohmen. The clay versions are new sculpts.
 - The score and effects were generated through fal, and the narration with a Google Gemini voice. Check those services' terms before using the sounds commercially.
-- No licence has been chosen yet for the art and code in this repository. Until one is, other people do not have permission to reuse it.
+- The models, pictures and code are free for anyone to use for anything, under [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms, including the sounds.

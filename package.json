@@ -2,6 +2,7 @@
   "name": "clay-loot",
   "version": "0.1.0",
   "description": "Every original Loot item and every valid variation, sculpted in clay. Deterministic, composable, portable.",
+  "license": "CC0-1.0",
   "type": "module",
   "private": true,
   "dependencies": {

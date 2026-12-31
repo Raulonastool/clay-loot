@@ -14,4 +14,4 @@ M3taloot, HyperLoot, Hall of Saints and Loot Survivor were studied as precedents
 
 Banners sources are in [BANNERS.md](BANNERS.md).
 
-No license has been chosen for the new art and code in this repository.
+The new art and code in this repository are [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms.

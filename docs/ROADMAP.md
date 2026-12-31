@@ -34,7 +34,7 @@ For each step, report concrete progress, gaps and known issues. Prefer a finishe
 
 ## Long-term composability and release
 
-Consider releasing newly authored art under CC0 and code under an appropriate permissive license (e.g. MIT), subject to Raul's approval and a license audit. Do not assume third-party asset reuse permissions, and do not automatically publish, mint, deploy contracts or commit irrevocable licensing decisions. Preserve source credits and notices.
+Raul chose CC0 for the original art and code; see [NOTICE.md](../NOTICE.md) for exceptions. Do not assume third-party asset reuse permissions, and do not automatically publish, mint or deploy contracts. Preserve source credits and notices.
 
 Future opportunities only: a reusable npm package or API, optional offline asset bundles, explicit collection adapters, avatar wearable exports, gallery embedding, and independent integration into KILN. They should not dictate the initial artistic decisions. The protocol-derived data is stable; art interpretations are versioned and independently remixable.
 

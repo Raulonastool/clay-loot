@@ -34,7 +34,7 @@ Also included: 454 WebP pictures and ten MP3 audio files. These are actual porta
 
 ## Import only what a project needs
 
-For a project under the same owner's control, fetch only the asset library and its documentation:
+Fetch only the asset library and its documentation:
 
 ```sh
 git clone --filter=blob:none --sparse https://github.com/Raulonastool/clay-loot.git clay-loot-source
@@ -71,4 +71,4 @@ The gallery's app-specific public bundles are under `public/`; production source
 
 ## Rights and provenance
 
-See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The owner can use their original assets across their own projects; this public repository is not a grant of a new license to third parties. No new code or art license has been selected. Check the original terms for any third-party dependencies and generated audio, particularly if distributing the sounds commercially. Keep a record of each asset's origin and any downstream modifications.
+See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The original art and code are free for anyone to use under [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms. Check the original terms for any third-party dependencies and generated audio, particularly if distributing the sounds commercially. Keep a record of each asset's origin and any downstream modifications.

@@ -53,4 +53,4 @@ carve('elements', 'Anvil');                 // the parts of one symbol
 - Each symbol has one sculpt. Whether the paintings show variants of a symbol was not checked. Placement on the cloth is our own rule.
 - The honorary Painted Banners are left out.
 - Banners and Text Banners are by Caygeon; Painted Banners are by Lohmen (Ethereum `0x527a4206ac04c2017295cf32f1fc2f9e034a7c40`). They inspired these sculpts; no painting is included. The whitepaper says the Banners, Painted Banners, art and metadata are CC0.
-- That does not license the new clay art and code here. No licence has been chosen for those yet.
+- The clay versions and code here are [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms.

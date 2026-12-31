@@ -11,12 +11,13 @@ Clay Loot is a collection of reusable artifacts and a deterministic sculpting sy
 | Audio from the production | `assets/sounds/` (see credits and terms below) |
 | Exact Loot item, Order, greatness or named variation | [Generator API](API.md), `src/protocol/`, `src/recipe/`, `src/sculpt/` |
 | A character built from a bag | [Character API](API.md#characters) |
+| Society: Houses, trades, heraldry | [Banners guide](BANNERS.md), `src/banners/`, `assets/models/banners/` |
 | World simulation, scenery and gameplay reference | `src/world/`, `assets/models/world/` |
 | Lore, visual language and source references | [Vision](VISION.md), [Art direction](ART-DIRECTION.md), [Lore](LORE.md), [Orders](LORE-ORDERS.md), [Bags](LORE-BAGS.md), [Lootverse continuity](LOOTVERSE-CONTINUITY.md) |
 
 ## Portable asset catalog
 
-[assets/README.md](../assets/README.md) describes the exports; [manifest.json](../assets/manifest.json) is the machine-readable index. Its four groups are `items`, `marks`, `folk` and `world`. Keys and file paths are relative to the assets directory. Each entry names the model, gives its file path, size, triangle count and byte size, and includes a matching picture and Loot identity where applicable.
+[assets/README.md](../assets/README.md) describes the exports; [manifest.json](../assets/manifest.json) is the machine-readable index. Its five groups are `items`, `marks`, `folk`, `world` and `banners`. Keys and file paths are relative to the assets directory. Each entry names the model, gives its file path, size, triangle count and byte size, and includes a matching picture and Loot identity where applicable.
 
 | Exported GLB category | Count |
 |---|---:|
@@ -26,13 +27,14 @@ Clay Loot is a collection of reusable artifacts and a deterministic sculpting sy
 | Suffix motifs | 18 |
 | Folk and example adventurer | 16 |
 | World pieces | 31 |
-| **Total** | **251** |
+| Banners: symbols, cloth, trades and hill | 135 |
+| **Total** | **386** |
 
-Also included: 367 WebP pictures and ten MP3 audio files. These are actual portable exports, not pointers to the Bash application. Each base item is exported at one greatness; the 73,387 structurally valid descriptors are the generator's scope, not 73,387 separately exported models. Use the generator for a specific variation and pin both its identity and the generator revision.
+Also included: 454 WebP pictures and ten MP3 audio files. These are actual portable exports, not pointers to the Bash application. Each base item is exported at one greatness; the 73,387 structurally valid descriptors are the generator's scope, not 73,387 separately exported models. Use the generator for a specific variation and pin both its identity and the generator revision.
 
 ## Import only what a project needs
 
-For a project under the same owner's control, fetch only the asset library and its documentation:
+Fetch only the asset library and its documentation:
 
 ```sh
 git clone --filter=blob:none --sparse https://github.com/Raulonastool/clay-loot.git clay-loot-source
@@ -63,10 +65,10 @@ Clone the full repository at a pinned revision, install its locked dependencies 
 
 ## Preservation and verification
 
-The initial import uses the owner-reviewed Bash export, plus the existing repository's current lore. The separate asset ZIP contained the same 630 files as the full export's asset directory, byte for byte; Git stores the actual files once in the portable catalog. The checksum index covers those original 630 files (excluding the index itself). Update checksums and the manifest together when regenerating exports. Verification on import covered file hashes, manifest paths and byte counts, GLB headers and JSON versions, and the independent OG protocol script. The Bash coverage report records sampled mesh tests, not exhaustive geometry validation. The JavaScript test/build could not be rerun during import because the dependency cache was incomplete.
+The initial import uses the owner-reviewed Bash export, plus the existing repository's current lore. The separate asset ZIP contained the same 630 files as the full export's asset directory, byte for byte; Git stores the actual files once in the portable catalog. The checksum index covers every file in `assets/` except itself. Update checksums and the manifest together when regenerating exports. Verification on import covered file hashes, manifest paths and byte counts, GLB headers and JSON versions, and the independent OG protocol script. The Bash coverage report records sampled mesh tests, not exhaustive geometry validation. The JavaScript test/build could not be rerun during import because the dependency cache was incomplete.
 
 The gallery's app-specific public bundles are under `public/`; production sources, narration, score and subtitle sources are under `film/`. The final rendered wide/vertical trailer videos were not included in the supplied archives. Add the approved videos separately rather than substituting unfinished footage.
 
 ## Rights and provenance
 
-See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The owner can use their original assets across their own projects; this public repository is not a grant of a new license to third parties. No new code or art license has been selected. Check the original terms for any third-party dependencies and generated audio, particularly if distributing the sounds commercially. Keep a record of each asset's origin and any downstream modifications.
+See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The original art and code are free for anyone to use under [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms. Check the original terms for any third-party dependencies and generated audio, particularly if distributing the sounds commercially. Keep a record of each asset's origin and any downstream modifications.

@@ -3429,5 +3429,2009 @@
    ],
    "bytes": 17128
   }
+ },
+ "banners": {
+  "banners/trades/blacksmith": {
+   "name": "Blacksmith's Banner",
+   "file": "models/banners/trades/blacksmith.glb",
+   "kind": "banner",
+   "trade": "Blacksmith",
+   "banner": "14823",
+   "elements": [
+    "Warhammer",
+    "Chains",
+    "Anvil"
+   ],
+   "color": "Gold",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/blacksmith.webp",
+   "triangles": 32082,
+   "size": [
+    5.132,
+    9.157,
+    0.797
+   ],
+   "bytes": 726080
+  },
+  "banners/trades/merchant": {
+   "name": "Merchant's Banner",
+   "file": "models/banners/trades/merchant.glb",
+   "kind": "banner",
+   "trade": "Merchant",
+   "banner": "21713",
+   "elements": [
+    "Gemstone",
+    "Coins",
+    "Longship"
+   ],
+   "color": "Green/Black",
+   "finish": "Double Point Hem",
+   "picture": "pictures/banners/trades/merchant.webp",
+   "triangles": 32022,
+   "size": [
+    5.132,
+    9.161,
+    1.399
+   ],
+   "bytes": 733856
+  },
+  "banners/trades/cook": {
+   "name": "Cook's Banner",
+   "file": "models/banners/trades/cook.glb",
+   "kind": "banner",
+   "trade": "Cook",
+   "banner": "05084",
+   "elements": [
+    "Dagger",
+    "Mushroom",
+    "Fire"
+   ],
+   "color": "Red",
+   "finish": "Triple Point Hem",
+   "picture": "pictures/banners/trades/cook.webp",
+   "triangles": 32048,
+   "size": [
+    5.132,
+    9.161,
+    0.822
+   ],
+   "bytes": 733668
+  },
+  "banners/trades/bookbinder": {
+   "name": "Bookbinder's Banner",
+   "file": "models/banners/trades/bookbinder.glb",
+   "kind": "banner",
+   "trade": "Bookbinder",
+   "banner": "21028",
+   "elements": [
+    "Parchment",
+    "Bull",
+    "Bare Hands"
+   ],
+   "color": "Purple",
+   "finish": "Double Point Hem",
+   "picture": "pictures/banners/trades/bookbinder.webp",
+   "triangles": 32206,
+   "size": [
+    5.132,
+    9.161,
+    0.748
+   ],
+   "bytes": 740088
+  },
+  "banners/trades/priest": {
+   "name": "Priest's Banner",
+   "file": "models/banners/trades/priest.glb",
+   "kind": "banner",
+   "trade": "Priest",
+   "banner": "07793",
+   "elements": [
+    "Stars",
+    "Sun",
+    "Moon"
+   ],
+   "color": "Gold",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/priest.webp",
+   "triangles": 32032,
+   "size": [
+    5.132,
+    9.157,
+    0.715
+   ],
+   "bytes": 729520
+  },
+  "banners/trades/caretaker": {
+   "name": "Caretaker's Banner",
+   "file": "models/banners/trades/caretaker.glb",
+   "kind": "banner",
+   "trade": "Caretaker",
+   "banner": "16936",
+   "elements": [
+    "Bare Hands",
+    "Berries",
+    "Tree"
+   ],
+   "color": "Green",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/caretaker.webp",
+   "triangles": 31976,
+   "size": [
+    5.132,
+    9.157,
+    1.02
+   ],
+   "bytes": 729580
+  },
+  "banners/trades/fisher": {
+   "name": "Fisher's Banner",
+   "file": "models/banners/trades/fisher.glb",
+   "kind": "banner",
+   "trade": "Fisher",
+   "banner": "21770",
+   "elements": [
+    "Longship",
+    "Fish",
+    "Trident"
+   ],
+   "color": "Gold",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/fisher.webp",
+   "triangles": 32148,
+   "size": [
+    5.132,
+    9.157,
+    0.694
+   ],
+   "bytes": 734720
+  },
+  "banners/trades/apothecary": {
+   "name": "Apothecary's Banner",
+   "file": "models/banners/trades/apothecary.glb",
+   "kind": "banner",
+   "trade": "Apothecary",
+   "banner": "08518",
+   "elements": [
+    "Mushroom",
+    "Snake",
+    "Poison"
+   ],
+   "color": "Green",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/apothecary.webp",
+   "triangles": 32296,
+   "size": [
+    5.132,
+    9.157,
+    1.059
+   ],
+   "bytes": 740932
+  },
+  "banners/trades/musician": {
+   "name": "Musician's Banner",
+   "file": "models/banners/trades/musician.glb",
+   "kind": "banner",
+   "trade": "Musician",
+   "banner": "16079",
+   "elements": [
+    "Harp",
+    "Moon",
+    "Wine"
+   ],
+   "color": "Blue",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/musician.webp",
+   "triangles": 32150,
+   "size": [
+    5.132,
+    9.157,
+    0.707
+   ],
+   "bytes": 735788
+  },
+  "banners/trades/mason": {
+   "name": "Mason's Banner",
+   "file": "models/banners/trades/mason.glb",
+   "kind": "banner",
+   "trade": "Mason",
+   "banner": "23430",
+   "elements": [
+    "Tower",
+    "Bare Hands",
+    "Anvil"
+   ],
+   "color": "Red",
+   "finish": "Single Point Hem",
+   "picture": "pictures/banners/trades/mason.webp",
+   "triangles": 32022,
+   "size": [
+    5.132,
+    9.157,
+    0.997
+   ],
+   "bytes": 733728
+  },
+  "banners/trades/armourer": {
+   "name": "Armourer's Banner",
+   "file": "models/banners/trades/armourer.glb",
+   "kind": "banner",
+   "trade": "Armourer",
+   "banner": "06272",
+   "elements": [
+    "Shield",
+    "Gauntlets",
+    "Helm"
+   ],
+   "color": "Orange/White",
+   "finish": "Double Point Hem",
+   "picture": "pictures/banners/trades/armourer.webp",
+   "triangles": 31976,
+   "size": [
+    5.132,
+    9.161,
+    0.765
+   ],
+   "bytes": 732824
+  },
+  "banners/trades/gravekeeper": {
+   "name": "Gravekeeper's Banner",
+   "file": "models/banners/trades/gravekeeper.glb",
+   "kind": "banner",
+   "trade": "Gravekeeper",
+   "banner": "20544",
+   "elements": [
+    "Tree",
+    "Moon",
+    "Skull"
+   ],
+   "color": "Green/Gold",
+   "finish": "Double Point Hem",
+   "picture": "pictures/banners/trades/gravekeeper.webp",
+   "triangles": 32084,
+   "size": [
+    5.132,
+    9.161,
+    0.776
+   ],
+   "bytes": 733312
+  },
+  "banners/elements/minotaur": {
+   "name": "Minotaur",
+   "file": "models/banners/elements/minotaur.glb",
+   "kind": "element",
+   "record": "Minotaur",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/minotaur.webp",
+   "triangles": 9994,
+   "size": [
+    1.86,
+    2.176,
+    0.705
+   ],
+   "bytes": 226680
+  },
+  "banners/elements/unicorn": {
+   "name": "Unicorn",
+   "file": "models/banners/elements/unicorn.glb",
+   "kind": "element",
+   "record": "Unicorn",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/unicorn.webp",
+   "triangles": 9990,
+   "size": [
+    1.781,
+    2.469,
+    0.531
+   ],
+   "bytes": 224788
+  },
+  "banners/elements/dragon": {
+   "name": "Dragon",
+   "file": "models/banners/elements/dragon.glb",
+   "kind": "element",
+   "record": "Dragon",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/dragon.webp",
+   "triangles": 10074,
+   "size": [
+    2.01,
+    2.049,
+    0.555
+   ],
+   "bytes": 229112
+  },
+  "banners/elements/kraken": {
+   "name": "Kraken",
+   "file": "models/banners/elements/kraken.glb",
+   "kind": "element",
+   "record": "Kraken",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/kraken.webp",
+   "triangles": 10032,
+   "size": [
+    2.162,
+    1.959,
+    0.621
+   ],
+   "bytes": 226416
+  },
+  "banners/elements/mermaid": {
+   "name": "Mermaid",
+   "file": "models/banners/elements/mermaid.glb",
+   "kind": "element",
+   "record": "Mermaid",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/mermaid.webp",
+   "triangles": 10166,
+   "size": [
+    1.619,
+    1.837,
+    0.492
+   ],
+   "bytes": 230924
+  },
+  "banners/elements/fairy": {
+   "name": "Fairy",
+   "file": "models/banners/elements/fairy.glb",
+   "kind": "element",
+   "record": "Fairy",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/fairy.webp",
+   "triangles": 10074,
+   "size": [
+    1.766,
+    1.967,
+    0.469
+   ],
+   "bytes": 229340
+  },
+  "banners/elements/giant": {
+   "name": "Giant",
+   "file": "models/banners/elements/giant.glb",
+   "kind": "element",
+   "record": "Giant",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/giant.webp",
+   "triangles": 10064,
+   "size": [
+    1.838,
+    1.95,
+    0.692
+   ],
+   "bytes": 229824
+  },
+  "banners/elements/gargoyle": {
+   "name": "Gargoyle",
+   "file": "models/banners/elements/gargoyle.glb",
+   "kind": "element",
+   "record": "Gargoyle",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/gargoyle.webp",
+   "triangles": 10054,
+   "size": [
+    1.951,
+    1.957,
+    0.688
+   ],
+   "bytes": 228024
+  },
+  "banners/elements/nymph": {
+   "name": "Nymph",
+   "file": "models/banners/elements/nymph.glb",
+   "kind": "element",
+   "record": "Nymph",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/nymph.webp",
+   "triangles": 10068,
+   "size": [
+    1.38,
+    1.946,
+    0.609
+   ],
+   "bytes": 229132
+  },
+  "banners/elements/phoenix": {
+   "name": "Phoenix",
+   "file": "models/banners/elements/phoenix.glb",
+   "kind": "element",
+   "record": "Phoenix",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/phoenix.webp",
+   "triangles": 10112,
+   "size": [
+    2.191,
+    1.932,
+    0.63
+   ],
+   "bytes": 226936
+  },
+  "banners/elements/sorcerer": {
+   "name": "Sorcerer",
+   "file": "models/banners/elements/sorcerer.glb",
+   "kind": "element",
+   "record": "Sorcerer",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/sorcerer.webp",
+   "triangles": 10044,
+   "size": [
+    1.477,
+    2.107,
+    0.634
+   ],
+   "bytes": 226684
+  },
+  "banners/elements/spectre": {
+   "name": "Spectre",
+   "file": "models/banners/elements/spectre.glb",
+   "kind": "element",
+   "record": "Spectre",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/spectre.webp",
+   "triangles": 10072,
+   "size": [
+    1.893,
+    1.832,
+    0.669
+   ],
+   "bytes": 225396
+  },
+  "banners/elements/troll": {
+   "name": "Troll",
+   "file": "models/banners/elements/troll.glb",
+   "kind": "element",
+   "record": "Troll",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/troll.webp",
+   "triangles": 9992,
+   "size": [
+    2.058,
+    1.699,
+    0.754
+   ],
+   "bytes": 227384
+  },
+  "banners/elements/werewolf": {
+   "name": "Werewolf",
+   "file": "models/banners/elements/werewolf.glb",
+   "kind": "element",
+   "record": "Werewolf",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/werewolf.webp",
+   "triangles": 10022,
+   "size": [
+    1.766,
+    2.009,
+    0.812
+   ],
+   "bytes": 228040
+  },
+  "banners/elements/doppelganger": {
+   "name": "Doppelganger",
+   "file": "models/banners/elements/doppelganger.glb",
+   "kind": "element",
+   "record": "Doppelganger",
+   "category": "Mythical",
+   "picture": "pictures/banners/elements/doppelganger.webp",
+   "triangles": 10078,
+   "size": [
+    1.721,
+    1.834,
+    0.702
+   ],
+   "bytes": 229044
+  },
+  "banners/elements/lion": {
+   "name": "Lion",
+   "file": "models/banners/elements/lion.glb",
+   "kind": "element",
+   "record": "Lion",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/lion.webp",
+   "triangles": 10046,
+   "size": [
+    1.878,
+    1.919,
+    0.709
+   ],
+   "bytes": 226404
+  },
+  "banners/elements/badger": {
+   "name": "Badger",
+   "file": "models/banners/elements/badger.glb",
+   "kind": "element",
+   "record": "Badger",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/badger.webp",
+   "triangles": 9996,
+   "size": [
+    1.598,
+    1.549,
+    0.686
+   ],
+   "bytes": 222884
+  },
+  "banners/elements/bear": {
+   "name": "Bear",
+   "file": "models/banners/elements/bear.glb",
+   "kind": "element",
+   "record": "Bear",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/bear.webp",
+   "triangles": 9998,
+   "size": [
+    1.6,
+    1.559,
+    0.745
+   ],
+   "bytes": 223480
+  },
+  "banners/elements/bull": {
+   "name": "Bull",
+   "file": "models/banners/elements/bull.glb",
+   "kind": "element",
+   "record": "Bull",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/bull.webp",
+   "triangles": 10122,
+   "size": [
+    2.015,
+    1.529,
+    0.506
+   ],
+   "bytes": 228056
+  },
+  "banners/elements/hound": {
+   "name": "Hound",
+   "file": "models/banners/elements/hound.glb",
+   "kind": "element",
+   "record": "Hound",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/hound.webp",
+   "triangles": 10026,
+   "size": [
+    1.781,
+    1.698,
+    0.767
+   ],
+   "bytes": 228060
+  },
+  "banners/elements/wild-boar": {
+   "name": "Wild Boar",
+   "file": "models/banners/elements/wild-boar.glb",
+   "kind": "element",
+   "record": "Wild Boar",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/wild-boar.webp",
+   "triangles": 9998,
+   "size": [
+    1.538,
+    1.704,
+    0.804
+   ],
+   "bytes": 224660
+  },
+  "banners/elements/ape": {
+   "name": "Ape",
+   "file": "models/banners/elements/ape.glb",
+   "kind": "element",
+   "record": "Ape",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/ape.webp",
+   "triangles": 9996,
+   "size": [
+    1.74,
+    1.661,
+    0.707
+   ],
+   "bytes": 223560
+  },
+  "banners/elements/stag": {
+   "name": "Stag",
+   "file": "models/banners/elements/stag.glb",
+   "kind": "element",
+   "record": "Stag",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/stag.webp",
+   "triangles": 9998,
+   "size": [
+    1.839,
+    2.01,
+    0.599
+   ],
+   "bytes": 224576
+  },
+  "banners/elements/horse": {
+   "name": "Horse",
+   "file": "models/banners/elements/horse.glb",
+   "kind": "element",
+   "record": "Horse",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/horse.webp",
+   "triangles": 10160,
+   "size": [
+    1.778,
+    2.229,
+    0.533
+   ],
+   "bytes": 228756
+  },
+  "banners/elements/mammoth": {
+   "name": "Mammoth",
+   "file": "models/banners/elements/mammoth.glb",
+   "kind": "element",
+   "record": "Mammoth",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/mammoth.webp",
+   "triangles": 10020,
+   "size": [
+    1.922,
+    2.012,
+    0.676
+   ],
+   "bytes": 225780
+  },
+  "banners/elements/rat": {
+   "name": "Rat",
+   "file": "models/banners/elements/rat.glb",
+   "kind": "element",
+   "record": "Rat",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/rat.webp",
+   "triangles": 10174,
+   "size": [
+    1.933,
+    1.282,
+    0.525
+   ],
+   "bytes": 228276
+  },
+  "banners/elements/frog": {
+   "name": "Frog",
+   "file": "models/banners/elements/frog.glb",
+   "kind": "element",
+   "record": "Frog",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/frog.webp",
+   "triangles": 9994,
+   "size": [
+    1.828,
+    1.695,
+    0.553
+   ],
+   "bytes": 225132
+  },
+  "banners/elements/fish": {
+   "name": "Fish",
+   "file": "models/banners/elements/fish.glb",
+   "kind": "element",
+   "record": "Fish",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/fish.webp",
+   "triangles": 10120,
+   "size": [
+    1.878,
+    1.305,
+    0.511
+   ],
+   "bytes": 226984
+  },
+  "banners/elements/eel": {
+   "name": "Eel",
+   "file": "models/banners/elements/eel.glb",
+   "kind": "element",
+   "record": "Eel",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/eel.webp",
+   "triangles": 10110,
+   "size": [
+    1.888,
+    1.847,
+    0.453
+   ],
+   "bytes": 228316
+  },
+  "banners/elements/whale": {
+   "name": "Whale",
+   "file": "models/banners/elements/whale.glb",
+   "kind": "element",
+   "record": "Whale",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/whale.webp",
+   "triangles": 10154,
+   "size": [
+    1.91,
+    1.532,
+    0.551
+   ],
+   "bytes": 227744
+  },
+  "banners/elements/snake": {
+   "name": "Snake",
+   "file": "models/banners/elements/snake.glb",
+   "kind": "element",
+   "record": "Snake",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/snake.webp",
+   "triangles": 10228,
+   "size": [
+    1.544,
+    1.798,
+    0.453
+   ],
+   "bytes": 230812
+  },
+  "banners/elements/scorpion": {
+   "name": "Scorpion",
+   "file": "models/banners/elements/scorpion.glb",
+   "kind": "element",
+   "record": "Scorpion",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/scorpion.webp",
+   "triangles": 9996,
+   "size": [
+    1.74,
+    2,
+    0.58
+   ],
+   "bytes": 224688
+  },
+  "banners/elements/owl": {
+   "name": "Owl",
+   "file": "models/banners/elements/owl.glb",
+   "kind": "element",
+   "record": "Owl",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/owl.webp",
+   "triangles": 9990,
+   "size": [
+    1.442,
+    1.941,
+    0.629
+   ],
+   "bytes": 226044
+  },
+  "banners/elements/vulture": {
+   "name": "Vulture",
+   "file": "models/banners/elements/vulture.glb",
+   "kind": "element",
+   "record": "Vulture",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/vulture.webp",
+   "triangles": 10170,
+   "size": [
+    1.966,
+    1.727,
+    0.6
+   ],
+   "bytes": 229076
+  },
+  "banners/elements/peacock": {
+   "name": "Peacock",
+   "file": "models/banners/elements/peacock.glb",
+   "kind": "element",
+   "record": "Peacock",
+   "category": "Animal",
+   "picture": "pictures/banners/elements/peacock.webp",
+   "triangles": 10256,
+   "size": [
+    2.373,
+    1.917,
+    0.723
+   ],
+   "bytes": 234116
+  },
+  "banners/elements/staff": {
+   "name": "Staff",
+   "file": "models/banners/elements/staff.glb",
+   "kind": "element",
+   "record": "Staff",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/staff.webp",
+   "triangles": 9998,
+   "size": [
+    0.537,
+    2.103,
+    0.301
+   ],
+   "bytes": 223156
+  },
+  "banners/elements/katana": {
+   "name": "Katana",
+   "file": "models/banners/elements/katana.glb",
+   "kind": "element",
+   "record": "Katana",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/katana.webp",
+   "triangles": 9996,
+   "size": [
+    0.298,
+    2.089,
+    0.299
+   ],
+   "bytes": 224416
+  },
+  "banners/elements/arrow": {
+   "name": "Arrow",
+   "file": "models/banners/elements/arrow.glb",
+   "kind": "element",
+   "record": "Arrow",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/arrow.webp",
+   "triangles": 9994,
+   "size": [
+    0.321,
+    2.073,
+    0.164
+   ],
+   "bytes": 224172
+  },
+  "banners/elements/battle-axe": {
+   "name": "Battle Axe",
+   "file": "models/banners/elements/battle-axe.glb",
+   "kind": "element",
+   "record": "Battle Axe",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/battle-axe.webp",
+   "triangles": 9996,
+   "size": [
+    0.843,
+    2.143,
+    0.243
+   ],
+   "bytes": 224308
+  },
+  "banners/elements/morning-star": {
+   "name": "Morning Star",
+   "file": "models/banners/elements/morning-star.glb",
+   "kind": "element",
+   "record": "Morning Star",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/morning-star.webp",
+   "triangles": 9994,
+   "size": [
+    0.669,
+    2.098,
+    0.499
+   ],
+   "bytes": 225620
+  },
+  "banners/elements/trident": {
+   "name": "Trident",
+   "file": "models/banners/elements/trident.glb",
+   "kind": "element",
+   "record": "Trident",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/trident.webp",
+   "triangles": 9996,
+   "size": [
+    0.743,
+    2.132,
+    0.206
+   ],
+   "bytes": 223108
+  },
+  "banners/elements/dagger": {
+   "name": "Dagger",
+   "file": "models/banners/elements/dagger.glb",
+   "kind": "element",
+   "record": "Dagger",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/dagger.webp",
+   "triangles": 9996,
+   "size": [
+    0.731,
+    2.129,
+    0.231
+   ],
+   "bytes": 224236
+  },
+  "banners/elements/warhammer": {
+   "name": "Warhammer",
+   "file": "models/banners/elements/warhammer.glb",
+   "kind": "element",
+   "record": "Warhammer",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/warhammer.webp",
+   "triangles": 9996,
+   "size": [
+    0.817,
+    2.14,
+    0.353
+   ],
+   "bytes": 224256
+  },
+  "banners/elements/war-scythe": {
+   "name": "War Scythe",
+   "file": "models/banners/elements/war-scythe.glb",
+   "kind": "element",
+   "record": "War Scythe",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/war-scythe.webp",
+   "triangles": 9996,
+   "size": [
+    0.869,
+    2.116,
+    0.201
+   ],
+   "bytes": 225200
+  },
+  "banners/elements/bludgeon": {
+   "name": "Bludgeon",
+   "file": "models/banners/elements/bludgeon.glb",
+   "kind": "element",
+   "record": "Bludgeon",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/bludgeon.webp",
+   "triangles": 9994,
+   "size": [
+    0.602,
+    2.1,
+    0.537
+   ],
+   "bytes": 224252
+  },
+  "banners/elements/spear": {
+   "name": "Spear",
+   "file": "models/banners/elements/spear.glb",
+   "kind": "element",
+   "record": "Spear",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/spear.webp",
+   "triangles": 9998,
+   "size": [
+    0.318,
+    2.101,
+    0.187
+   ],
+   "bytes": 223984
+  },
+  "banners/elements/sword": {
+   "name": "Sword",
+   "file": "models/banners/elements/sword.glb",
+   "kind": "element",
+   "record": "Sword",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/sword.webp",
+   "triangles": 9996,
+   "size": [
+    0.819,
+    2.172,
+    0.2
+   ],
+   "bytes": 225256
+  },
+  "banners/elements/longbow": {
+   "name": "Longbow",
+   "file": "models/banners/elements/longbow.glb",
+   "kind": "element",
+   "record": "Longbow",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/longbow.webp",
+   "triangles": 9994,
+   "size": [
+    1.439,
+    2.131,
+    0.317
+   ],
+   "bytes": 226312
+  },
+  "banners/elements/shield": {
+   "name": "Shield",
+   "file": "models/banners/elements/shield.glb",
+   "kind": "element",
+   "record": "Shield",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/shield.webp",
+   "triangles": 9994,
+   "size": [
+    1.75,
+    2.014,
+    0.404
+   ],
+   "bytes": 223676
+  },
+  "banners/elements/war-fan": {
+   "name": "War Fan",
+   "file": "models/banners/elements/war-fan.glb",
+   "kind": "element",
+   "record": "War Fan",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/war-fan.webp",
+   "triangles": 9992,
+   "size": [
+    2.268,
+    1.748,
+    0.296
+   ],
+   "bytes": 224360
+  },
+  "banners/elements/gauntlets": {
+   "name": "Gauntlets",
+   "file": "models/banners/elements/gauntlets.glb",
+   "kind": "element",
+   "record": "Guantlets",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/gauntlets.webp",
+   "triangles": 9998,
+   "size": [
+    1.72,
+    1.753,
+    0.417
+   ],
+   "bytes": 223632
+  },
+  "banners/elements/catapult": {
+   "name": "Catapult",
+   "file": "models/banners/elements/catapult.glb",
+   "kind": "element",
+   "record": "Catapult",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/catapult.webp",
+   "triangles": 9992,
+   "size": [
+    1.73,
+    1.951,
+    0.451
+   ],
+   "bytes": 225688
+  },
+  "banners/elements/helm": {
+   "name": "Helm",
+   "file": "models/banners/elements/helm.glb",
+   "kind": "element",
+   "record": "Helm",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/helm.webp",
+   "triangles": 9994,
+   "size": [
+    1.581,
+    2.091,
+    0.624
+   ],
+   "bytes": 225780
+  },
+  "banners/elements/bare-hands": {
+   "name": "Bare Hands",
+   "file": "models/banners/elements/bare-hands.glb",
+   "kind": "element",
+   "record": "Bare Hands",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/bare-hands.webp",
+   "triangles": 9998,
+   "size": [
+    1.605,
+    1.995,
+    0.612
+   ],
+   "bytes": 225320
+  },
+  "banners/elements/poison": {
+   "name": "Poison",
+   "file": "models/banners/elements/poison.glb",
+   "kind": "element",
+   "record": "Poison",
+   "category": "Weapon",
+   "picture": "pictures/banners/elements/poison.webp",
+   "triangles": 9996,
+   "size": [
+    1.281,
+    1.918,
+    0.678
+   ],
+   "bytes": 226532
+  },
+  "banners/elements/sun": {
+   "name": "Sun",
+   "file": "models/banners/elements/sun.glb",
+   "kind": "element",
+   "record": "Sun",
+   "category": "Item",
+   "picture": "pictures/banners/elements/sun.webp",
+   "triangles": 9998,
+   "size": [
+    2.018,
+    2.016,
+    0.565
+   ],
+   "bytes": 224816
+  },
+  "banners/elements/moon": {
+   "name": "Moon",
+   "file": "models/banners/elements/moon.glb",
+   "kind": "element",
+   "record": "Moon",
+   "category": "Item",
+   "picture": "pictures/banners/elements/moon.webp",
+   "triangles": 9996,
+   "size": [
+    1.806,
+    1.959,
+    0.454
+   ],
+   "bytes": 224260
+  },
+  "banners/elements/stars": {
+   "name": "Stars",
+   "file": "models/banners/elements/stars.glb",
+   "kind": "element",
+   "record": "Stars",
+   "category": "Item",
+   "picture": "pictures/banners/elements/stars.webp",
+   "triangles": 9998,
+   "size": [
+    2,
+    1.848,
+    0.396
+   ],
+   "bytes": 222464
+  },
+  "banners/elements/skull": {
+   "name": "Skull",
+   "file": "models/banners/elements/skull.glb",
+   "kind": "element",
+   "record": "Skull",
+   "category": "Item",
+   "picture": "pictures/banners/elements/skull.webp",
+   "triangles": 9998,
+   "size": [
+    1.518,
+    1.803,
+    0.555
+   ],
+   "bytes": 223600
+  },
+  "banners/elements/longship": {
+   "name": "Longship",
+   "file": "models/banners/elements/longship.glb",
+   "kind": "element",
+   "record": "Longship",
+   "category": "Item",
+   "picture": "pictures/banners/elements/longship.webp",
+   "triangles": 9992,
+   "size": [
+    2.126,
+    1.692,
+    0.482
+   ],
+   "bytes": 226404
+  },
+  "banners/elements/tree": {
+   "name": "Tree",
+   "file": "models/banners/elements/tree.glb",
+   "kind": "element",
+   "record": "Tree",
+   "category": "Item",
+   "picture": "pictures/banners/elements/tree.webp",
+   "triangles": 9998,
+   "size": [
+    1.66,
+    1.971,
+    0.606
+   ],
+   "bytes": 223476
+  },
+  "banners/elements/mushroom": {
+   "name": "Mushroom",
+   "file": "models/banners/elements/mushroom.glb",
+   "kind": "element",
+   "record": "Mushroom",
+   "category": "Item",
+   "picture": "pictures/banners/elements/mushroom.webp",
+   "triangles": 9994,
+   "size": [
+    1.798,
+    1.957,
+    0.64
+   ],
+   "bytes": 224500
+  },
+  "banners/elements/mountains": {
+   "name": "Mountains",
+   "file": "models/banners/elements/mountains.glb",
+   "kind": "element",
+   "record": "Mountains",
+   "category": "Item",
+   "picture": "pictures/banners/elements/mountains.webp",
+   "triangles": 9994,
+   "size": [
+    2.019,
+    1.801,
+    0.369
+   ],
+   "bytes": 224100
+  },
+  "banners/elements/fire": {
+   "name": "Fire",
+   "file": "models/banners/elements/fire.glb",
+   "kind": "element",
+   "record": "Fire",
+   "category": "Item",
+   "picture": "pictures/banners/elements/fire.webp",
+   "triangles": 9996,
+   "size": [
+    1.679,
+    1.972,
+    0.679
+   ],
+   "bytes": 225280
+  },
+  "banners/elements/lightning": {
+   "name": "Lightning",
+   "file": "models/banners/elements/lightning.glb",
+   "kind": "element",
+   "record": "Lightning",
+   "category": "Item",
+   "picture": "pictures/banners/elements/lightning.webp",
+   "triangles": 9996,
+   "size": [
+    1.636,
+    2.084,
+    0.344
+   ],
+   "bytes": 223316
+  },
+  "banners/elements/chains": {
+   "name": "Chains",
+   "file": "models/banners/elements/chains.glb",
+   "kind": "element",
+   "record": "Chains",
+   "category": "Item",
+   "picture": "pictures/banners/elements/chains.webp",
+   "triangles": 10082,
+   "size": [
+    1.869,
+    1.873,
+    0.488
+   ],
+   "bytes": 220184
+  },
+  "banners/elements/coins": {
+   "name": "Coins",
+   "file": "models/banners/elements/coins.glb",
+   "kind": "element",
+   "record": "Coins",
+   "category": "Item",
+   "picture": "pictures/banners/elements/coins.webp",
+   "triangles": 9996,
+   "size": [
+    1.798,
+    1.761,
+    0.446
+   ],
+   "bytes": 223384
+  },
+  "banners/elements/crown": {
+   "name": "Crown",
+   "file": "models/banners/elements/crown.glb",
+   "kind": "element",
+   "record": "Crown",
+   "category": "Item",
+   "picture": "pictures/banners/elements/crown.webp",
+   "triangles": 9996,
+   "size": [
+    2.118,
+    1.575,
+    0.703
+   ],
+   "bytes": 224400
+  },
+  "banners/elements/gemstone": {
+   "name": "Gemstone",
+   "file": "models/banners/elements/gemstone.glb",
+   "kind": "element",
+   "record": "Gemstone",
+   "category": "Item",
+   "picture": "pictures/banners/elements/gemstone.webp",
+   "triangles": 9996,
+   "size": [
+    1.982,
+    1.835,
+    0.986
+   ],
+   "bytes": 223256
+  },
+  "banners/elements/harp": {
+   "name": "Harp",
+   "file": "models/banners/elements/harp.glb",
+   "kind": "element",
+   "record": "Harp",
+   "category": "Item",
+   "picture": "pictures/banners/elements/harp.webp",
+   "triangles": 9996,
+   "size": [
+    1.664,
+    1.991,
+    0.363
+   ],
+   "bytes": 223576
+  },
+  "banners/elements/anvil": {
+   "name": "Anvil",
+   "file": "models/banners/elements/anvil.glb",
+   "kind": "element",
+   "record": "Anvil",
+   "category": "Item",
+   "picture": "pictures/banners/elements/anvil.webp",
+   "triangles": 9994,
+   "size": [
+    1.74,
+    1.812,
+    0.556
+   ],
+   "bytes": 225204
+  },
+  "banners/elements/parchment": {
+   "name": "Parchment",
+   "file": "models/banners/elements/parchment.glb",
+   "kind": "element",
+   "record": "Parchment",
+   "category": "Item",
+   "picture": "pictures/banners/elements/parchment.webp",
+   "triangles": 10076,
+   "size": [
+    1.717,
+    1.904,
+    0.304
+   ],
+   "bytes": 228292
+  },
+  "banners/elements/tower": {
+   "name": "Tower",
+   "file": "models/banners/elements/tower.glb",
+   "kind": "element",
+   "record": "Tower",
+   "category": "Item",
+   "picture": "pictures/banners/elements/tower.webp",
+   "triangles": 9998,
+   "size": [
+    1.083,
+    2,
+    0.593
+   ],
+   "bytes": 225204
+  },
+  "banners/elements/wine": {
+   "name": "Wine",
+   "file": "models/banners/elements/wine.glb",
+   "kind": "element",
+   "record": "Wine",
+   "category": "Item",
+   "picture": "pictures/banners/elements/wine.webp",
+   "triangles": 10064,
+   "size": [
+    1.442,
+    1.844,
+    0.516
+   ],
+   "bytes": 228536
+  },
+  "banners/elements/berries": {
+   "name": "Berries",
+   "file": "models/banners/elements/berries.glb",
+   "kind": "element",
+   "record": "Berries",
+   "category": "Item",
+   "picture": "pictures/banners/elements/berries.webp",
+   "triangles": 9988,
+   "size": [
+    1.705,
+    1.942,
+    0.535
+   ],
+   "bytes": 223444
+  },
+  "banners/cloth/crossbar": {
+   "name": "Crossbar",
+   "file": "models/banners/cloth/crossbar.glb",
+   "kind": "cloth",
+   "part": "hanger",
+   "triangles": 13592,
+   "size": [
+    5.146,
+    1.29,
+    0.398
+   ],
+   "bytes": 302028
+  },
+  "banners/cloth/single-point-hem": {
+   "name": "Single Point Hem",
+   "file": "models/banners/cloth/single-point-hem.glb",
+   "kind": "cloth",
+   "part": "hem",
+   "triangles": 13996,
+   "size": [
+    3.527,
+    8.269,
+    0.348
+   ],
+   "bytes": 318808
+  },
+  "banners/cloth/double-point-hem": {
+   "name": "Double Point Hem",
+   "file": "models/banners/cloth/double-point-hem.glb",
+   "kind": "cloth",
+   "part": "hem",
+   "triangles": 13994,
+   "size": [
+    3.587,
+    8.272,
+    0.348
+   ],
+   "bytes": 319536
+  },
+  "banners/cloth/triple-point-hem": {
+   "name": "Triple Point Hem",
+   "file": "models/banners/cloth/triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "hem",
+   "triangles": 13994,
+   "size": [
+    3.587,
+    8.272,
+    0.348
+   ],
+   "bytes": 319720
+  },
+  "banners/cloth/plain-chief-on-single-point-hem": {
+   "name": "plain chief on Single Point Hem",
+   "file": "models/banners/cloth/plain-chief-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    0.841,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/plain-chief-on-double-point-hem": {
+   "name": "plain chief on Double Point Hem",
+   "file": "models/banners/cloth/plain-chief-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    0.841,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/plain-chief-on-triple-point-hem": {
+   "name": "plain chief on Triple Point Hem",
+   "file": "models/banners/cloth/plain-chief-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    0.841,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/zigzag-chief-on-single-point-hem": {
+   "name": "zigzag chief on Single Point Hem",
+   "file": "models/banners/cloth/zigzag-chief-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    1.071,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/zigzag-chief-on-double-point-hem": {
+   "name": "zigzag chief on Double Point Hem",
+   "file": "models/banners/cloth/zigzag-chief-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    1.071,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/zigzag-chief-on-triple-point-hem": {
+   "name": "zigzag chief on Triple Point Hem",
+   "file": "models/banners/cloth/zigzag-chief-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.212,
+    1.071,
+    0.183
+   ],
+   "bytes": 310272
+  },
+  "banners/cloth/fanged-chief-on-single-point-hem": {
+   "name": "fanged chief on Single Point Hem",
+   "file": "models/banners/cloth/fanged-chief-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13996,
+   "size": [
+    3.213,
+    1.091,
+    0.183
+   ],
+   "bytes": 310228
+  },
+  "banners/cloth/fanged-chief-on-double-point-hem": {
+   "name": "fanged chief on Double Point Hem",
+   "file": "models/banners/cloth/fanged-chief-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13996,
+   "size": [
+    3.213,
+    1.091,
+    0.183
+   ],
+   "bytes": 310228
+  },
+  "banners/cloth/fanged-chief-on-triple-point-hem": {
+   "name": "fanged chief on Triple Point Hem",
+   "file": "models/banners/cloth/fanged-chief-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13996,
+   "size": [
+    3.213,
+    1.091,
+    0.183
+   ],
+   "bytes": 310228
+  },
+  "banners/cloth/potent-chief-on-single-point-hem": {
+   "name": "potent chief on Single Point Hem",
+   "file": "models/banners/cloth/potent-chief-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    1.031,
+    0.183
+   ],
+   "bytes": 310280
+  },
+  "banners/cloth/potent-chief-on-double-point-hem": {
+   "name": "potent chief on Double Point Hem",
+   "file": "models/banners/cloth/potent-chief-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    1.031,
+    0.183
+   ],
+   "bytes": 310280
+  },
+  "banners/cloth/potent-chief-on-triple-point-hem": {
+   "name": "potent chief on Triple Point Hem",
+   "file": "models/banners/cloth/potent-chief-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    1.031,
+    0.183
+   ],
+   "bytes": 310280
+  },
+  "banners/cloth/flaming-chief-on-single-point-hem": {
+   "name": "flaming chief on Single Point Hem",
+   "file": "models/banners/cloth/flaming-chief-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13992,
+   "size": [
+    3.213,
+    1.111,
+    0.183
+   ],
+   "bytes": 308448
+  },
+  "banners/cloth/flaming-chief-on-double-point-hem": {
+   "name": "flaming chief on Double Point Hem",
+   "file": "models/banners/cloth/flaming-chief-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13992,
+   "size": [
+    3.213,
+    1.111,
+    0.183
+   ],
+   "bytes": 308448
+  },
+  "banners/cloth/flaming-chief-on-triple-point-hem": {
+   "name": "flaming chief on Triple Point Hem",
+   "file": "models/banners/cloth/flaming-chief-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13992,
+   "size": [
+    3.213,
+    1.111,
+    0.183
+   ],
+   "bytes": 308448
+  },
+  "banners/cloth/plain-base-on-single-point-hem": {
+   "name": "plain base on Single Point Hem",
+   "file": "models/banners/cloth/plain-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.175,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/plain-base-on-double-point-hem": {
+   "name": "plain base on Double Point Hem",
+   "file": "models/banners/cloth/plain-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.12,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/plain-base-on-triple-point-hem": {
+   "name": "plain base on Triple Point Hem",
+   "file": "models/banners/cloth/plain-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.131,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/waved-base-on-single-point-hem": {
+   "name": "waved base on Single Point Hem",
+   "file": "models/banners/cloth/waved-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.321,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/waved-base-on-double-point-hem": {
+   "name": "waved base on Double Point Hem",
+   "file": "models/banners/cloth/waved-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.266,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/waved-base-on-triple-point-hem": {
+   "name": "waved base on Triple Point Hem",
+   "file": "models/banners/cloth/waved-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.277,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/embattled-base-on-single-point-hem": {
+   "name": "embattled base on Single Point Hem",
+   "file": "models/banners/cloth/embattled-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.315,
+    0.183
+   ],
+   "bytes": 310288
+  },
+  "banners/cloth/embattled-base-on-double-point-hem": {
+   "name": "embattled base on Double Point Hem",
+   "file": "models/banners/cloth/embattled-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.26,
+    0.183
+   ],
+   "bytes": 310288
+  },
+  "banners/cloth/embattled-base-on-triple-point-hem": {
+   "name": "embattled base on Triple Point Hem",
+   "file": "models/banners/cloth/embattled-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.271,
+    0.183
+   ],
+   "bytes": 310288
+  },
+  "banners/cloth/raked-base-on-single-point-hem": {
+   "name": "raked base on Single Point Hem",
+   "file": "models/banners/cloth/raked-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.315,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/raked-base-on-double-point-hem": {
+   "name": "raked base on Double Point Hem",
+   "file": "models/banners/cloth/raked-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.26,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/raked-base-on-triple-point-hem": {
+   "name": "raked base on Triple Point Hem",
+   "file": "models/banners/cloth/raked-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.271,
+    0.183
+   ],
+   "bytes": 310276
+  },
+  "banners/cloth/scalloped-base-on-single-point-hem": {
+   "name": "scalloped base on Single Point Hem",
+   "file": "models/banners/cloth/scalloped-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.253,
+    0.183
+   ],
+   "bytes": 310284
+  },
+  "banners/cloth/scalloped-base-on-double-point-hem": {
+   "name": "scalloped base on Double Point Hem",
+   "file": "models/banners/cloth/scalloped-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.198,
+    0.183
+   ],
+   "bytes": 310280
+  },
+  "banners/cloth/scalloped-base-on-triple-point-hem": {
+   "name": "scalloped base on Triple Point Hem",
+   "file": "models/banners/cloth/scalloped-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13998,
+   "size": [
+    3.213,
+    2.21,
+    0.183
+   ],
+   "bytes": 310284
+  },
+  "banners/cloth/crossed-base-on-single-point-hem": {
+   "name": "crossed base on Single Point Hem",
+   "file": "models/banners/cloth/crossed-base-on-single-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 13840,
+   "size": [
+    3.214,
+    1.584,
+    0.139
+   ],
+   "bytes": 305828
+  },
+  "banners/cloth/crossed-base-on-double-point-hem": {
+   "name": "crossed base on Double Point Hem",
+   "file": "models/banners/cloth/crossed-base-on-double-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 14000,
+   "size": [
+    3.214,
+    1.71,
+    0.139
+   ],
+   "bytes": 309348
+  },
+  "banners/cloth/crossed-base-on-triple-point-hem": {
+   "name": "crossed base on Triple Point Hem",
+   "file": "models/banners/cloth/crossed-base-on-triple-point-hem.glb",
+   "kind": "cloth",
+   "part": "division",
+   "triangles": 14000,
+   "size": [
+    3.214,
+    1.71,
+    0.139
+   ],
+   "bytes": 309348
+  },
+  "banners/hill/splat-1": {
+   "name": "splat-1",
+   "file": "models/banners/hill/splat-1.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.271,
+    1.322,
+    0.409
+   ],
+   "bytes": 133280
+  },
+  "banners/hill/splat-2": {
+   "name": "splat-2",
+   "file": "models/banners/hill/splat-2.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.225,
+    1.26,
+    0.41
+   ],
+   "bytes": 133284
+  },
+  "banners/hill/splat-3": {
+   "name": "splat-3",
+   "file": "models/banners/hill/splat-3.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.189,
+    1.165,
+    0.4
+   ],
+   "bytes": 133216
+  },
+  "banners/hill/splat-4": {
+   "name": "splat-4",
+   "file": "models/banners/hill/splat-4.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.362,
+    1.264,
+    0.398
+   ],
+   "bytes": 133276
+  },
+  "banners/hill/clay-ball": {
+   "name": "clay-ball",
+   "file": "models/banners/hill/clay-ball.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    0.828,
+    0.827,
+    0.797
+   ],
+   "bytes": 133296
+  },
+  "banners/hill/banner-pole": {
+   "name": "banner-pole",
+   "file": "models/banners/hill/banner-pole.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    0.725,
+    14.987,
+    0.915
+   ],
+   "bytes": 133308
+  },
+  "banners/hill/rock-1": {
+   "name": "rock-1",
+   "file": "models/banners/hill/rock-1.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.781,
+    1.182,
+    1.585
+   ],
+   "bytes": 133264
+  },
+  "banners/hill/rock-2": {
+   "name": "rock-2",
+   "file": "models/banners/hill/rock-2.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    1.796,
+    1.35,
+    1.601
+   ],
+   "bytes": 133260
+  },
+  "banners/hill/grass-tuft": {
+   "name": "grass-tuft",
+   "file": "models/banners/hill/grass-tuft.glb",
+   "kind": "hill",
+   "triangles": 1652,
+   "size": [
+    0.687,
+    0.932,
+    0.644
+   ],
+   "bytes": 37600
+  },
+  "banners/hill/cloud-1": {
+   "name": "cloud-1",
+   "file": "models/banners/hill/cloud-1.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    6.762,
+    2.237,
+    2.416
+   ],
+   "bytes": 133280
+  },
+  "banners/hill/cloud-2": {
+   "name": "cloud-2",
+   "file": "models/banners/hill/cloud-2.glb",
+   "kind": "hill",
+   "triangles": 6000,
+   "size": [
+    6.57,
+    2.101,
+    2.469
+   ],
+   "bytes": 133284
+  }
  }
 }

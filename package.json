@@ -2,6 +2,7 @@
   "name": "clay-loot",
   "version": "0.1.0",
   "description": "Every original Loot item and every valid variation, sculpted in clay. Deterministic, composable, portable.",
+  "license": "CC0-1.0",
   "type": "module",
   "private": true,
   "dependencies": {
@@ -34,6 +35,7 @@
     "./world/kit": "./src/world/kit.js",
     "./world/cold-kiln": "./src/world/cold-kiln.js",
     "./export": "./src/export/index.js",
+    "./banners": "./src/banners/index.js",
     "./scene": "./src/scene/present.js",
     "./data/*": "./data/*"
   },

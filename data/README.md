@@ -1,5 +1,7 @@
 # OG Loot data
 
+`banner-records.json` is separate: the 25,000 Text Banners records, described in [BANNERS.md](../docs/BANNERS.md).
+
 The catalog is transcribed from the ordered arrays in the Loot contract source mirror, linked with the deployed Ethereum contract in the JSON provenance. The original contract is authoritative. The eight canonical getter names, hash keys, index ordering and active modifiers are described in [the protocol document](../docs/LOOT-PROTOCOL.md).
 
 `coverage-reference.json` contains computed counts for two spaces: every possible residue class under the contract's modular arithmetic and the 64,000 item positions generated from nominal original token IDs 1–8000. This says nothing about mint status or ownership. `og-validation-fixtures.json` records local deterministic decode results for selected IDs, including cases near the four text bands.

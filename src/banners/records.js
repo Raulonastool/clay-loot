@@ -1,0 +1,2 @@
+// Reads the compact record table.
+export const open = (t) => { const read = (r) => ({ number: String(r[0]).padStart(5, '0'), elements: r.slice(1, 4).map((i) => t.elements[i]), style: r[4] ? 'Pattern' : 'Solid', color: t.colors[r[5]], finish: t.hems[r[6]], notes: r.slice(7).map((i) => t.notes[i]) }), at = new Map(t.rows.map((r, i) => [r[0], i])); return { count: t.rows.length, at: (i) => read(t.rows[i]), find: (n) => (at.has(+n) ? read(t.rows[at.get(+n)]) : null) }; };

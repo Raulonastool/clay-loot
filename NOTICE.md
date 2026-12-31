@@ -10,7 +10,7 @@ This covers rights held by Clay Loot's contributors in the original clay art, 3D
 |---|---|
 | [fournarin/claymation](https://github.com/fournarin/claymation), Three.js and other npm packages | Their own licenses (see `package-lock.json` and each package's notices); do not redistribute them as CC0. |
 | Fonts | Young Serif, Instrument Sans and the bundled EB Garamond Medium are OFL-1.1. The film font's original notice is in `film/fonts/OFL.txt`. Retain the applicable font notices when redistributing font files, including built gallery bundles. |
-| Score and sound effects | **Not CC0.** Made with ElevenLabs, whose terms do not clear them for open redistribution: `score.mp3`, `effects/` and `fx/` in `assets/sounds/` and `film/audio/`, and `public/world/*.mp3`. This also applies to films and other works containing them. |
+| Score and sound effects | CC0. Made by this project's own code in `film/sound/`. Versions from before 2026-12-31, still in the repository's history, were made with ElevenLabs and are not CC0. |
 | Third-party work quoted, linked, named or otherwise referenced | Retains its own rights and terms. CC0 applies only to our own contribution, not to the third-party work itself unless its owner has independently dedicated it. |
 
 ## Inherited sources
@@ -21,7 +21,7 @@ This covers rights held by Clay Loot's contributors in the original clay art, 3D
 
 ## Audio clearance
 
-Mordecai's narration is cleared: our rights in the script and recordings are dedicated under CC0. The score and eight effects are not cleared and should be replaced. [Audio provenance](docs/AUDIO-PROVENANCE.md) gives the models, dates, terms, reasons and replacements.
+Mordecai's narration, the score and the eight effects are all dedicated under CC0. [Audio provenance](docs/AUDIO-PROVENANCE.md) gives the sources, dates and reasons, and explains the older sound that was replaced.
 
 New work follows the CC0-first rules in [CONTRIBUTING.md](CONTRIBUTING.md).
 

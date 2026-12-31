@@ -1,12 +1,23 @@
-import { build } from 'esbuild'; import fs from 'node:fs';
-fs.mkdirSync('dist', { recursive: true });
-const o = { bundle: true, format: 'esm', minify: true, target: 'es2022', legalComments: 'linked', logLevel: 'info' };
-await build({ ...o, entryPoints: { gallery: 'src/gallery/gallery.js' }, outdir: 'dist' }); await build({ ...o, entryPoints: { carver: 'src/gallery/carver.worker.js' }, outdir: 'dist' });
-for (const f of ['index.html', 'gallery.css']) fs.copyFileSync(`src/gallery/${f}`, `dist/${f}`);
-fs.copyFileSync('node_modules/@fontsource/young-serif/files/young-serif-latin-400-normal.woff2', 'dist/young-serif.woff2'); fs.copyFileSync('node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2', 'dist/instrument-sans.woff2');
-if (!fs.existsSync('dist/stills')) fs.symlinkSync('../public/stills', 'dist/stills'); // one copy while working; `npm run build -- --copy` makes a folder to publish
-if (process.argv.includes('--copy')) { fs.rmSync('dist/stills', { recursive: true }); fs.cpSync('public/stills', 'dist/stills', { recursive: true }); }
-if (!fs.existsSync('dist/film') && fs.existsSync('public/film')) fs.symlinkSync('../public/film', 'dist/film');
-if (process.argv.includes('--copy') && fs.existsSync('public/film')) { fs.rmSync('dist/film', { recursive: true }); fs.cpSync('public/film', 'dist/film', { recursive: true }); }
-if (!fs.existsSync('dist/land')) fs.symlinkSync('../public/land', 'dist/land'); if (process.argv.includes('--copy')) { fs.rmSync('dist/land', { recursive: true }); fs.cpSync('public/land', 'dist/land', { recursive: true }); }
-if (!fs.existsSync('dist/world')) fs.symlinkSync('../public/world', 'dist/world'); if (process.argv.includes('--copy')) { fs.rmSync('dist/world', { recursive: true }); fs.cpSync('public/world', 'dist/world', { recursive: true }); }
+// dist/: the app, cut into parts that arrive when they are needed. Every part is named for its contents, so a browser
+// can keep it for good, and squeezed here once instead of by the server each time.   node scripts/build.mjs [--copy]
+import { build } from 'esbuild'; import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { createHash } from 'node:crypto';
+import { picks } from './picks.mjs';
+fs.mkdirSync('dist', { recursive: true }); fs.writeFileSync('src/gallery/picks.json', JSON.stringify(picks()));
+const made = new Set(), hash = (b) => createHash('sha256').update(b).digest('hex').slice(0, 8), keep = (name, body) => { const x = path.extname(name), f = `${path.basename(name, x)}-${hash(body)}${x}`; fs.writeFileSync(`dist/${f}`, body); made.add(f); return f; };
+// Math.hypot guards against numbers no sculpture reaches and is several times slower for it, so the app uses a plain one.
+const o = { bundle: true, format: 'esm', minify: true, target: 'es2022', legalComments: 'linked', logLevel: 'warning', outdir: 'dist', metafile: true, entryNames: '[name]-[hash]', chunkNames: 'part-[hash]', inject: ['scripts/hypot.js'] }, plain = { 'Math.hypot': '__hypot' };
+const outs = (r) => Object.entries(r.metafile.outputs).map(([f, m]) => { made.add(path.basename(f)); return [path.basename(f), m]; });
+const carver = outs(await build({ ...o, define: plain, entryPoints: { carver: 'src/gallery/carver.worker.js' } })).find(([, m]) => m.entryPoint)[0];
+const pieces = fs.existsSync('public/world/pieces.bin') ? hash(fs.readFileSync('public/world/pieces.bin')) : '0';
+const L = outs(await build({ ...o, define: { ...plain, CARVER: JSON.stringify(`./${carver}`), PIECES: JSON.stringify(`world/pieces.bin?v=${pieces}`) }, splitting: true, entryPoints: { gallery: 'src/gallery/gallery.js' } }));
+const main = L.find(([, m]) => m.entryPoint?.endsWith('gallery.js')), first = new Set(), walk = (f) => { if (first.has(f)) return; first.add(f); L.find(([n]) => n === f)[1].imports.filter((i) => i.kind === 'import-statement').forEach((i) => walk(path.basename(i.path))); }; walk(main[0]);
+const later = [...L.filter(([f]) => f.endsWith('.js') && !first.has(f)).sort((a, b) => b[1].bytes - a[1].bytes).map(([f]) => f), carver];
+const serif = keep('young-serif.woff2', fs.readFileSync('node_modules/@fontsource/young-serif/files/young-serif-latin-400-normal.woff2')), sans = keep('instrument-sans.woff2', fs.readFileSync('node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2'));
+const css = keep('gallery.css', (await build({ stdin: { contents: fs.readFileSync('src/gallery/gallery.css', 'utf8').replace('young-serif.woff2', serif).replace('instrument-sans.woff2', sans), loader: 'css' }, minify: true, write: false, target: ['es2022', 'safari16'] })).outputFiles[0].text);
+fs.writeFileSync('dist/index.html', fs.readFileSync('src/gallery/index.html', 'utf8').replaceAll('young-serif.woff2', serif).replaceAll('instrument-sans.woff2', sans).replace('gallery.css', css).replace('<script type="module" src="gallery.js"></script>', `<script type="application/json" id="later">${JSON.stringify(later)}</script><script type="module" src="${main[0]}"></script>`).replace('</head>', `${[...first].filter((f) => f !== main[0]).map((f) => `<link rel="modulepreload" href="${f}">`).join('')}</head>`)); made.add('index.html');
+for (const d of ['stills', 'film', 'land', 'world']) { if (!fs.existsSync(`public/${d}`)) continue; if (process.argv.includes('--copy')) { fs.rmSync(`dist/${d}`, { recursive: true, force: true }); fs.cpSync(`public/${d}`, `dist/${d}`, { recursive: true }); } else if (!fs.existsSync(`dist/${d}`)) fs.symlinkSync(`../public/${d}`, `dist/${d}`); } // one copy while working; --copy makes a folder to publish
+const squeeze = (f) => { const b = fs.readFileSync(f); fs.writeFileSync(`${f}.br`, zlib.brotliCompressSync(b, { params: { [zlib.constants.BROTLI_PARAM_SIZE_HINT]: b.length } })); };
+for (const f of made) if (/\.(js|css|html)$/.test(f)) { squeeze(`dist/${f}`); made.add(`${f}.br`); } if (fs.existsSync('public/world/pieces.bin')) squeeze('public/world/pieces.bin');
+// Somebody may still have yesterday's page open. Its parts stay for a week.
+for (const f of fs.readdirSync('dist')) { const p = `dist/${f}`, st = fs.lstatSync(p); if (st.isFile() && !made.has(f) && Date.now() - st.mtimeMs > 6048e5) fs.unlinkSync(p); }
+const kb = (f) => (fs.statSync(fs.existsSync(`dist/${f}.br`) ? `dist/${f}.br` : `dist/${f}`).size / 1024).toFixed(0); console.log(`first: ${[...first, css].map((f) => `${f} ${kb(f)} KB`).join(', ')}\nlater: ${later.map((f) => `${f} ${kb(f)} KB`).join(', ')}`);

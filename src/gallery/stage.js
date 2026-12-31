@@ -6,16 +6,17 @@ import { assemble } from '../sculpt/figure.js';
 import { pose, viewOf, cutoutScene, LIGHT } from '../scene/present.js';
 import { parseIdentity } from '../protocol/index.js';
 import { ask } from './pool.js';
-export const PAPER = { WEAPON: 0xe0998c, CHEST: 0x9fc0cf, HEAD: 0xb3acd6, WAIST: 0x9fc29f, FOOT: 0xe9b48f, HAND: 0xecc97f, NECK: 0x86b5b2, RING: 0xdb9db2 };
+import { PAPER } from './paper.js'; import { Crisp } from './crisp.js';
+export { PAPER };
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 export class Stage {
-  constructor(canvas) { this.c = canvas; this.r = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); this.r.debug.checkShaderErrors = false; this.spots = [this.spot(), this.spot()]; this.yaw = 0; this.pitch = 0; this.zoom = 1; this.pan = [0, 0]; this.turning = !calm.matches; this.two = false; this.on = false; this.free = { x: 0, y: 0, w: 1, h: 1 }; this.dirty = true; this.n = 0; this.last = 0; this.controls(); const tick = (t) => { requestAnimationFrame(tick); this.tick(t); }; requestAnimationFrame(tick); }
+  constructor(canvas, early = new Map()) { this.early = early; this.crisp = new Crisp(3.4e6); this.c = canvas; this.r = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); this.r.debug.checkShaderErrors = false; this.spots = [this.spot(), this.spot()]; this.yaw = 0; this.pitch = 0; this.zoom = 1; this.pan = [0, 0]; this.turning = !calm.matches; this.two = false; this.on = false; this.free = { x: 0, y: 0, w: 1, h: 1 }; this.dirty = true; this.n = 0; this.last = 0; this.controls(); const tick = (t) => { requestAnimationFrame(tick); this.tick(t); }; requestAnimationFrame(tick); }
   spot() { return { scene: new THREE.Scene(), cam: new THREE.PerspectiveCamera(), id: null, fig: null, holder: null, set: null }; }
-  tick(t) { if (!this.on) return; const beat = t - this.last > 1000 / 12;
+  tick(t) { if (!this.on) return; if (this.crisp.watch(t, this.held)) this.dirty = true; const beat = t - this.last > 1000 / 12;
     if (beat) { this.last = t; if (this.turning && !this.held && !calm.matches) { this.yaw += 0.022; this.dirty = true; } if (!calm.matches && ++this.n % 2 === 0) { kit.boil(this.n >> 1); this.dirty = true; }
       for (const s of this.spots) if (s.rising?.length) { s.rising.splice(0, Math.ceil(s.rising.length / 6)).forEach((m) => { m.visible = true; }); this.dirty = true; } }
     if (this.dirty) this.draw(); }
-  size() { const w = this.c.clientWidth, h = this.c.clientHeight, p = Math.min(devicePixelRatio || 1, 2, Math.sqrt(3.2e6 / Math.max(1, w * h))); if (this.w !== w || this.h !== h || this.p !== p) { Object.assign(this, { w, h, p }); this.r.setPixelRatio(p); this.r.setSize(w, h, false); } }
+  size() { const w = this.c.clientWidth, h = this.c.clientHeight, p = this.crisp.ratio(w, h); if (this.w !== w || this.h !== h || this.p !== p) { Object.assign(this, { w, h, p }); this.r.setPixelRatio(p); this.r.setSize(w, h, false); } }
   draw() { this.dirty = false; this.size(); const { w, h } = this; if (!w || !h) return; const list = this.two ? this.spots : [this.spots[0]], F = this.free, wide = F.w >= F.h * 0.95;
     this.r.setScissorTest(true); let ref = null; for (const s of list) if (s.holder) { const v = viewOf(s.holder, 1.2); ref = ref ? { ...v, width: Math.max(ref.width, v.width), height: Math.max(ref.height, v.height), target: [0, Math.max(ref.target[1], v.target[1]), 0], dir: ref.dir } : v; }
     list.forEach((s, i) => { let cut = { x: 0, y: 0, w, h }, f = { ...F }; if (this.two) { if (wide) { const mid = F.x + F.w / 2; cut = i ? { x: mid, y: 0, w: w - mid, h } : { x: 0, y: 0, w: mid, h }; f = { x: F.x + i * F.w / 2, y: F.y, w: F.w / 2, h: F.h }; } else { const mid = F.y + F.h / 2; cut = i ? { x: 0, y: mid, w, h: h - mid } : { x: 0, y: 0, w, h: mid }; f = { x: F.x, y: F.y + i * F.h / 2, w: F.w, h: F.h / 2 }; } }
@@ -31,7 +32,7 @@ export class Stage {
   put(i, id, pieces, rise) { this.swap(i, this.build(id, pieces), rise); }
   /** A quick sketch, then the finished piece, each compiled before it is shown. Later calls win. */
   async show(i, id, onState = () => {}) { const s = this.spots[i]; s.want = id; if (s.id === id && s.fine) { onState('done'); return; } onState('working'); s.fine = false; const lane = `stage${i}`, small = Math.min(innerWidth, innerHeight) < 600;
-    try { for (const detail of [0.32, small ? 0.55 : 0.75]) { const pieces = await ask({ id, detail }, { lane, first: true }); if (s.want !== id) return; const b = this.build(id, pieces); kit.setupRenderer(this.r, b.set); await this.r.compileAsync(b.scene, s.cam); if (s.want !== id || !this.on) { this.scrap(b); return; } const first = s.id !== id; this.swap(i, b, first && s.fresh !== false); s.fresh = false; if (first) onState('here'); } s.fine = true; onState('done'); } catch (e) { if (e.message !== 'replaced' && s.want === id) { console.error(e); onState('failed'); } } }
+    try { for (const detail of [0.32, small ? 0.55 : 0.75]) { const had = detail === 0.32 && this.early.get(id), pieces = had || (await ask({ id, detail }, { lane, first: true })); this.early.delete(id); if (s.want !== id) return; const b = this.build(id, pieces); kit.setupRenderer(this.r, b.set); await this.r.compileAsync(b.scene, s.cam); if (s.want !== id || !this.on) { this.scrap(b); return; } const first = s.id !== id; this.swap(i, b, first && s.fresh !== false); s.fresh = false; if (first) onState('here'); } s.fine = true; onState('done'); } catch (e) { if (e.message !== 'replaced' && s.want === id) { console.error(e); onState('failed'); } } }
   controls() { const c = this.c, P = new Map(); let gap = 0; const spread = () => { const [a, b] = [...P.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
     c.addEventListener('pointerdown', (e) => { c.setPointerCapture?.(e.pointerId); P.set(e.pointerId, { x: e.clientX, y: e.clientY }); this.held = true; if (P.size === 2) gap = spread(); });
     c.addEventListener('pointermove', (e) => { const p = P.get(e.pointerId); if (!p) return; const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; if (P.size === 1 && !e.shiftKey && !(e.buttons & 2)) { this.yaw += dx * 0.009; this.tilt(dy * 0.006); } else { const k = P.size > 1 ? 0.5 : 1; this.pan[0] = clamp(this.pan[0] - dx * k / this.free.w / this.zoom, 0.6); this.pan[1] = clamp(this.pan[1] + dy * k / this.free.h / this.zoom, 0.6); if (P.size === 2) { const g = spread(); this.near(g / gap); gap = g; } } this.dirty = true; });
@@ -45,7 +46,7 @@ export class Stage {
 const clamp = (v, m) => Math.min(m, Math.max(-m, v));
 let R2 = null; const made = new Map();
 /** A cut-out still of any item, made here and now from its real geometry. Resolves to an object URL. */
-export function still_(id, lane = 'stills') { if (!made.has(id)) { const p = ask({ id, detail: 0.6 }, { lane: null }).then((pieces) => snap(id, pieces, 520)).then((b) => URL.createObjectURL(b)); p.catch(() => made.delete(id)); made.set(id, p); if (made.size > 160) { const [k, v] = made.entries().next().value; made.delete(k); v.then((u) => URL.revokeObjectURL(u), () => {}); } } return made.get(id); }
+export function still_(id, lane = 'stills') { if (!made.has(id)) { const p = ask({ id, detail: 0.6 }, { lane: null }).then((pieces) => snap(id, pieces, Math.round(Math.min(800, Math.max(400, (Math.min(innerWidth, innerHeight) < 600 ? innerWidth * 0.46 : 260) * (devicePixelRatio || 1)))))).then((b) => URL.createObjectURL(b)); p.catch(() => made.delete(id)); made.set(id, p); if (made.size > 160) { const [k, v] = made.entries().next().value; made.delete(k); v.then((u) => URL.revokeObjectURL(u), () => {}); } } return made.get(id); }
 let turn = Promise.resolve(), spare = null;
 /** One picture at a time: they share a canvas. */
 export function snap(id, pieces, size, yaw = 0) { const job = turn.then(() => take(id, pieces, size, yaw)); turn = job.catch(() => {}); return job; }

@@ -17,6 +17,7 @@ body{margin:0;background:var(--WEAPON);color:var(--ink);font:500 16px/1.4 "Instr
 .piece b{display:block;font:400 18px/1.2 "Young Serif",serif;text-wrap:balance}.piece small{display:block;font-size:14px;color:var(--soft);margin-top:3px}
 @media(hover:hover){.piece:hover img{animation:wobble .5s steps(1) infinite}}
 @keyframes wobble{0%{transform:rotate(-1.6deg) scale(1.04)}33%{transform:rotate(1.2deg) scale(1.055)}66%{transform:rotate(-.4deg) scale(1.045)}}
+.piece .soon{opacity:.34}.never img{opacity:.45}@media(hover:hover){.never:hover img{animation:none}}
 .none{font-size:20px;padding:30px 0}
 .words{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}.words b{font-size:16px}
 .order{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:12px 32px;align-items:center}.order .crest{width:200px;max-width:60vw;aspect-ratio:1;display:block}.order p{margin:8px 0 0;color:var(--soft);max-width:28ch}.order .wall{grid-template-columns:repeat(4,1fr);margin:0;gap:6px}.order .wall b{font-size:15px}

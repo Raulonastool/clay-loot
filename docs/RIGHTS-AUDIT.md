@@ -27,12 +27,12 @@ Clay Banners is merged into main by PR #1. The 135 GLBs comprise 75 elements, 37
 | Original Banners and Painted Banners art and metadata | Directly read the [official Banners whitepaper](https://docs.google.com/document/d/17usMEoU4lbzDteXWC2iHM0JHEwEwg6qSHQY15EUKZDM/edit); its express CC0 statement covers these materials. |
 | Lore references and Painter | The [Loot anthology](https://www.lootforadventurers.com/) declares its published content public domain, including [The Painter excerpt](https://www.lootforadventurers.com/lore/the-painter). Do not infer that the entire standalone novel or unrelated third-party works are CC0. |
 | Software dependencies | package-lock.json documents MIT, Apache-2.0, ISC, BSD, OFL and LGPL (including mixed-license packages). These are not converted to CC0. The shipped EB Garamond font carries its OFL notice; ensure generated distributions also carry notices for any copied font files. |
-| Audio | Resolved after this audit in [Audio provenance](AUDIO-PROVENANCE.md): narration cleared and dedicated; score and effects not cleared, to be replaced. `public/world/score.mp3` is a smaller encoding of the same score, and `public/world/wind.mp3` is the wind effect. |
+| Audio | Resolved after this audit in [Audio provenance](AUDIO-PROVENANCE.md): narration cleared; score and effects replaced on 2026-12-31 with ones made in code. All are CC0. `public/world/score.mp3` and `public/world/wind.mp3` are copies of the score and wind. |
 
 ## Completion gates
 
 1. Preserve the root and portable CC0 notices on future original contributions; confirm each human contributor has authority to dedicate their contribution. Record new sources and exceptions.
-2. Keep the score and effects out of CC0-only distributions until they are replaced.
+2. Done 2026-12-31: the score and effects were replaced with CC0 ones.
 3. Keep upstream licenses and attribution notices with any redistributed dependencies and font files. Do not relicense third-party software or fonts.
 4. For films, track the rights to the soundtrack, narration and effects separately from the original visuals; do not label the composite CC0 until all necessary rights are established.
 5. Whenever exporting new assets, regenerate the manifest and checksum index together, validate binary hashes, and rerun the test suite.

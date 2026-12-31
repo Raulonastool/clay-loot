@@ -1,10 +1,28 @@
 // Extra sculpting tools in claymation's own language: every shape here is (x, y, z) => distance, the same as
 // kit.sd, so they mix freely with kit.sd / kit.op and go through kit.sculpt. What the kit lacks and a museum of
 // equipment needs: turned profiles, cut sheets, ground blades, hollow garments, and pressed surface patterns.
-import { sd, op, noise3 } from 'claymation/kit';
-export { sd, op, noise3 };
+import { sd as kitSd, op, noise3 } from 'claymation/kit';
+export { op, noise3 };
 export const TAU = Math.PI * 2;
-const { abs, min, max, hypot, floor, sin, cos, sqrt, PI } = Math;
+const { abs, min, max, floor, sin, cos, sqrt, PI } = Math, hypot = (a, b, c = 0) => sqrt(a * a + b * b + c * c); // Math.hypot guards against overflow, and pays for it on every sample
+
+/** The kit's coil, the same distance to the last digit, found by looking in the nearest half first. A long one (a hem, a
+ * belt's edge) asks a dozen questions instead of a hundred. */
+function coil(points, r0, r1 = r0) {
+  const n = points.length - 1, S = new Float64Array(n * 9), T = []; // each length: from, along, one over its length squared, radius, how the radius changes
+  for (let i = 0; i < n; i++) { const a = points[i], b = points[i + 1], ra = r0 + (r1 - r0) * (i / n), rb = r0 + (r1 - r0) * ((i + 1) / n), u = b[0] - a[0], v = b[1] - a[1], w = b[2] - a[2]; S.set([a[0], a[1], a[2], u, v, w, u * u + v * v + w * w, ra, rb - ra], i * 9); }
+  const grow = (from, to) => { const at = T.length; T.push(0, 0, 0, 0, 0, from, to); let c = [0, 0, 0]; for (let i = from; i <= to; i++) for (let k = 0; k < 3; k++) c[k] += points[i][k] / (to - from + 1); let r = 0; for (let i = from; i <= to; i++) r = max(r, hypot(points[i][0] - c[0], points[i][1] - c[1], points[i][2] - c[2]) + max(r0, r1)); T[at] = c[0]; T[at + 1] = c[1]; T[at + 2] = c[2]; T[at + 3] = r; if (to - from > 3) { const mid = (from + to) >> 1; grow(from, mid); T[at + 4] = grow(mid, to); } return at; };
+  grow(0, n); const B = Float64Array.from(T), stack = new Int32Array(64), low = new Float64Array(64);
+  let last = 0; // the next question is nearly always about the next grain of clay, so ask the length that answered the last one first
+  const from = (i, x, y, z) => { const p = x - S[i], q = y - S[i + 1], s = z - S[i + 2], u = S[i + 3], v = S[i + 4], w = S[i + 5]; let h = (p * u + q * v + s * w) / (S[i + 6] || 1); h = h > 0 ? (h < 1 ? h : 1) : 0; const e = p - u * h, f = q - v * h, g = s - w * h; return sqrt(e * e + f * f + g * g) - (S[i + 7] + S[i + 8] * h); };
+  return (x, y, z) => { let d = from(last, x, y, z), top = 1; stack[0] = 0; low[0] = -Infinity;
+    while (top) { const at = stack[--top]; if (low[top] >= d) continue; const far = B[at + 4];
+      if (far) { const L = at + 7, a = x - B[L], b = y - B[L + 1], c = z - B[L + 2], e = x - B[far], f = y - B[far + 1], g = z - B[far + 2], l = sqrt(a * a + b * b + c * c) - B[L + 3], r = sqrt(e * e + f * f + g * g) - B[far + 3];
+        if (l < r) { if (r < d) { stack[top] = far; low[top++] = r; } if (l < d) { stack[top] = L; low[top++] = l; } } else { if (l < d) { stack[top] = L; low[top++] = l; } if (r < d) { stack[top] = far; low[top++] = r; } } continue; }
+      for (let i = B[at + 5] * 9, end = B[at + 6] * 9; i < end; i += 9) { const k = from(i, x, y, z); if (k < d) { d = k; last = i; } } }
+    return d; };
+}
+export const sd = { ...kitSd, coil };
 export const clamp = (v, a = 0, b = 1) => min(b, max(a, v));
 export const lerp = (a, b, t) => a + (b - a) * t;
 export const smooth01 = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };

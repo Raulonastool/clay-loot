@@ -70,8 +70,9 @@ export function boundsOf(f, within) {
 /** claymation's lumps and dents, held to what a wall can take: a thumb may press in, never through, and never bury a trim. */
 function byHand(f, b, { seed, lumps = 1, dents = 2, flats = 0 }) {
   if (!lumps) return f; const span = Math.min(b[3] - b[0], b[4] - b[1], b[5] - b[2]), amount = 0.006 * lumps + span * 0.008 * lumps;
-  const h = kit.handmade(f, { seed, size: Math.max(0.12, span * 0.35), amount, dents, dentSize: span * 0.22, flats, bounds: b });
-  return (x, y, z) => { const d = f(x, y, z); return d > 0.12 ? d : clamp(h(x, y, z), d - 0.014, d + 0.004); };
+  let X = NaN, Y, Z, D; const once = (x, y, z) => (x === X && y === Y && z === Z ? D : ((X = x), (Y = y), (Z = z), (D = f(x, y, z)))); // both of us ask about the same place
+  const h = kit.handmade(once, { seed, size: Math.max(0.12, span * 0.35), amount, dents, dentSize: span * 0.22, flats, bounds: b });
+  return (x, y, z) => { const d = once(x, y, z); return d > 0.12 ? d : clamp(h(x, y, z), d - 0.014, d + 0.004); };
 }
 const kept = new Map();
 /** One part -> { name, clay, material, position, normal, color, index }, its copies merged. */

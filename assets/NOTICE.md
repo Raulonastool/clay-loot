@@ -4,7 +4,7 @@ The original models, pictures and original contributor-authored asset metadata i
 
 `sounds/mordecai-narration.mp3` is included in that dedication, to the same extent.
 
-**Exception:** `sounds/score.mp3` and everything in `sounds/effects/` are **not CC0**. They were made with ElevenLabs, whose terms do not clear open redistribution of the files. Leave them out of any CC0 pack, and do not label works containing them CC0.
+The score and effects in `sounds/` are CC0 too. Copies of this folder made before 2026-12-31 held different ones, made with ElevenLabs, which are not CC0: replace them with these.
 
 Inherited sources: [Loot](https://www.lootproject.com/faq), by Dom Hofmann; [Banners and Painted Banners](https://docs.google.com/document/d/17usMEoU4lbzDteXWC2iHM0JHEwEwg6qSHQY15EUKZDM/edit), by Caygeon and Lohmen (explicitly CC0 in the whitepaper); and the public-domain [Loot (for Adventurers) anthology](https://www.lootforadventurers.com/), including Caygeon's published Painter excerpt. The original sculpts are newly authored. Any other third-party rights are unaffected by the CC0 dedication.
 

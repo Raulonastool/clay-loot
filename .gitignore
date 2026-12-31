@@ -6,5 +6,9 @@ film/.cache/
 film/shots/
 film/audio/mix.wav
 var/
+*.br
 backups/
 packs/
+film/audio/old/
+film/audio/vo[0-9]*
+public/film/

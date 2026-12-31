@@ -44,7 +44,7 @@ git -C clay-loot-source rev-parse HEAD
 (cd clay-loot-source/assets && sha256sum -c --quiet checksums.sha256)
 ```
 
-Record the returned commit SHA in the consuming project. Copy the necessary files into that project's own asset directory, retaining their relative paths and provenance. Include [the portable CC0 dedication](../assets/LICENSE) and [asset notice](../assets/NOTICE.md); omit `sounds/score.mp3` and `sounds/effects/` for a CC0-only pack. To reproduce an older import, check out the recorded commit before copying. The canonical catalog stays here; game-specific collision meshes, materials, scaling and other adaptations belong in the consuming project. Do not make a second canonical catalog unless it is deliberately a fork.
+Record the returned commit SHA in the consuming project. Copy the necessary files into that project's own asset directory, retaining their relative paths and provenance. Include [the portable CC0 dedication](../assets/LICENSE) and [asset notice](../assets/NOTICE.md). To reproduce an older import, check out the recorded commit before copying. The canonical catalog stays here; game-specific collision meshes, materials, scaling and other adaptations belong in the consuming project. Do not make a second canonical catalog unless it is deliberately a fork.
 
 For Three.js, copy the model and its manifest into a directory served by your app. For example, with that directory at `/clay-loot/`:
 

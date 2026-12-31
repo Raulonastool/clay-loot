@@ -87,14 +87,17 @@ export function parseIdentity(id) {
 /** Every distinct structurally valid descriptor of a slot that matches the filters, lazily. */
 export function* enumerateValidDescriptors(slot, f = {}) {
   const N = catalog.baseItems[slot].length, ok = (want, v) => want == null || want === v;
-  for (let b = 0; b < N; b++) if (ok(f.baseIndex, b)) for (let g = 0; g < 21; g++) if (ok(f.greatness, g)) {
-    const orders = g >= 15 ? 16 : 1, pre = g >= 19 ? 69 : 1, suf = g >= 19 ? 18 : 1;
-    for (let o = 0; o < orders; o++) { if (!ok(f.orderIndex, g >= 15 ? o : null)) continue;
-      for (let p = 0; p < pre; p++) { if (!ok(f.namePrefixIndex, g >= 19 ? p : null)) continue;
-        for (let s = 0; s < suf; s++) { if (!ok(f.nameSuffixIndex, g >= 19 ? s : null)) continue;
-          const d = { slot, baseIndex: b, greatness: g, orderIndex: g >= 15 ? o : null, namePrefixIndex: g >= 19 ? p : null, nameSuffixIndex: g >= 19 ? s : null };
-          if (validateDescriptor(d).valid) yield finish(d);
-        } } }
+  // Each trait is checked against the ones already chosen, so an impossible pair is never carried any deeper.
+  const agree = (n, m) => { const g = gcd(n, m); return g === 1 ? () => true : (a, b) => a % g === b % g; };
+  const bg = agree(N, 21), bo = agree(N, 16), go = agree(21, 16), bp = agree(N, 69), gp = agree(21, 69), op = agree(16, 69), bs = agree(N, 18), gs = agree(21, 18), os = agree(16, 18), ps = agree(69, 18);
+  for (let b = 0; b < N; b++) if (ok(f.baseIndex, b)) for (let g = 0; g < 21; g++) if (ok(f.greatness, g) && bg(b, g)) {
+    const named = g >= 19;
+    if (g < 15) { if (ok(f.orderIndex, null) && ok(f.namePrefixIndex, null) && ok(f.nameSuffixIndex, null)) yield finish({ slot, baseIndex: b, greatness: g }); continue; }
+    for (let o = 0; o < 16; o++) { if (!ok(f.orderIndex, o) || !bo(b, o) || !go(g, o)) continue;
+      if (!named) { if (ok(f.namePrefixIndex, null) && ok(f.nameSuffixIndex, null)) yield finish({ slot, baseIndex: b, greatness: g, orderIndex: o }); continue; }
+      for (let p = 0; p < 69; p++) { if (!ok(f.namePrefixIndex, p) || !bp(b, p) || !gp(g, p) || !op(o, p)) continue;
+        for (let s = 0; s < 18; s++) if (ok(f.nameSuffixIndex, s) && bs(b, s) && gs(g, s) && os(o, s) && ps(p, s)) yield finish({ slot, baseIndex: b, greatness: g, orderIndex: o, namePrefixIndex: p, nameSuffixIndex: s });
+      } }
   }
 }
 /** Which values of one trait remain possible, given the others that are fixed. */

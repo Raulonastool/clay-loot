@@ -3,22 +3,21 @@
   "recordings": [
     {
       "name": "score",
-      "status": "not-cleared",
-      "model": "elevenlabs/music/v2.5",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T02:56:24.145Z",
-      "generation": "03hi5fc32qzdennu4lghixhvo",
+      "status": "cc0",
+      "model": "film/sound/score.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:51:08Z",
       "input": {
-        "prompt": "Original instrumental film score for a three and a half minute claymation museum film narrated by an old scholar. Must stay sparse and quiet, leaving room for a speaking voice. D minor moving to D major at the end, slow, around 60 bpm, intimate chamber recording, close wooden and stone textures. 0:00-0:42 near silence: a low bowed cello drone, a single struck clay bowl, tiny bone and wood taps, distant breath. 0:42-1:27 a simple tender folk melody on antique plucked psaltery and nyckelharpa, soft hand percussion walking pace, warm strings slowly join. 1:27-2:13 mysterious and balanced, wordless low and high choir voices answering each other, hammered dulcimer, slow frame drum. 2:13-2:55 unsettling calamity: melody breaks apart, dissonant string harmonics, sub rumble, choir cluster fading into one lonely viola, then silence. 2:55-3:28 warm and contemplative return of the folk melody, gentle strings, soft choir, dulcimer, quiet hope. 3:28-3:36 one final unresolved chord and a single clay bowl ringing out. No epic trailer drums, no brass fanfare, no synth pads.",
-        "music_length_ms": 217000,
-        "force_instrumental": true,
-        "output_format": "mp3_48000_320"
+        "command": "node film/sound/score.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/score.mp3": "bec3e32a9b6661c1ee224f51ba928dbac530cd73f34080d40f3768e6b8d0f602",
-        "assets/sounds/score.mp3": "bec3e32a9b6661c1ee224f51ba928dbac530cd73f34080d40f3768e6b8d0f602",
-        "public/world/score.mp3": "9ad8333250b5d077ec8b8f671a696beff175cefaa77706a2e0173b977e4f9ef1"
+        "film/audio/score.mp3": "3ff15c736d18b11fddcbd4f1b555d5f2cf494666d8947d32c770a152e0d8fe30",
+        "assets/sounds/score.mp3": "3ff15c736d18b11fddcbd4f1b555d5f2cf494666d8947d32c770a152e0d8fe30",
+        "public/world/score.mp3": "756759bdf57f85dfb940dfcd1e796b82e0f6c16c6ff87a815c613f1ca1a086a6"
       }
     },
     {
@@ -41,157 +40,147 @@
     },
     {
       "name": "brush",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:00:53.579Z",
-      "generation": "03hi5g7oaeltx59aijk1oa4xp",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:21Z",
       "input": {
-        "text": "Close-up of a soft brush sweeping fine dust and grit off an old clay tablet in a silent stone room, slow strokes, intimate, dry, no music",
-        "duration_seconds": 8,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/brush.mp3": "74e83bb4157c11149e0a185120856f5873c453404ac25c0d5f6bc860f7d234ee",
-        "assets/sounds/effects/brush.mp3": "74e83bb4157c11149e0a185120856f5873c453404ac25c0d5f6bc860f7d234ee"
+        "film/audio/fx/brush.mp3": "767eebd60bccf4c16d57e29aae0edae5a952f0a836a087561fe03d9d6de9e417",
+        "assets/sounds/effects/brush.mp3": "767eebd60bccf4c16d57e29aae0edae5a952f0a836a087561fe03d9d6de9e417"
       }
     },
     {
       "name": "flame",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:00:53.579Z",
-      "generation": "03hi5g7o46lunfnet6reqq7hi",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:22Z",
       "input": {
-        "text": "Quiet small candle and oil lamp flame crackle, very soft, close, warm, silent room, no music",
-        "duration_seconds": 20,
-        "loop": true,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/flame.mp3": "bae08d13d00e821ac34eafc7561d11380cc7cb699d2e29c4db9d8ffdd7c12563",
-        "assets/sounds/effects/flame.mp3": "bae08d13d00e821ac34eafc7561d11380cc7cb699d2e29c4db9d8ffdd7c12563"
+        "film/audio/fx/flame.mp3": "93868d24a777e72ae56c9b15652c130584623a1603229f7ae2f885087e084775",
+        "assets/sounds/effects/flame.mp3": "93868d24a777e72ae56c9b15652c130584623a1603229f7ae2f885087e084775"
       }
     },
     {
       "name": "knead",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:00:53.579Z",
-      "generation": "03hi5g7o84ofw5ibjqjmalolm",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:23Z",
       "input": {
-        "text": "Hands kneading wet clay on a wooden table, soft slaps, squelch and press, close, warm workshop, no music",
-        "duration_seconds": 8,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/knead.mp3": "0a7357271cd75aef241c61b10ef3e582b95a7452a55723eb28976a9794d2480d",
-        "assets/sounds/effects/knead.mp3": "0a7357271cd75aef241c61b10ef3e582b95a7452a55723eb28976a9794d2480d"
+        "film/audio/fx/knead.mp3": "ecfbf4b149912f0b008f75829c3571482358effcbfa123b11f8ca414a31b574c",
+        "assets/sounds/effects/knead.mp3": "ecfbf4b149912f0b008f75829c3571482358effcbfa123b11f8ca414a31b574c"
       }
     },
     {
       "name": "wind",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:00:53.579Z",
-      "generation": "03hi5g7o4s83tnlyvj796sfn1",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:27Z",
       "input": {
-        "text": "Lonely hollow wind through empty stone ruins, low, cold, slow, no music, no voices",
-        "duration_seconds": 24,
-        "loop": true,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/wind.mp3": "bf41f5cd9deb47fb3a2ec22e3ffa739b1b6afb34bb844e5b4067fa3c806ffa63",
-        "public/world/wind.mp3": "bf41f5cd9deb47fb3a2ec22e3ffa739b1b6afb34bb844e5b4067fa3c806ffa63",
-        "assets/sounds/effects/wind.mp3": "bf41f5cd9deb47fb3a2ec22e3ffa739b1b6afb34bb844e5b4067fa3c806ffa63"
+        "film/audio/fx/wind.mp3": "50962ebd7c2c05a520e85cdcd2aa1b672c3830c45719db1dd6738c36008833f8",
+        "public/world/wind.mp3": "f2acbea7b08c613d5d0bcd149d7edec02ec8cc03e1c3495b2a7e77e2d28bb9c6",
+        "assets/sounds/effects/wind.mp3": "50962ebd7c2c05a520e85cdcd2aa1b672c3830c45719db1dd6738c36008833f8"
       }
     },
     {
       "name": "crack",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:04:39.771Z",
-      "generation": "03hi5gy62bztnh6c94rkk7gof",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:23Z",
       "input": {
-        "text": "Huge ancient stone disc cracks slowly down the middle, one sharp deep crack then grinding stone, rubble and pebbles falling, dust settling, distant, no music",
-        "duration_seconds": 7,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/crack.mp3": "612ffae26aa9eee83af50f042f582b896bedf2cfe79ce96bb7e36ef6a2cf93c3",
-        "assets/sounds/effects/crack.mp3": "612ffae26aa9eee83af50f042f582b896bedf2cfe79ce96bb7e36ef6a2cf93c3"
+        "film/audio/fx/crack.mp3": "5b5cbee52b12ead95b72db44c6fd8d20f2bfb73a783b88ee4fe7e243a8bf095f",
+        "assets/sounds/effects/crack.mp3": "5b5cbee52b12ead95b72db44c6fd8d20f2bfb73a783b88ee4fe7e243a8bf095f"
       }
     },
     {
       "name": "walk",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:05:12.099Z",
-      "generation": "03hi5ha5hvjhl92n4wt19e15n",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:25Z",
       "input": {
-        "text": "Gentle countryside morning, soft birdsong, light breeze in leaves, slow footsteps on a dirt path, no music, no voices",
-        "duration_seconds": 22,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/walk.mp3": "4fa9cae16c007539bba0aa531e61079b6ac6eb10fc72f10d43f5cb1c29f6a6a4",
-        "assets/sounds/effects/walk.mp3": "4fa9cae16c007539bba0aa531e61079b6ac6eb10fc72f10d43f5cb1c29f6a6a4"
+        "film/audio/fx/walk.mp3": "b1042a0c2fb504d3ccececc11bcf46efe0ff93c53e1fa3aa9b28223da5c07ae2",
+        "assets/sounds/effects/walk.mp3": "b1042a0c2fb504d3ccececc11bcf46efe0ff93c53e1fa3aa9b28223da5c07ae2"
       }
     },
     {
       "name": "scratch",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:06:45.562Z",
-      "generation": "03hi5hcwx3xfi865o2xac9ime",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:24Z",
       "input": {
-        "text": "Stylus scratching letters into damp clay, slow careful handwriting strokes, very close, quiet room, no music",
-        "duration_seconds": 12,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/scratch.mp3": "4d61e6be0c2fa2c7a0d4c7cdcac5725b8587439b9824f49194268b6897895198",
-        "assets/sounds/effects/scratch.mp3": "4d61e6be0c2fa2c7a0d4c7cdcac5725b8587439b9824f49194268b6897895198"
+        "film/audio/fx/scratch.mp3": "d68a9103df725265893e05a9c99a3508eb226c071fea0dbbab0c03ac64d5a1d8",
+        "assets/sounds/effects/scratch.mp3": "d68a9103df725265893e05a9c99a3508eb226c071fea0dbbab0c03ac64d5a1d8"
       }
     },
     {
       "name": "kiln",
-      "status": "not-cleared",
-      "model": "elevenlabs/sound-effects/v3",
-      "provider": "ElevenLabs",
-      "host": "fal.ai, through Bash",
-      "generated": "2026-12-29T03:10:43.819Z",
-      "generation": "03hi5i4u6u1u4d4yen2cisp67",
+      "status": "cc0",
+      "model": "film/sound/effects.mjs",
+      "provider": "Clay Loot (made in code)",
+      "generated": "2026-12-31T17:49:23Z",
       "input": {
-        "text": "Clay kiln fire roaring softly, deep warm burning, embers, swelling then settling, no music",
-        "duration_seconds": 6,
-        "prompt_influence": 0.6,
-        "output_format": "mp3_44100_192"
+        "command": "node film/sound/effects.mjs",
+        "source": [
+          "film/sound/synth.mjs"
+        ],
+        "samples": "none"
       },
       "files": {
-        "film/audio/fx/kiln.mp3": "e79269c1b21d3394d34c41484171e631b077ee84be5ded5bd20501f4d625fda8",
-        "assets/sounds/effects/kiln.mp3": "e79269c1b21d3394d34c41484171e631b077ee84be5ded5bd20501f4d625fda8"
+        "film/audio/fx/kiln.mp3": "4867522907405bf463d0f9c2518fe5d460749f1f5d851eaf289f9f48d614ffaf",
+        "assets/sounds/effects/kiln.mp3": "4867522907405bf463d0f9c2518fe5d460749f1f5d851eaf289f9f48d614ffaf"
       }
     }
   ]

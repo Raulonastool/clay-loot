@@ -1,6 +1,6 @@
 # Clay Loot assets
 
-Ready-made files from Clay Loot, for other projects and experiments. Copy this whole folder or take single files; nothing here depends on the rest of the repository.
+Ready-made files from Clay Loot, for other projects and experiments. Copy this whole folder or take single files; nothing here depends on the rest of the repository. For a CC0-only visual asset pack, copy the models, pictures, manifest, [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md), but exclude the recordings in `sounds/`.
 
 | Folder | What is in it |
 |---|---|
@@ -40,4 +40,4 @@ In the gallery, open any item and choose **3D model** to download that exact var
 - Sculpted with [fournarin/claymation](https://github.com/fournarin/claymation) (MIT). Inspired by Loot (for Adventurers), by Dom Hofmann.
 - Banners and Text Banners are by Caygeon, and Painted Banners by Lohmen. The clay versions are new sculpts.
 - The score and effects were generated through fal, and the narration with a Google Gemini voice. Check those services' terms before using the sounds commercially.
-- The models, pictures and code are free for anyone to use for anything, under [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms, including the sounds.
+- The models, pictures and code are free for anyone to use for anything, under [CC0 1.0](LICENSE) to the extent the contributors hold rights. [NOTICE.md](NOTICE.md) travels with this library and identifies the exclusions, including the sounds.

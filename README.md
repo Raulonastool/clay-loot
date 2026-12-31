@@ -69,7 +69,7 @@ The original contract uses the same hash for each trait of one item. These are v
 
 Learn from M3taloot, HyperLoot, Hall of Saints, Loot Survivor and the broader Loot community, but sculpt a distinct visual identity. Do not import another project's models and reskin them. See the linked reference and art direction documents.
 
-The original artwork, code and writing are free for anyone to use for anything, under [CC0 1.0](LICENSE). [NOTICE.md](NOTICE.md) lists the few things that keep other terms.
+The original artwork, code and writing are free for anyone to use for anything, under [CC0 1.0](LICENSE). [NOTICE.md](NOTICE.md) lists the few things that keep other terms, which for now include the score and sound effects. New work follows the [CC0-first rules](CONTRIBUTING.md).
 
 ## The Lootverse
 

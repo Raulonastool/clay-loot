@@ -32,6 +32,10 @@ Read [Clay Loot and the wider Lootverse](docs/LOOTVERSE-CONTINUITY.md) before ex
 
 The [roadmap](docs/ROADMAP.md) contains the full acceptance criteria. Treat it as a completion checklist, not a list of optional ideas.
 
+## CC0 first
+
+The owner wants Clay Loot to be a genuine creative commons for the Lootverse. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for all new banners, characters, environments, films, sound, code and lore. Before generating anything with an outside service, read its output terms and confirm they allow unrestricted redistribution. Do not use ElevenLabs music or sound effects for work meant to be CC0. Record sources as you go and preserve third-party licenses.
+
 ## Cross-project reuse
 
 Treat `assets/` as the canonical portable library and [the asset reuse guide](docs/ASSET-REUSE.md) as the entry point for downstream projects. Prefer existing manifest keys and stable relative paths; record the source revision whenever copying an asset. Keep game-specific adaptations in the consuming project. When regenerating exports, update `assets/manifest.json` and `assets/checksums.sha256` together. The exported models do not bake the app's clay shader effects; consult the source for rendering parity. Do not select a new license or overwrite the collected Mordecai lore without owner direction.

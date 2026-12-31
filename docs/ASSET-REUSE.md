@@ -44,7 +44,7 @@ git -C clay-loot-source rev-parse HEAD
 (cd clay-loot-source/assets && sha256sum -c --quiet checksums.sha256)
 ```
 
-Record the returned commit SHA in the consuming project. Copy the necessary files into that project's own asset directory, retaining their relative paths and provenance. To reproduce an older import, check out the recorded commit before copying. The canonical catalog stays here; game-specific collision meshes, materials, scaling and other adaptations belong in the consuming project. Do not make a second canonical catalog unless it is deliberately a fork.
+Record the returned commit SHA in the consuming project. Copy the necessary files into that project's own asset directory, retaining their relative paths and provenance. Include [the portable CC0 dedication](../assets/LICENSE) and [asset notice](../assets/NOTICE.md); omit `sounds/` for a CC0-only pack. To reproduce an older import, check out the recorded commit before copying. The canonical catalog stays here; game-specific collision meshes, materials, scaling and other adaptations belong in the consuming project. Do not make a second canonical catalog unless it is deliberately a fork.
 
 For Three.js, copy the model and its manifest into a directory served by your app. For example, with that directory at `/clay-loot/`:
 
@@ -72,4 +72,4 @@ The gallery's app-specific public bundles are under `public/`; production source
 
 ## Rights and provenance
 
-See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The original art and code are free for anyone to use under [CC0 1.0](../LICENSE). [NOTICE.md](../NOTICE.md) lists the few things that keep other terms. Check the original terms for any third-party dependencies and generated audio, particularly if distributing the sounds commercially. Keep a record of each asset's origin and any downstream modifications.
+See [SOURCES.md](SOURCES.md) and [assets/README.md](../assets/README.md) for credits. The original art and code are dedicated under [CC0 1.0](../LICENSE), to the extent contributors hold rights. [NOTICE.md](../NOTICE.md) identifies third-party terms and excluded audio. The [rights audit](RIGHTS-AUDIT.md) records the source checks and outstanding audio clearance. Check the original terms for third-party dependencies and generated audio before redistributing them. Keep a record of each asset's origin and any downstream modifications.
